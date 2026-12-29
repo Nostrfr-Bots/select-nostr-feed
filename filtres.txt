@@ -88,9 +88,6 @@ bvoltaire url: /donnez-votre-avis-
 bvoltaire url: /votre-avis-
 bvoltaire url: /vos-commentaires-
 
-# Règles communes désactivées
-bvoltaire ignorer url: la-chronique-
-
 # --- ojim ---
 # Exclure
 ojim url: /test-test/
