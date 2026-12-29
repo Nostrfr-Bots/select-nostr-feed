@@ -164,25 +164,8 @@ lincorrect url: -recensions-religieuses-de-lete
 lincorrect url: /bronzer-reac-
 
 # --- causeur ---
-# Exclure
-causeur url: /test-test/
-
-# --- tvlibertes1 ---
-# Exclure
-tvlibertes1 url: /test-test/
-
-# --- tvlibertes2 ---
-# Exclure
-tvlibertes2 url: /test-test/
-
-# --- institut-libertes ---
-# Exclure
-institut-libertes url: /test-test/
-
-
-
-
 causeur inclusion: oui
+# Retenir seulement
 causeur seulement categorie: Politique
 causeur seulement categorie: Société
 causeur seulement categorie: Monde
@@ -191,6 +174,8 @@ causeur seulement categorie: Économie
 causeur seulement categorie: Féminisme
 causeur seulement categorie: Brèves
 causeur seulement categorie: Tendances
+
+# Exclure
 causeur categorie: Édition Abonné
 causeur categorie: Podcast
 causeur categorie: Cinéma
@@ -213,4 +198,14 @@ causeur url: /mort-de-l-actrice-
 causeur url: /ballon-d-or-
 causeur url: /mort-de-l-acteur-
 
+# --- tvlibertes1 ---
+# Exclure
+tvlibertes1 url: /test-test/
 
+# --- tvlibertes2 ---
+# Exclure
+tvlibertes2 url: /test-test/
+
+# --- institut-libertes ---
+# Exclure
+institut-libertes url: /test-test/
