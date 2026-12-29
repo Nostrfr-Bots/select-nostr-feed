@@ -2167,7 +2167,7 @@ function articleCard(a) {
   const out = c ? c.action === "ecarter" : a.statut === "ecarte";
   return el("div", { class: "card art" + (out ? " out" : ""), "data-id": a.id },
     el("div", { class: "ameta" }, el("span", {}, [groupOf(a), fluxOf(a)].filter(Boolean).join(" · ")), el("span", {}, when(a.date))),
-    el("div", { class: "anote" }, noteText(text, a, !!a.titre && text.includes(a.titre))),
+    el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
     link && !text.includes(a.lien) ? el("div", {}, el("a", { class: "alink", href: link, target: "_blank", rel: "noopener noreferrer" }, "Lire l'article sur " + (siteOf(link) || "le site"))) : null,
     state || text !== a.note ? el("div", { class: "astate" }, state ? el("span", { class: "badge " + state[0] }, state[1]) : null, text !== a.note ? el("span", { class: "badge neutral" }, "texte modifié") : null) : null,
     buttons.length ? el("div", { class: "abtns" + (buttons.length === 1 ? " one" : "") }, ...buttons) : null);
