@@ -6,7 +6,9 @@
 #   rugby ignorer url: /sport/   -> désactive une règle commune pour ce flux
 # Majuscules et accents ne comptent pas. Les articles exclus ne sont pas proposés à la validation.
 
-# Pour tous les flux
+# ========== TOUS LES FLUX ==========
+
+# Exclure
 url: /vidéo/
 url: /vidéos/
 url: /podcast/
@@ -42,12 +44,37 @@ url: /contenu-sponsorisé/
 url: /contenus-sponsorisés/
 url: /guide-achat/
 
-# Pour un flux seulement
+# ========== GROUPE medias-de-droite ==========
+
+# --- bvoltaire ---
+# Exclure
 bvoltaire url: /test-test/
+bvoltaire url: /test2-test2/
+
+# --- ojim ---
+# Exclure
 ojim url: /test-test/
+
+# --- contrepoints ---
+# Exclure
 contrepoints url: /test-test/
+
+# --- lincorrect ---
+# Exclure
 lincorrect url: /test-test/
+
+# --- causeur ---
+# Exclure
 causeur url: /test-test/
+
+# --- tvlibertes1 ---
+# Exclure
 tvlibertes1 url: /test-test/
+
+# --- tvlibertes2 ---
+# Exclure
 tvlibertes2 url: /test-test/
+
+# --- institut-libertes ---
+# Exclure
 institut-libertes url: /test-test/
