@@ -7,7 +7,40 @@
 # Majuscules et accents ne comptent pas. Les articles exclus ne sont pas proposés à la validation.
 
 # Pour tous les flux
-url: /testtest/
+url: /vidéo/
+url: /vidéos/
+url: /podcast/
+url: /podcasts/
+url: /émission/
+url: /émissions/
+url: /diaporama/
+url: /diaporamas/
+url: /sport/
+url: /sports/
+url: /culture/
+url: /art/
+url: /arts/
+url: /cinéma/
+url: /film/
+url: /films/
+url: /série/
+url: /séries/
+url: /musique/
+url: /musiques/
+url: /livre/
+url: /livres/
+url: /people/
+url: /jeu/
+url: /jeux/
+url: /lifestyle/
+url: /gastronomie/
+url: /recettes/
+url: /horoscope/
+url: /partenaire/
+url: /partenaires/
+url: /contenu-sponsorisé/
+url: /contenus-sponsorisés/
+url: /guide-achat/
 
 # Pour un flux seulement
 bvoltaire url: /test-test/
