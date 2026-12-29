@@ -5,3 +5,6 @@
 #   rugby seulement titre: rugby -> règle d'inclusion
 #   rugby ignorer url: /sport/   -> désactive une règle commune pour ce flux
 # Majuscules et accents ne comptent pas. Les articles exclus ne sont pas proposés à la validation.
+
+# Pour un flux seulement
+bvoltaire url: /test-test/
