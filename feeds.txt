@@ -4,3 +4,5 @@
 # max=N : au plus N articles de ce flux proposés à chaque lecture (les plus récents).
 # categories=non : pas de hashtags tirés des catégories de l'article.
 # groupe=theme : groupe du flux (voir groupes.txt).
+
+https://www.cointribune.com/feed/ cointribune categories=non groupe=cryptos
