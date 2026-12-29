@@ -100,8 +100,10 @@
     "resume": "La menace des ordinateurs quantiques ne concerne plus seulement les infrastructures financières traditionnelles. Elle pousse aussi les réseaux blockchain à repenser leurs mécanismes de sécurité. Avec…"
    },
    "note": "Zcash anticipe le danger quantique et dévoile une mise à jour stratégique !\n\nhttps://www.cointribune.com/zcash-anticipe-le-danger-quantique-et-devoile-une-mise-a-jour-strategique/",
-   "statut": "valide",
-   "depuis": 1798574312
+   "statut": "publie",
+   "depuis": 1798574889,
+   "evenement": "48a3a825c1633a67c221b2c5faccf243b7079cd179425e9e6de6bd1b4d32e0a5",
+   "client": "Amethyst"
   },
   {
    "id": "ec692ad2228e7e4415bb",

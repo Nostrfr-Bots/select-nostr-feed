@@ -1,7 +1,7 @@
 {
  "_bunker": {
   "etat": "ok",
-  "t": 1798574359,
+  "t": 1798574883,
   "client": "ba2b9a6b8c6da2932717b7a59953bc4b14c63208645b72bc4b6a049a1db7db42",
   "compte": "453a1924f3bfbb7fece91f57951793d59889b4ae6a33e4ea59f1e3c89a36c60f"
  },
@@ -15,7 +15,7 @@
    "wss://relay.ditto.pub"
   ],
   "date": 1798065147,
-  "vu": 1798574359,
+  "vu": 1798574883,
   "etat": "ok"
  },
  "_dernier_creneau": [
@@ -206,7 +206,7 @@
   "https://www.cointribune.com/feed/": {
    "jours": {
     "2026-12-29": {
-     "notes": 2,
+     "notes": 3,
      "retenus": 4,
      "exclus": 0,
      "doublons": 0,
@@ -218,7 +218,7 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798574366
+   "derniere": 1798574889
   },
   "https://www.bvoltaire.fr/feed/": {
    "jours": {
@@ -371,9 +371,9 @@
   }
  },
  "_envoi": {
-  "t": 1798574366,
+  "t": 1798574889,
   "total": 4,
   "echec": []
  },
- "_derniere_note": 1798574366
+ "_derniere_note": 1798574889
 }
