@@ -213,14 +213,12 @@ institut-libertes url: /test-test/
 
 
 tvlactu inclusion: oui
-tvlactu ignorer url: la-chronique-
 tvlactu seulement url: tvl.fr/actus/
 tvlactu url: /soutenez-tv-libertes
 tvlactu url: -vous-souhaite-un-joyeux-noel
 tvlactu url: /tvl-vous-souhaite-
 
 tvlibertes inclusion: oui
-tvlibertes ignorer url: la-chronique-
 tvlibertes seulement url: /alerte-generale-
 tvlibertes seulement url: bistro-libertes
 tvlibertes seulement url: /chocs-du-monde-
