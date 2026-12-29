@@ -13,8 +13,8 @@
     "resume": "Mistral confirme une intrusion dans des espaces de travail de Vibe créés les 3 et 4 novembre. Alertés le 24 décembre, les utilisateurs de cet outil IA doivent remplacer les secrets potentiellement…"
    },
    "note": "IA : L’entreprise française Mistral confirme une intrusion dans ses sandboxes\n\nhttps://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/",
-   "statut": "attente",
-   "depuis": 1798565361
+   "statut": "valide",
+   "depuis": 1798565502
   },
   {
    "id": "4347a909639cbed6b6b1",
@@ -29,8 +29,9 @@
     "resume": "Notre président a pensé que l’attaque américaine sur Cuba serait pour lui l’occasion parfaite de briller."
    },
    "note": "[POINT DE VUE] Cuba : Macron donne des leçons, Trump le renvoie dans ses buts\n\nhttps://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
-   "statut": "attente",
-   "depuis": 1798565361
+   "statut": "ecarte",
+   "depuis": 1798565502,
+   "motif": "manuel"
   }
  ]
 }
