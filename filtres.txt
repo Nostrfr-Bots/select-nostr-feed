@@ -1,0 +1,7 @@
+# select-nostr-feed : filtres des articles, une règle par ligne (champ : url, titre ou categorie).
+#   url: texte                   -> exclut les articles dont l'URL contient ce texte (tous les flux)
+#   lexpress url: /styles/       -> la même chose pour un seul flux
+#   rugby inclusion: oui         -> le flux « rugby » ne retient que ce que ses règles « seulement » retiennent
+#   rugby seulement titre: rugby -> règle d'inclusion
+#   rugby ignorer url: /sport/   -> désactive une règle commune pour ce flux
+# Majuscules et accents ne comptent pas. Les articles exclus ne sont pas proposés à la validation.

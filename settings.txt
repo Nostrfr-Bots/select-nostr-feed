@@ -1,0 +1,10 @@
+# select-nostr-feed : réglages (gérés par la page)
+#   frequence : minutes entre deux lectures des flux (multiple de 10)
+#   intervalle : minutes entre deux notes (multiple de 10 ; 0 = sans attendre)
+#   expiration : jours avant d'écarter un article sans réponse (0 = sans limite)
+#   client : mention « via … » jointe aux notes (facultatif)
+#   jeton_expire : date d'expiration du jeton de la page (facultatif)
+
+frequence: 20
+intervalle: 10
+expiration: 7

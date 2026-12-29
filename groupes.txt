@@ -1,0 +1,3 @@
+# select-nostr-feed : groupes de flux par thème (géré par la page).
+#   nom #hashtags pause   -> hashtags ajoutés à tous ses flux ; pause : flux non lus
+

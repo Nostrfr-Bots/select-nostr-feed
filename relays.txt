@@ -1,0 +1,8 @@
+# select-nostr-feed : relais où chercher la liste de relais du compte Nostr, une adresse par ligne.
+# Le bot ne publie pas ici : il publie sur les relais trouvés dans la liste du compte.
+# Une ligne qui commence par # est ignorée (pratique pour désactiver un relais).
+
+wss://relay.nostrmap.net
+wss://relay.noeudlibre.fr
+wss://nos.lol
+wss://relay.primal.net

@@ -1,0 +1,6 @@
+# select-nostr-feed : flux à lire, une ligne par flux :
+#   adresse-du-flux  nom  emoji  #hashtag #hashtag  max=N  categories=non  groupe=theme
+# Seuls l'adresse et le nom sont obligatoires. Ce fichier est géré par la page.
+# max=N : au plus N articles de ce flux proposés à chaque lecture (les plus récents).
+# categories=non : pas de hashtags tirés des catégories de l'article.
+# groupe=theme : groupe du flux (voir groupes.txt).
