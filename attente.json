@@ -65,8 +65,10 @@
     "resume": "Alors que 2026 touche à sa fin, beaucoup d’investisseurs se demandent déjà ce que nous réserve Bitcoin en 2027. Plusieurs mois de consolidation nous attendent Mon scénario principal pour 2027 reste…"
    },
    "note": "Bitcoin en 2027 : Faut-il se préparer à plusieurs mois de marché baissier ?\n\nhttps://www.cointribune.com/bitcoin-en-2027-faut-il-se-preparer-a-plusieurs-mois-de-marche-baissier/",
-   "statut": "valide",
-   "depuis": 1798574312
+   "statut": "publie",
+   "depuis": 1798574366,
+   "evenement": "fd7ae1b57ea880132e097577a16a02f43c619c38c23558a203e39c61942b8e71",
+   "client": "Amethyst"
   },
   {
    "id": "2064c32c47f00d20ec4d",
