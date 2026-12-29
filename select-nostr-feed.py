@@ -749,7 +749,7 @@ def load_feeds():
         if isinstance(feed, str):
             sys.exit(f"feeds.txt ligne {num} : {feed} :\n  {line}")
         group_cfg = groups.get(feed["dossier"], {"hashtags": [], "pause": False})
-        feed["hashtags"] = feed["hashtags"] + group_cfg["hashtags"]  # ceux du flux d'abord, puis ceux du dossier
+        feed["hashtags"] = group_cfg["hashtags"] + feed["hashtags"]  # ceux du dossier d'abord, puis ceux du flux
         feed["pause"] = group_cfg["pause"]
         accounts.setdefault(feed["account"], []).append(feed)
     return accounts

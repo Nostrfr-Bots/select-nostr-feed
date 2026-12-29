@@ -216,9 +216,12 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .em { width: 26px; flex-shrink: 0; text-align: center; font-size: 19px; align-self: flex-start; line-height: 1.3; }
 .url { font-size: 14px; overflow-wrap: anywhere; }
 .url .badge { margin-left: 4px; }
-.ginfo { padding: 0 0 6px 34px; overflow-wrap: anywhere; } .ginfo > div + div { margin-top: 3px; } /* sous le nom d'un dossier */
-.feed-url { display: flex; align-items: flex-start; gap: 7px; overflow-wrap: anywhere; } .feed-url span { min-width: 0; }
-.feed-url svg { width: 15px; height: 15px; flex: none; margin-top: 2px; color: var(--accent); } /* symbole RSS devant l'adresse d'un flux */
+.ginfo { padding: 0 0 6px 34px; overflow-wrap: anywhere; } .ginfo > div + div { margin-top: 3px; } .gtags { color: var(--accent); } /* sous le nom d'un dossier */
+.ficon { width: 20px; margin-left: 34px; color: var(--accent); height: 1.45em; font-size: 17px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.ficon svg { width: 20px; height: 20px; } /* symbole RSS à la hauteur du nom du flux, en retrait sous le nom du dossier */
+.frow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 0; border-bottom: 1px solid #2a3f4c; font-size: 15px; }
+.flab { color: var(--muted); flex: none; } .fval { color: var(--text); text-align: right; min-width: 0; overflow-wrap: anywhere; } .fval.none { color: var(--muted); }
+.link.add.fedit { display: block; width: fit-content; margin-left: auto; text-align: right; } /* « Modifier le flux », à droite */
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
 .chev { color: var(--link); display: flex; align-items: center; flex-shrink: 0; }
@@ -572,7 +575,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <div class="muted small">Un seul mot : lettres, chiffres, - ou _.</div>
       <label for="f-gtags">Hashtags du dossier (facultatif)</label>
       <input id="f-gtags" placeholder="#politique" autocomplete="off" autocapitalize="none">
-      <div class="muted small">Ajoutés aux notes de tous ses flux, après les hashtags du flux.</div>
+      <div class="muted small">Ajoutés aux notes de tous ses flux, avant les hashtags du flux.</div>
       <label class="check">
         <input id="f-gpause" type="checkbox"> Dossier en pause
       </label>
@@ -1453,11 +1456,11 @@ function renderAccounts() {
       ...(!g ? [] : reorderMode ? [arrow(true, g.name, k === 0, () => moveGroup(k, -1)), arrow(false, g.name, k === groups.length - 1, () => moveGroup(k, 1))]
         : [el("button", { type: "button", class: "edit txt", "aria-label": "Modifier le dossier " + g.name, onclick: () => openForm({ mode: "group-edit", index: k }) }, "Modifier")])),
       // Sous le nom : le nombre de flux, puis les hashtags du dossier
-      el("div", { class: "ginfo sd" }, el("div", { class: "feed-url" }, sectionIcon("rss"), el("span", {}, mine.length ? mine.length + " flux RSS" : "Aucun flux RSS")),
-        g ? el("div", {}, tags.length ? tags.map((t) => "#" + t).join(" ") : "Aucun hashtag pour ce dossier") : null));
+      el("div", { class: "ginfo sd" }, el("div", {}, mine.length ? mine.length + " flux RSS" : "Aucun flux RSS"),
+        g ? el("div", tags.length ? { class: "gtags" } : {}, tags.length ? tags.map((t) => "#" + t).join(" ") : "Aucun hashtag pour ce dossier") : null));
     mine.forEach((f, n) => {
       if (reorderMode) {
-        card.append(el("div", { class: "item ro", style: "padding:2px 0" }, el("div", { class: "em", style: "align-self:center" }, f.emoji || ""), el("div", { class: "grow line", style: "color:var(--text)" }, f.account),
+        card.append(el("div", { class: "item ro", style: "padding:2px 0" }, el("div", { class: "em ficon", style: "align-self:center" }, sectionIcon("rss")), el("div", { class: "grow line", style: "color:var(--text)" }, f.account),
           arrow(true, f.account, n === 0, () => moveFeed(f, -1)), arrow(false, f.account, n === mine.length - 1, () => moveFeed(f, 1))));
       } else card.append(...feedRow(f, saved, n === mine.length - 1 && !g));
     });
@@ -1485,7 +1488,7 @@ function feedRow(f, saved, last) {
   const acc = f.account, i = feeds.indexOf(f), open = openFilterCards.has(acc), a = actOf(acc), bad = a && a.lancement && (a.lancement.flux_erreur || []).length;
   const nf = filters.filter((x) => x.compte === acc && x.type !== "ignorer").length;
   const row = clickable(el("div", { class: "item" + (open ? " open" : last ? " last" : "") + (saved.includes(feedLine(f)) ? "" : " changed"), "aria-expanded": String(open), "data-feed": acc },
-    el("div", { class: "em", style: "align-self:center" }, f.emoji || ""),
+    el("div", { class: "em ficon" }, sectionIcon("rss")),
     el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc),
       el("div", { class: "muted small" }, nf ? plural(nf, "filtre", "filtres") : "aucun filtre", inclusionOn.includes(acc) ? " · inclusion" : "")),
     bad && !isPaused(acc) ? el("span", { class: "badge bad" }, "en erreur") : null, chevron(open)),
@@ -1493,11 +1496,15 @@ function feedRow(f, saved, last) {
   if (!open) return [row];
   const tags = f.tags.split(/\s+/).filter(Boolean);
   const body = el("div", { class: "fbody fcard" + (last ? " last" : ""), "data-group": acc },
-    el("div", { class: "muted small feed-url" }, sectionIcon("rss"), el("span", {}, f.url.replace(/^https?:\/\/(www\.)?/, ""))),
-    el("div", { class: "chips" }, ...tags.map((t) => el("span", { class: "badge tag" }, "#" + t)),
-      el("span", { class: "badge neutral" }, f.cat ? "catégories en hashtags" : "sans catégories"),
-      el("span", { class: "badge neutral" }, f.max ? f.max + (f.max === "1" ? " article maximum" : " articles maximum") : "tous les articles")),
-    el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "feed-edit", index: i }) }, "Modifier le flux"),
+    // Réglages du flux : un titre à gauche, sa valeur à droite
+    el("div", { class: "finfo" }, ...[
+      ["URL", f.url],
+      ["Emoji", f.emoji || "Aucun", !f.emoji],
+      ["Hashtags", tags.length ? el("span", { class: "gtags" }, tags.map((t) => "#" + t).join(" ")) : "Aucun", !tags.length],
+      ["Catégories", f.cat ? "En hashtags" : "Sans hashtags", !f.cat],
+      ["Articles maximum", f.max || "Illimité", !f.max],
+    ].map(([label, value, none]) => el("div", { class: "frow" }, el("span", { class: "flab" }, label), el("span", { class: "fval" + (none ? " none" : "") }, value)))),
+    el("button", { type: "button", class: "link add fedit", onclick: () => openForm({ mode: "feed-edit", index: i }) }, "Modifier le flux"),
     ...filterRules(acc));
   return [row, body];
 }
