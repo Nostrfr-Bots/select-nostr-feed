@@ -8,4 +8,4 @@
 frequence: 10
 intervalle: 10
 expiration: 7
-client: Bot Test
+client: Amethyst
