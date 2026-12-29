@@ -20,9 +20,13 @@
  },
  "_dernier_creneau": [
   10,
-  2997629
+  2997632
  ],
  "_liens": [
+  "https://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
+  "https://contrepoints.org/assurance-habitation-derriere-la-hausse-des-primes-il-y-a-letat/",
+  "https://contrepoints.org/paperasse-leurope-consacre-deux-fois-plus-demplois-a-remplir-des-formulaires-qua-innover/",
+  "https://contrepoints.org/cuba-sera-libre-trump-promet-la-fin-de-la-derniere-dictature-communiste-des-ameriques/",
   "https://www.cointribune.com/bitcoin-metaplanet-lance-une-carte-qui-permet-d-accumuler-du-btc/",
   "https://www.bvoltaire.fr/34-chretiens-decapites-au-mozambique-leglise-denonce-des-persecutions/",
   "https://www.cointribune.com/zcash-anticipe-le-danger-quantique-et-devoile-une-mise-a-jour-strategique/",
@@ -90,6 +94,10 @@
    "https://www.ojim.fr/?p=98524"
   ],
   "https://contrepoints.org/feed/": [
+   "https://contrepoints.org/?p=52495",
+   "https://contrepoints.org/?p=52498",
+   "https://contrepoints.org/?p=52500",
+   "https://contrepoints.org/?p=52503",
    "https://contrepoints.org/?p=52473",
    "https://contrepoints.org/?p=52477",
    "https://contrepoints.org/?p=52475",
@@ -200,6 +208,18 @@
    "https://institutdeslibertes.org/?p=19137",
    "https://institutdeslibertes.org/?p=19134",
    "https://institutdeslibertes.org/?p=19125"
+  ],
+  "https://journalducoin.com/feed/": [
+   "https://journalducoin.com/?p=832488",
+   "https://journalducoin.com/?p=832455",
+   "https://journalducoin.com/?p=832416",
+   "https://journalducoin.com/?p=832397",
+   "https://journalducoin.com/?p=832373",
+   "https://journalducoin.com/?p=832305",
+   "https://journalducoin.com/?p=832302",
+   "https://journalducoin.com/?p=832279",
+   "https://journalducoin.com/actualites/nsa-post-quantique-decouvertes-ia-crypto/",
+   "https://journalducoin.com/solana-validateurs-replay-blocs-perdus/"
   ]
  },
  "_activite": {
@@ -214,7 +234,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -231,7 +251,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -263,7 +283,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -272,14 +292,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -295,7 +315,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -311,7 +331,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -327,7 +347,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -343,7 +363,7 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
+    "t": 1798579588,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -359,14 +379,30 @@
     }
    },
    "lancement": {
-    "t": 1798577513,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
+    "t": 1798579588,
+    "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://journalducoin.com/feed/": {
+   "jours": {
+    "2026-12-29": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798579588,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://journalducoin.com/feed/",
+      "articles": 10
+     }
+    ]
    }
   }
  },
