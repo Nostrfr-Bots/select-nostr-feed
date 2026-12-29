@@ -19,8 +19,8 @@
   "etat": "ok"
  },
  "_dernier_creneau": [
-  20,
-  1498802
+  10,
+  2997605
  ],
  "_liens": [],
  "_vus": {
@@ -35,6 +35,28 @@
    "https://www.cointribune.com/?p=1039126",
    "https://www.cointribune.com/?p=1039110",
    "https://www.cointribune.com/?p=1039067"
+  ],
+  "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=940731",
+   "https://www.bvoltaire.fr/?p=940943",
+   "https://www.bvoltaire.fr/?p=940931",
+   "https://www.bvoltaire.fr/?p=940919",
+   "https://www.bvoltaire.fr/?p=940913",
+   "https://www.bvoltaire.fr/?p=940642",
+   "https://www.bvoltaire.fr/?p=940924",
+   "https://www.bvoltaire.fr/?p=940902",
+   "https://www.bvoltaire.fr/?p=940898",
+   "https://www.bvoltaire.fr/?p=938982",
+   "https://www.bvoltaire.fr/?p=940865",
+   "https://www.bvoltaire.fr/?p=940848",
+   "https://www.bvoltaire.fr/?p=940835",
+   "https://www.bvoltaire.fr/?p=940841",
+   "https://www.bvoltaire.fr/?p=939439",
+   "https://www.bvoltaire.fr/?p=940805",
+   "https://www.bvoltaire.fr/?p=940816",
+   "https://www.bvoltaire.fr/?p=940782",
+   "https://www.bvoltaire.fr/?p=940772",
+   "https://www.bvoltaire.fr/?p=940565"
   ]
  },
  "_activite": {
@@ -49,12 +71,28 @@
     }
    },
    "lancement": {
-    "t": 1798562425,
+    "t": 1798563040,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
+  },
+  "https://www.bvoltaire.fr/feed/": {
+   "jours": {
+    "2026-12-29": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798563040,
     "flux_erreur": [],
     "nouveaux_flux": [
      {
-      "url": "https://www.cointribune.com/feed/",
-      "articles": 10
+      "url": "https://www.bvoltaire.fr/feed/",
+      "articles": 20
      }
     ]
    }
