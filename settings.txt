@@ -9,3 +9,4 @@ frequence: 10
 intervalle: 10
 expiration: 7
 client: Amethyst
+jeton_expire: 2027-03-29
