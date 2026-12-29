@@ -13,8 +13,10 @@
     "resume": "Mistral confirme une intrusion dans des espaces de travail de Vibe créés les 3 et 4 novembre. Alertés le 24 décembre, les utilisateurs de cet outil IA doivent remplacer les secrets potentiellement…"
    },
    "note": "IA : L’entreprise française Mistral confirme une intrusion dans ses sandboxes\n\nhttps://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/",
-   "statut": "valide",
-   "depuis": 1798565502
+   "statut": "publie",
+   "depuis": 1798565561,
+   "evenement": "456e023610010c5c8aa159d6835a2146a8840ba22b3e0ec5d36f743dec2479df",
+   "client": "Amethyst"
   },
   {
    "id": "4347a909639cbed6b6b1",
