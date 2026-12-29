@@ -1,0 +1,153 @@
+name: select-nostr-feed
+
+on:
+  schedule:
+    # Toutes les 10 min (à :07 :17 :27… pour éviter les heures pile, plus chargées).
+    # La vraie fréquence de lecture des flux se règle dans settings.txt.
+    - cron: "7-59/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Que faire ?"
+        type: choice
+        default: complet
+        options:
+          - complet        # applique les choix, lit les flux, publie les notes validées prêtes
+          - publication    # la même chose sans lire les flux (utilisé par « Envoyer mes choix »)
+          - connexion      # vérifie la liaison avec l'application de signature (Clave)
+          - analyse        # liste tous les articles des flux, sans rien enregistrer
+
+permissions:
+  contents: write             # pour enregistrer la mémoire dans la branche « etat »
+
+concurrency:
+  group: select-nostr-feed
+  cancel-in-progress: false
+
+jobs:
+  # Tester les flux et les filtres : lecture seule
+  tester:
+    if: ${{ inputs.mode == 'analyse' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Installer les bibliothèques
+        run: pip install -r requirements.txt
+      - name: Lister les articles et l'effet des filtres
+        run: python select-nostr-feed.py --analyse
+
+  # 1. Applique les choix de la page et lit les flux. Aucun secret.
+  collecter:
+    if: ${{ inputs.mode != 'analyse' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      a_faire: ${{ steps.collecte.outputs.a_faire }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Installer les bibliothèques
+        run: pip install -r requirements.txt
+
+      # La mémoire est rangée dans la branche « etat », créée au premier lancement.
+      - name: Récupérer la mémoire
+        run: |
+          git config --global user.name "select-nostr-feed"
+          git config --global user.email "select-nostr-feed@users.noreply.github.com"
+          ETAT_DIR="$RUNNER_TEMP/etat"
+          echo "ETAT_DIR=$ETAT_DIR" >> "$GITHUB_ENV"
+          code=0
+          git ls-remote --exit-code --heads origin etat > /dev/null || code=$?
+          if [ "$code" = 0 ]; then
+            git fetch --quiet --depth=1 origin +refs/heads/etat:refs/remotes/origin/etat
+            git worktree add --quiet -B etat "$ETAT_DIR" refs/remotes/origin/etat
+          elif [ "$code" = 2 ]; then   # la branche n'existe pas encore
+            git worktree add --quiet --detach "$ETAT_DIR"
+            cd "$ETAT_DIR"
+            git checkout --quiet --orphan etat
+            git rm -rfq .
+          else                         # GitHub injoignable : surtout ne pas repartir de zéro
+            exit 1
+          fi
+
+      - id: collecte
+        name: Appliquer les choix et lire les flux
+        run: python select-nostr-feed.py --collecter ${{ github.event_name == 'schedule' && '--planifie' || '' }} ${{ inputs.mode == 'publication' && '--sans-lecture' || inputs.mode == 'connexion' && '--sans-lecture --connexion' || '' }}
+        env:
+          BUNKER_PRESENT: ${{ secrets.BUNKER_URL != '' }}   # seulement « oui » ou « non », jamais l'adresse
+
+      # La page n'ajoute que des fichiers dans choix/ : le « rebase » ne rencontre jamais de conflit.
+      - name: Enregistrer la mémoire
+        run: |
+          cd "$ETAT_DIR"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit --quiet -m "select-nostr-feed : mise à jour de la mémoire"
+          for i in 1 2 3 4 5; do
+            git push --quiet origin etat && exit 0
+            sleep 3
+            git pull --quiet --rebase origin etat || { git rebase --abort || true; }
+          done
+          exit 1
+
+  # 2. Fait signer les notes validées par l'application (Clave), puis les publie.
+  #    Seule étape qui reçoit l'adresse de connexion. La clé du compte n'est jamais sur GitHub.
+  publier:
+    needs: collecter
+    if: ${{ needs.collecter.outputs.a_faire == 'oui' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Installer les bibliothèques
+        run: pip install -r requirements.txt
+      - name: Récupérer la mémoire
+        run: |
+          git config --global user.name "select-nostr-feed"
+          git config --global user.email "select-nostr-feed@users.noreply.github.com"
+          ETAT_DIR="$RUNNER_TEMP/etat"
+          echo "ETAT_DIR=$ETAT_DIR" >> "$GITHUB_ENV"
+          code=0
+          git ls-remote --exit-code --heads origin etat > /dev/null || code=$?
+          if [ "$code" = 0 ]; then
+            git fetch --quiet --depth=1 origin +refs/heads/etat:refs/remotes/origin/etat
+            git worktree add --quiet -B etat "$ETAT_DIR" refs/remotes/origin/etat
+          elif [ "$code" = 2 ]; then   # la branche n'existe pas encore
+            git worktree add --quiet --detach "$ETAT_DIR"
+            cd "$ETAT_DIR"
+            git checkout --quiet --orphan etat
+            git rm -rfq .
+          else                         # GitHub injoignable : surtout ne pas repartir de zéro
+            exit 1
+          fi
+      - name: Publier
+        run: python select-nostr-feed.py --publier
+        env:
+          BUNKER_URL: ${{ secrets.BUNKER_URL }}
+      - name: Enregistrer la mémoire
+        run: |
+          cd "$ETAT_DIR"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit --quiet -m "select-nostr-feed : mise à jour de la mémoire"
+          for i in 1 2 3 4 5; do
+            git push --quiet origin etat && exit 0
+            sleep 3
+            git pull --quiet --rebase origin etat || { git rebase --abort || true; }
+          done
+          exit 1
