@@ -11,7 +11,7 @@ Les notes validées sont signées par **Clave** (iPhone), puis publiées automat
 ## Mise en route
 
 1. **Dépôt** : crée un dépôt **public** nommé `select-nostr-feed`.
-2. **Fichiers** : envoie à la racine `select-nostr-feed.py`, `index.html`, `feeds.txt`, `groupes.txt`, `filtres.txt`, `relays.txt`,
+2. **Fichiers** : envoie à la racine `select-nostr-feed.py`, `index.html`, `feeds.txt`, `dossiers.txt`, `filtres.txt`, `relays.txt`,
    `settings.txt`, `requirements.txt` et `README.md` (Add file → Upload files).
 3. **Droits** : Settings → Actions → General → Workflow permissions → « Read and write permissions ».
 4. **Page** : Settings → Pages → Deploy from a branch → `main` / `(root)`.
@@ -24,7 +24,7 @@ Les notes validées sont signées par **Clave** (iPhone), puis publiées automat
    Contents = Read and write ; Secrets = Read-only ; Actions = Read and write.
 9. **Sur la page** : Administration → Réglages → **Vérifier la liaison**, avec l'iPhone connecté.
    Dans Clave, autorise ce bot à signer les notes (kind 1), et rien d'autre.
-10. **Flux** : crée un groupe, ajoute ses flux, enregistre, puis touche **Chercher** dans Publications.
+10. **Flux** : crée un dossier, ajoute ses flux, enregistre, puis touche **Chercher** dans Publications.
 
 La première lecture d'un flux mémorise les articles déjà parus sans les proposer. Seuls les suivants arrivent dans la liste.
 
@@ -42,7 +42,7 @@ La première lecture d'un flux mémorise les articles déjà parus sans les prop
 
 **Administration**
 
-- **Flux** : une carte par groupe (politique, tech, culture…). Touche un flux pour voir ses réglages et ses filtres. Les filtres communs sont en dessous.
+- **Flux** : une carte par dossier (politique, tech, culture…). Touche un flux pour voir ses réglages et ses filtres. Les filtres communs sont en dessous.
 - **Réglages** : le compte et la liaison avec Clave, les délais, puis « Avancé ».
 - **Suivi** : les derniers lancements et l'activité.
 
@@ -73,7 +73,7 @@ Il ne publie et ne modifie jamais cette liste : elle se règle dans une appli No
 | `select-nostr-feed.py` | le bot |
 | `index.html` | la page : publications et administration |
 | `.github/workflows/select-nostr-feed.yml` | les lancements automatiques, toutes les 10 minutes |
-| `feeds.txt`, `groupes.txt`, `filtres.txt`, `relays.txt`, `settings.txt` | les réglages, gérés par la page |
+| `feeds.txt`, `dossiers.txt`, `filtres.txt`, `relays.txt`, `settings.txt` | les réglages, gérés par la page |
 | `requirements.txt` | les bibliothèques à installer |
 
 La branche `etat` contient la mémoire. Ne pas la modifier à la main :
@@ -103,21 +103,21 @@ jeton_expire: 2027-03-20
 
 ## Format de feeds.txt
 
-Une ligne par flux : adresse, nom, emoji, hashtags, `max=N`, `categories=non`, `groupe=theme`. Seuls l'adresse et le nom sont obligatoires.
+Une ligne par flux : adresse, nom, emoji, hashtags, `max=N`, `categories=non`, `dossier=theme`. Seuls l'adresse et le nom sont obligatoires.
 Chaque flux a un nom différent, qui sert à ses filtres.
 
 ```
-https://fr.euronews.com/rss euronews 🇪🇺 #Euronews groupe=politique
-https://www.france24.com/fr/rss france24 📺 #France24 max=3 groupe=politique
+https://fr.euronews.com/rss euronews 🇪🇺 #Euronews dossier=politique
+https://www.france24.com/fr/rss france24 📺 #France24 max=3 dossier=politique
 ```
 
 - `max=N` : au plus N articles de ce flux proposés à chaque lecture, les plus récents. Les autres sont ignorés.
 - `categories=non` : pas de hashtags tirés des catégories de l'article.
-- `groupe=theme` : le groupe du flux. Sans cette option, il est rangé dans « Sans groupe ».
+- `dossier=theme` : le dossier du flux. Sans cette option, il est rangé dans « Sans dossier ».
 
-## Format de groupes.txt
+## Format de dossiers.txt
 
-Une ligne par groupe, dans l'ordre d'affichage. Les groupes rangent les flux par thème ; les filtres restent propres à chaque flux.
+Une ligne par dossier, dans l'ordre d'affichage. Les dossiers rangent les flux par thème ; les filtres restent propres à chaque flux.
 
 ```
 politique #politique #actualites
@@ -125,8 +125,8 @@ tech #tech
 culture #culture pause
 ```
 
-- Les hashtags du groupe sont ajoutés aux notes de tous ses flux, après ceux du flux et sans doublon.
-- `pause` : les flux du groupe ne sont plus lus. À la reprise, les articles parus pendant la pause ne sont pas proposés.
+- Les hashtags du dossier sont ajoutés aux notes de tous ses flux, après ceux du flux et sans doublon.
+- `pause` : les flux du dossier ne sont plus lus. À la reprise, les articles parus pendant la pause ne sont pas proposés.
   Les articles déjà dans la liste y restent, et les notes validées sont publiées normalement.
 
 ## Format de filtres.txt
@@ -152,7 +152,7 @@ rugby seulement categorie: Rugby
 rugby ignorer url: /sport/      la règle commune « url: /sport/ » ne s'applique pas à rugby
 ```
 
-La page range le fichier toute seule : d'abord les règles de tous les flux, puis groupe par groupe et flux par flux.
+La page range le fichier toute seule : d'abord les règles de tous les flux, puis dossier par dossier et flux par flux.
 Dans chaque bloc, les règles suivent le même ordre : catégorie, titre, URL.
 
 ```
@@ -162,7 +162,7 @@ Dans chaque bloc, les règles suivent le même ordre : catégorie, titre, URL.
 titre: horoscope
 url: /sport/
 
-# ========== GROUPE politique ==========
+# ========== DOSSIER politique ==========
 
 # --- gazette ---
 gazette inclusion: oui

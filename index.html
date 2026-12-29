@@ -216,6 +216,9 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .em { width: 26px; flex-shrink: 0; text-align: center; font-size: 19px; align-self: flex-start; line-height: 1.3; }
 .url { font-size: 14px; overflow-wrap: anywhere; }
 .url .badge { margin-left: 4px; }
+.ginfo { padding: 0 0 6px 34px; overflow-wrap: anywhere; } .ginfo > div + div { margin-top: 3px; } /* sous le nom d'un dossier */
+.feed-url { display: flex; align-items: flex-start; gap: 7px; overflow-wrap: anywhere; } .feed-url span { min-width: 0; }
+.feed-url svg { width: 15px; height: 15px; flex: none; margin-top: 2px; color: var(--accent); } /* symbole RSS devant l'adresse d'un flux */
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
 .chev { color: var(--link); display: flex; align-items: center; flex-shrink: 0; }
@@ -322,7 +325,9 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .tab .dot { right: -11px; }
 .sh, .head, .card.compact .head, .fcard.dedans .sh { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
 .fcard .sh { min-height: 44px; } .fcard.folded { padding: 14px 0; } .fcard.folded .sh { padding: 0; }
-.sh > .si, .head > .si { display: none; }
+.sh > .si { display: none; }
+.card > .head.mid { padding-bottom: 0; }
+.head > .si { width: 28px; height: 28px; margin-right: -4px; border-radius: 0; color: var(--accent); } /* icône devant le nom d'un dossier */
 .st { font-size: 18px; } .sd { font-size: 14px; }
 .head .name { font-size: 20px; font-weight: 700; color: var(--accent); }
 .item { padding: 11px 0; border-bottom-color: #2a3f4c; } .line { font-size: 17px; }
@@ -375,7 +380,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     <div class="titleline">
       <h1 id="page-title">Publications</h1>
       <button type="button" id="btn-run-complet" class="hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
-      <button type="button" id="btn-new-group" class="primary hidden" aria-label="Créer un groupe">+ Groupe</button>
+      <button type="button" id="btn-new-group" class="primary hidden" aria-label="Créer un dossier">+ Dossier</button>
     </div>
     <div class="hrow">
       <span class="sub" id="repo-label"></span>
@@ -435,7 +440,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <button id="btn-reorder" type="button">Réorganiser</button>
       </div>
       <div id="accounts"></div>
-      <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Groupe », puis ajoute des flux dans sa carte.</div>
+      <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
       <div id="invalid" class="card hidden"></div>
       <div id="communs"></div>
       <button type="button" class="wide" id="btn-run-analyse">Tester les flux et les filtres</button>
@@ -509,7 +514,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <a id="runs-link" class="small more" target="_blank" rel="noopener">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card fcard folded" data-fold="activity">
-        <div class="sh"><div class="si" data-icon="groupe"></div><div><div class="st">Activité des flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
+        <div class="sh"><div class="si" data-icon="dossier"></div><div><div class="st">Activité des flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
         <div id="activity"><div class="muted small loading">Chargement…</div></div>
       </div>
       <div class="card fcard folded" data-fold="nostr-activity">
@@ -557,19 +562,19 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
   </div>
 </div>
 
-<!-- Formulaire groupe / flux / relais / filtre -->
+<!-- Formulaire dossier / flux / relais / filtre -->
 <div class="overlay hidden" id="overlay">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="form-title">
     <h2 id="form-title"></h2>
     <div id="form-group-wrap">
-      <label for="f-gname">Nom du groupe</label>
+      <label for="f-gname">Nom du dossier</label>
       <input id="f-gname" placeholder="ex. politique" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small">Un seul mot : lettres, chiffres, - ou _.</div>
-      <label for="f-gtags">Hashtags du groupe (facultatif)</label>
+      <label for="f-gtags">Hashtags du dossier (facultatif)</label>
       <input id="f-gtags" placeholder="#politique" autocomplete="off" autocapitalize="none">
       <div class="muted small">Ajoutés aux notes de tous ses flux, après les hashtags du flux.</div>
       <label class="check">
-        <input id="f-gpause" type="checkbox"> Groupe en pause
+        <input id="f-gpause" type="checkbox"> Dossier en pause
       </label>
       <div class="muted small">Ses flux ne sont plus lus. À la reprise, les articles parus pendant la pause ne sont pas proposés.</div>
     </div>
@@ -577,7 +582,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <label for="f-account">Nom du flux</label>
       <input id="f-account" placeholder="ex. lexpress" autocomplete="off" autocapitalize="none" spellcheck="false">
       <div class="muted small" id="f-name-hint"></div>
-      <label for="f-group">Groupe</label>
+      <label for="f-group">Dossier</label>
       <select id="f-group"></select>
       <label for="f-url">Adresse du flux RSS</label>
       <input id="f-url" type="url" placeholder="https://…" autocomplete="off" autocapitalize="none" spellcheck="false">
@@ -641,7 +646,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
 <script>
 "use strict";
 const FEEDS_PATH = "feeds.txt";
-const GROUPS_PATH = "groupes.txt";
+const GROUPS_PATH = "dossiers.txt";
 const RELAYS_PATH = "relays.txt";
 const SETTINGS_PATH = "settings.txt";
 const FILTERS_PATH = "filtres.txt";
@@ -734,7 +739,8 @@ const SECTION_ICONS = {
   lancements: ["M7 4v16l13-8z"],
   envoi: ["M10 14l11 -11", "M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"],
   expire: ["M6.5 7h11", "M6.5 17h11", "M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z", "M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"],
-  groupe: ["M5 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "M4 4a16 16 0 0 1 16 16", "M4 11a9 9 0 0 1 9 9"], // symbole RSS
+  dossier: ["M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2"], // dossier
+  rss: ["M5 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "M4 4a16 16 0 0 1 16 16", "M4 11a9 9 0 0 1 9 9"], // symbole RSS
   tous: ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M3.6 9h16.8", "M3.6 15h16.8", "M12 3a14 14 0 0 1 0 18", "M12 3a14 14 0 0 0 0 18"],
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
@@ -769,7 +775,7 @@ function parseFeeds(text) {
     if (typeof f === "string") invalidLines.push(line); else feeds.push(f);
   }
 }
-// Même règle que select-nostr-feed.py : « adresse nom [emoji] [#hashtag ...] [max=N] [categories=non] [groupe=theme] »
+// Même règle que select-nostr-feed.py : « adresse nom [emoji] [#hashtag ...] [max=N] [categories=non] [dossier=theme] »
 function parseFeedLine(line) {
   const tok = line.split(/\s+/);
   if (tok.length < 2 || !/^https?:\/\/\S+$/.test(tok[0])) return "format";
@@ -778,7 +784,7 @@ function parseFeedLine(line) {
   let emoji = "", max = "", cat = true, group = ""; const tags = [];
   for (const t of tok.slice(2)) {
     if (/^categories=/i.test(t)) { const v = t.split("=")[1].toLowerCase(); if (v !== "oui" && v !== "non") return "categories"; cat = v === "oui"; }
-    else if (/^groupe=/i.test(t)) { group = t.slice(7).toLowerCase(); if (!GROUP_RE.test(group)) return "groupe"; }
+    else if (/^dossier=/i.test(t)) { group = t.slice(8).toLowerCase(); if (!GROUP_RE.test(group)) return "dossier"; }
     else if (/^max=/i.test(t)) { if (!/^[1-9]\d*$/.test(t.slice(4))) return "max"; max = t.slice(4); }
     else if (t.startsWith("#")) { if (t.length > 1) tags.push(t.slice(1)); }
     else if (!/[A-Za-z0-9]/.test(t) && !emoji) emoji = t;
@@ -792,11 +798,11 @@ function feedLine(f) {
   for (const t of f.tags.split(/\s+/).filter(Boolean)) cols.push("#" + t);
   if (f.max) cols.push("max=" + f.max);
   if (!f.cat) cols.push("categories=non");
-  if (f.group) cols.push("groupe=" + f.group);
+  if (f.group) cols.push("dossier=" + f.group);
   return cols.join(" ");
 }
 function accountsInOrder() {
-  // Dans l'ordre d'affichage : groupe par groupe, puis les flux sans groupe
+  // Dans l'ordre d'affichage : dossier par dossier, puis les flux sans dossier
   return [...new Set([...groups.map((g) => g.name), ""].flatMap((g) => feeds.filter((f) => f.group === g).map((f) => f.account)))];
 }
 function serializeFeeds() {
@@ -810,10 +816,10 @@ function serializeFeeds() {
   return out.join("\n").replace(/\n+$/, "\n");
 }
 
-// ---------- groupes.txt <-> données ----------
-//   nom #hashtag #hashtag pause     un groupe de flux par thème, dans l'ordre d'affichage
+// ---------- dossiers.txt <-> données ----------
+//   nom #hashtag #hashtag pause     un dossier de flux par thème, dans l'ordre d'affichage
 const GROUP_RE = /^[\p{L}\p{N}_-]{1,40}$/u;
-const GROUPS_HEADER = ["# select-nostr-feed : groupes de flux par thème (géré par la page).", "#   nom #hashtags pause   -> hashtags ajoutés à tous ses flux ; pause : flux non lus"];
+const GROUPS_HEADER = ["# select-nostr-feed : dossiers de flux par thème (géré par la page).", "#   nom #hashtags pause   -> hashtags ajoutés à tous ses flux ; pause : flux non lus"];
 let groups = [], groupsSha = null, groupsSaved = ""; // [{name, tags, pause}]
 function parseGroups(text) {
   groups = [];
@@ -977,7 +983,7 @@ function sortFilters() { filters.sort((a, b) => FIELD_ORDER.indexOf(a.champ) - F
 function filterLine(f) { return (f.compte ? f.compte + " " : "") + (f.type === "exclure" ? "" : f.type + " ") + f.champ + ": " + f.texte; }
 function switchLine(a) { return a + " inclusion: oui"; }
 function currentFilterLines() { return [...inclusionOn.map(switchLine), ...filters.map(filterLine)]; }
-// Fichier rangé par groupe puis par flux (même ordre que la page), chaque bloc par catégorie, titre, URL
+// Fichier rangé par dossier puis par flux (même ordre que la page), chaque bloc par catégorie, titre, URL
 function serializeFilters() {
   const oldHeader = filtersHeader.join("\n") === OLD_FILTERS_HEADER.join("\n");
   const out = [...(filtersHeader.length && !oldHeader ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
@@ -998,7 +1004,7 @@ function serializeFilters() {
   const used = new Set([...inclusionOn, ...filters.map((f) => f.compte)].filter(Boolean)), known = accountsInOrder();
   for (const g of [...groups.map((x) => x.name), ""]) {
     const names = known.filter((n) => used.has(n) && groupOfFeed(n) === g);
-    if (names.length) { title(g ? "GROUPE " + g : "SANS GROUPE"); names.forEach(writeFeed); }
+    if (names.length) { title(g ? "DOSSIER " + g : "SANS DOSSIER"); names.forEach(writeFeed); }
   }
   const orphans = [...used].filter((n) => !known.includes(n));
   if (orphans.length) { title("FLUX ABSENTS DE LA LISTE"); orphans.forEach(writeFeed); }
@@ -1019,7 +1025,7 @@ function fluxNamed(name) { return feeds.find((f) => f.account === name); }
 function urlOf(name) { const f = fluxNamed(name); return f ? f.url : ""; }
 function actOf(name) { return (activity && activity[urlOf(name)]) || null; }
 // Nom actuel du flux d'un article (il a pu être renommé), sinon celui noté à la lecture
-function groupOf(a) { const f = feeds.find((x) => x.url === a.flux); return f ? f.group : a.groupe || ""; }
+function groupOf(a) { const f = feeds.find((x) => x.url === a.flux); return f ? f.group : a.dossier || ""; }
 function fluxOf(a) { const f = feeds.find((x) => x.url === a.flux); return f ? f.account : a.nom || "flux retiré"; }
 
 // ---------- API GitHub ----------
@@ -1096,7 +1102,7 @@ async function save() {
   try {
     const changes = {}, labels = [];
     if (feedsDirty()) { changes[FEEDS_PATH] = serializeFeeds(); labels.push("flux"); }
-    if (groupsDirty()) { changes[GROUPS_PATH] = serializeGroups(); labels.push("groupes"); }
+    if (groupsDirty()) { changes[GROUPS_PATH] = serializeGroups(); labels.push("dossiers"); }
     if (relaysDirty()) { changes[RELAYS_PATH] = serializeRelays(); labels.push("relais"); }
     // Rangement du fichier (ordre, titres) : mis à jour avec n'importe quel enregistrement, sans compter comme une modification
     if (filtersDirty() || (filtersSha && serializeFilters() !== filtersRaw)) { changes[FILTERS_PATH] = serializeFilters(); if (filtersDirty()) labels.push("filtres"); }
@@ -1343,7 +1349,7 @@ function loadProfiles() {
   if (list.length) fetchProfiles(list);
 }
 function nostrNpub() { return npubs.compte || null; }
-const GROUP_PATHS = SECTION_ICONS.groupe;
+const GROUP_PATHS = SECTION_ICONS.dossier;
 function groupIcon() { return el("div", { class: "si" }, svgIcon(GROUP_PATHS)); } // même icône que les barres de titre des autres onglets
 function avatar(account, cls) {
   const p = profiles[account.startsWith("npub1") ? account : nostrNpub()];
@@ -1417,7 +1423,7 @@ function secretButton(secret) {
   return b;
 }
 
-// Mode « Réorganiser » : flèches ↑ ↓ pour les groupes, et pour les flux dans leur groupe
+// Mode « Réorganiser » : flèches ↑ ↓ pour les dossiers, et pour les flux dans leur dossier
 let reorderMode = false;
 function swap(list, i, j) { [list[i], list[j]] = [list[j], list[i]]; }
 function moveGroup(k, step) { if (groups[k + step]) { swap(groups, k, k + step); render(); } }
@@ -1443,10 +1449,12 @@ function renderAccounts() {
     const mine = feeds.filter((f) => f.group === (g ? g.name : "")), tags = g ? g.tags.split(/\s+/).filter(Boolean) : [];
     const card = el("div", { class: "card", "data-theme": g ? g.name : "" });
     card.append(el("div", { class: "head mid" }, groupIcon(),
-      el("div", { class: "grow" }, el("div", { class: "name" }, g ? g.name : "Sans groupe", g && g.pause ? el("span", { class: "badge warn", style: "margin-left:8px" }, "en pause") : null),
-        el("div", { class: "sd" }, [mine.length ? plural(mine.length, "flux", "flux") : "aucun flux", ...tags.map((t) => "#" + t)].join(" · "))),
+      el("div", { class: "grow" }, el("div", { class: "name" }, g ? g.name : "Sans dossier", g && g.pause ? el("span", { class: "badge warn", style: "margin-left:8px" }, "en pause") : null)),
       ...(!g ? [] : reorderMode ? [arrow(true, g.name, k === 0, () => moveGroup(k, -1)), arrow(false, g.name, k === groups.length - 1, () => moveGroup(k, 1))]
-        : [el("button", { type: "button", class: "edit txt", "aria-label": "Modifier le groupe " + g.name, onclick: () => openForm({ mode: "group-edit", index: k }) }, "Modifier")])));
+        : [el("button", { type: "button", class: "edit txt", "aria-label": "Modifier le dossier " + g.name, onclick: () => openForm({ mode: "group-edit", index: k }) }, "Modifier")])),
+      // Sous le nom : le nombre de flux, puis les hashtags du dossier
+      el("div", { class: "ginfo sd" }, el("div", { class: "feed-url" }, sectionIcon("rss"), el("span", {}, mine.length ? mine.length + " flux RSS" : "Aucun flux RSS")),
+        g ? el("div", {}, tags.length ? tags.map((t) => "#" + t).join(" ") : "Aucun hashtag pour ce dossier") : null));
     mine.forEach((f, n) => {
       if (reorderMode) {
         card.append(el("div", { class: "item ro", style: "padding:2px 0" }, el("div", { class: "em", style: "align-self:center" }, f.emoji || ""), el("div", { class: "grow line", style: "color:var(--text)" }, f.account),
@@ -1472,7 +1480,7 @@ function renderAccounts() {
 
 // Mode « Réorganiser » des comptes Nostr : l'ordre est celui des lignes « compte » de nostr.txt
 // (utilisé par la page seulement : select-nostr-feed ne dépend pas de cet ordre)
-// Un flux dans la carte de son groupe : une ligne ; touchée, elle montre ses réglages et ses filtres
+// Un flux dans la carte de son dossier : une ligne ; touchée, elle montre ses réglages et ses filtres
 function feedRow(f, saved, last) {
   const acc = f.account, i = feeds.indexOf(f), open = openFilterCards.has(acc), a = actOf(acc), bad = a && a.lancement && (a.lancement.flux_erreur || []).length;
   const nf = filters.filter((x) => x.compte === acc && x.type !== "ignorer").length;
@@ -1485,7 +1493,7 @@ function feedRow(f, saved, last) {
   if (!open) return [row];
   const tags = f.tags.split(/\s+/).filter(Boolean);
   const body = el("div", { class: "fbody fcard" + (last ? " last" : ""), "data-group": acc },
-    el("div", { class: "muted small", style: "overflow-wrap:anywhere" }, f.url.replace(/^https?:\/\/(www\.)?/, "")),
+    el("div", { class: "muted small feed-url" }, sectionIcon("rss"), el("span", {}, f.url.replace(/^https?:\/\/(www\.)?/, ""))),
     el("div", { class: "chips" }, ...tags.map((t) => el("span", { class: "badge tag" }, "#" + t)),
       el("span", { class: "badge neutral" }, f.cat ? "catégories en hashtags" : "sans catégories"),
       el("span", { class: "badge neutral" }, f.max ? f.max + (f.max === "1" ? " article maximum" : " articles maximum") : "tous les articles")),
@@ -1544,7 +1552,7 @@ function filterRules(g) {
 }
 function filterCard(g) {
   const own = filters.filter((f) => f.compte === g && f.type !== "ignorer").length, isOpen = openFilterCards.has(g);
-  const head = g ? sectionHead("groupe", g, "Filtres d'un flux absent de la liste") : sectionHead("tous", "Filtres communs", own ? plural(own, "règle", "règles") + ", pour tous les flux" : "Pour tous les flux");
+  const head = g ? sectionHead("dossier", g, "Filtres d'un flux absent de la liste") : sectionHead("tous", "Filtres communs", own ? plural(own, "règle", "règles") + ", pour tous les flux" : "Pour tous les flux");
   head.append(chevron(isOpen)); head.setAttribute("aria-expanded", String(isOpen));
   clickable(head, () => { isOpen ? openFilterCards.delete(g) : openFilterCards.add(g); renderAccounts(); });
   const card = el("div", { class: "card fcard" + (isOpen ? "" : " folded"), "data-group": g }, head);
@@ -1608,7 +1616,7 @@ function renderActivity() {
     const st = activityStatus(acc, a);
     const day = (a && a.jours && a.jours[today]) || { notes: 0, exclus: 0, doublons: 0, max: 0 };
     let sub;
-    if (isPaused(acc)) sub = "groupe en pause · flux non lu";
+    if (isPaused(acc)) sub = "dossier en pause · flux non lu";
     else if (!a || !a.lancement) sub = "pas encore d'activité enregistrée";
     else sub = [el("div", {}, plural(day.notes, "publication", "publications") + " aujourd'hui"),
       el("div", {}, lastPublication(a.derniere))]; // deux lignes, sans séparateur
@@ -1859,7 +1867,7 @@ function showTab(name) {
 // Trois vues : connect (jeton), articles (la liste à valider) et main (l'administration)
 let currentView = "connect";
 function setHash(h) { try { history.replaceState(null, "", "#" + h); } catch (e) {} }
-// Bouton à droite du titre : « Chercher » dans Publications, « + Groupe » dans l'onglet Flux
+// Bouton à droite du titre : « Chercher » dans Publications, « + Dossier » dans l'onglet Flux
 function titleButtons() {
   $("btn-run-complet").classList.toggle("hidden", currentView !== "articles");
   $("btn-new-group").classList.toggle("hidden", currentView !== "main" || currentTab !== "flux" || reorderMode);
@@ -1883,13 +1891,13 @@ function openForm(state) {
   editing = state;
   const kind = state.mode === "token-exp" ? "exp" : state.mode.split("-")[0]; // group, feed, relay, filter ou exp
   const f = state.mode === "feed-edit" ? feeds[state.index] : null;
-  $("form-title").textContent = { "token-exp": "Expiration du jeton", "group-new": "Nouveau groupe", "group-edit": "Modifier le groupe", "feed-new": "Nouveau flux", "feed-edit": "Modifier le flux",
+  $("form-title").textContent = { "token-exp": "Expiration du jeton", "group-new": "Nouveau dossier", "group-edit": "Modifier le dossier", "feed-new": "Nouveau flux", "feed-edit": "Modifier le flux",
     "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais", "filter-new": "Ajouter un filtre", "filter-edit": "Modifier le filtre" }[state.mode];
   for (const k of ["group", "feed", "relay", "filter", "exp"]) $("form-" + k + "-wrap").classList.toggle("hidden", k !== kind);
   $("f-exp").value = tokenExp;
   const gr = state.mode === "group-edit" ? groups[state.index] : null;
   $("f-gname").value = gr ? gr.name : ""; $("f-gtags").value = gr ? gr.tags.split(/\s+/).filter(Boolean).map((t) => "#" + t).join(" ") : ""; $("f-gpause").checked = !!gr && gr.pause;
-  $("f-group").replaceChildren(...groups.map((g) => el("option", { value: g.name }, g.name)), el("option", { value: "" }, "Sans groupe"));
+  $("f-group").replaceChildren(...groups.map((g) => el("option", { value: g.name }, g.name)), el("option", { value: "" }, "Sans dossier"));
   $("f-group").value = f ? f.group : state.group || "";
   if (kind === "filter") {
     const fl = state.mode === "filter-edit" ? filters[state.index] : { compte: state.compte || "", type: "exclure", champ: "url", texte: "" };
@@ -1935,7 +1943,7 @@ function submitForm() {
     const name = $("f-gname").value.trim().toLowerCase(), k = m === "group-edit" ? editing.index : -1;
     const gtags = $("f-gtags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean);
     if (!GROUP_RE.test(name)) return err("Nom invalide : un seul mot, avec des lettres, des chiffres, - ou _.");
-    if (groups.some((g, i) => g.name === name && i !== k)) return err("Ce groupe existe déjà.");
+    if (groups.some((g, i) => g.name === name && i !== k)) return err("Ce dossier existe déjà.");
     if (gtags.some((t) => /#/.test(t))) return err("Hashtags invalides.");
     const item = { name, tags: gtags.join(" "), pause: $("f-gpause").checked };
     if (k < 0) groups.push(item);
@@ -2004,7 +2012,7 @@ function submitForm() {
 function deleteFromForm() {
   if (editing.mode === "group-edit") {
     const g = groups[editing.index], n = feeds.filter((f) => f.group === g.name).length;
-    if (!confirm(`Supprimer le groupe « ${g.name} » ?` + (n ? ` ${n > 1 ? "Ses " + n + " flux sont gardés" : "Son flux est gardé"}, dans « Sans groupe ».` : ""))) return;
+    if (!confirm(`Supprimer le dossier « ${g.name} » ?` + (n ? ` ${n > 1 ? "Ses " + n + " flux sont gardés" : "Son flux est gardé"}, dans « Sans dossier ».` : ""))) return;
     for (const f of feeds) if (f.group === g.name) f.group = "";
     groups.splice(editing.index, 1); closeForm(); render(); return;
   }
@@ -2207,11 +2215,11 @@ function renderArticles() {
     t.classList.toggle("on", on); t.setAttribute("aria-selected", String(on));
     t.textContent = { attente: "À valider", valide: "Validées", ecarte: "Écartées" }[t.dataset.atab] + (n && t.dataset.atab !== "ecarte" ? " (" + n + ")" : "");
   }
-  // Choix affiché : tout, un groupe (g:nom) ou un flux (f:nom)
+  // Choix affiché : tout, un dossier (g:nom) ou un flux (f:nom)
   const names = [...new Set([...accountsInOrder(), ...(queue || []).map(fluxOf)])], themes = [...new Set([...groups.map((g) => g.name), ...(queue || []).map(groupOf)])].filter(Boolean);
   if (agroup && !(agroup[0] === "g" ? themes : names).includes(agroup.slice(2))) agroup = "";
   const opts = (label, p, list) => list.length ? [el("optgroup", { label }, ...list.map((n) => el("option", { value: p + n }, n)))] : [];
-  $("a-group").replaceChildren(el("option", { value: "" }, "Tous les flux"), ...opts("Groupes", "g:", themes), ...opts("Flux", "f:", names));
+  $("a-group").replaceChildren(el("option", { value: "" }, "Tous les flux"), ...opts("Dossiers", "g:", themes), ...opts("Flux", "f:", names));
   $("a-group").value = agroup; $("a-group").classList.toggle("hidden", names.length < 2);
   const shown = (a) => !agroup || (agroup[0] === "g" ? groupOf(a) : fluxOf(a)) === agroup.slice(2);
   $("a-info").textContent = { attente: "Les plus récents d'abord",
@@ -2226,7 +2234,7 @@ function renderArticles() {
   else if (atab === "ecarte") list.sort((x, y) => y.depuis - x.depuis || y.date - x.date);
   else list.sort((x, y) => y.date - x.date);
   if (atab === "valide" && list.length) box.append(el("div", { class: "alab" }, "En attente de publication"));
-  if (!list.length) box.append(info({ attente: !accountsInOrder().length ? "Aucun flux pour l'instant. Ajoute un groupe et ses flux dans Administration, puis relie Clave dans les Réglages."
+  if (!list.length) box.append(info({ attente: !accountsInOrder().length ? "Aucun flux pour l'instant. Ajoute un dossier et ses flux dans Administration, puis relie Clave dans les Réglages."
     : "Rien à valider. Les nouveaux articles arriveront à la prochaine lecture des flux.",
     valide: "Aucune note en attente de publication.", ecarte: "Aucun article écarté." }[atab]));
   box.append(...list.slice(0, ashown).map(articleCard));

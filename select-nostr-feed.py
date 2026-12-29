@@ -17,8 +17,8 @@ Utilisation :
   python select-nostr-feed.py --analyse     -> liste tous les articles des flux, pour choisir des filtres
 
 Fichiers de réglage (branche main, gérés par la page) :
-  feeds.txt     une ligne par flux : adresse-du-flux nom emoji #hashtags groupe=theme
-  groupes.txt   groupes de flux par thème : hashtags communs, pause (facultatif)
+  feeds.txt     une ligne par flux : adresse-du-flux nom emoji #hashtags dossier=theme
+  dossiers.txt   dossiers de flux par thème : hashtags communs, pause (facultatif)
   relays.txt    relais où chercher la liste de relais du compte Nostr
   settings.txt  fréquence de lecture, intervalle entre deux notes, durée de garde, mention client
   filtres.txt   règles d'exclusion et d'inclusion, communes ou propres à un flux
@@ -56,7 +56,7 @@ KEEP_SEEN = 500        # ids mémorisés par flux
 KEEP_LINKS = 5000      # liens déjà proposés, tous flux confondus
 BASE = Path(__file__).resolve().parent
 FEEDS_FILE = BASE / "feeds.txt"
-GROUPS_FILE = BASE / "groupes.txt"
+GROUPS_FILE = BASE / "dossiers.txt"
 SETTINGS_FILE = BASE / "settings.txt"
 RELAYS_FILE = BASE / "relays.txt"
 FILTERS_FILE = BASE / "filtres.txt"
@@ -691,8 +691,8 @@ def parse_feed_line(line):
             if value not in ("oui", "non"):
                 return f"« {tok} » invalide : categories=oui ou categories=non"
             categories = value == "oui"
-        elif tok.lower().startswith("groupe="):
-            theme = tok[7:].lower()
+        elif tok.lower().startswith("dossier="):
+            theme = tok[8:].lower()
             if not GROUP_RE.match(theme):
                 return f"« {tok} » invalide : lettres, chiffres, - ou _"
         elif tok.lower().startswith("max="):
@@ -710,11 +710,11 @@ def parse_feed_line(line):
         else:
             return f"« {tok} » n'est ni un emoji ni un hashtag (un hashtag commence par #)"
     return {"url": url, "account": account, "emoji": emoji, "hashtags": hashtags,
-            "max": limit, "categories": categories, "groupe": theme}
+            "max": limit, "categories": categories, "dossier": theme}
 
 
 def load_groups():
-    """groupes.txt (facultatif), une ligne par groupe : « nom [#hashtag ...] [pause] » -> {nom: {hashtags, pause}}"""
+    """dossiers.txt (facultatif), une ligne par dossier : « nom [#hashtag ...] [pause] » -> {nom: {hashtags, pause}}"""
     groups = {}
     if not GROUPS_FILE.exists():
         return groups
@@ -724,7 +724,7 @@ def load_groups():
             continue
         name, *rest = line.split()
         if not GROUP_RE.match(name) or not all(t.lower() == "pause" or (t.startswith("#") and len(t) > 1) for t in rest):
-            sys.exit(f"groupes.txt ligne {num} : format attendu « nom #hashtags pause » :\n  {line}")
+            sys.exit(f"dossiers.txt ligne {num} : format attendu « nom #hashtags pause » :\n  {line}")
         groups[name.lower()] = {"hashtags": [t[1:] for t in rest if t.startswith("#")],
                                 "pause": any(t.lower() == "pause" for t in rest)}
     return groups
@@ -733,7 +733,7 @@ def load_groups():
 def load_feeds():
     """Lit feeds.txt : une ligne par flux.
 
-        adresse-du-flux  nom  emoji  #hashtag #hashtag  max=N  categories=non  groupe=theme
+        adresse-du-flux  nom  emoji  #hashtag #hashtag  max=N  categories=non  dossier=theme
 
     Tout est facultatif sauf l'adresse et le nom. max=N : articles maximum par lecture.
     categories=non : pas de hashtags tirés des catégories de l'article.
@@ -748,8 +748,8 @@ def load_feeds():
         feed = parse_feed_line(line)
         if isinstance(feed, str):
             sys.exit(f"feeds.txt ligne {num} : {feed} :\n  {line}")
-        group_cfg = groups.get(feed["groupe"], {"hashtags": [], "pause": False})
-        feed["hashtags"] = feed["hashtags"] + group_cfg["hashtags"]  # ceux du flux d'abord, puis ceux du groupe
+        group_cfg = groups.get(feed["dossier"], {"hashtags": [], "pause": False})
+        feed["hashtags"] = feed["hashtags"] + group_cfg["hashtags"]  # ceux du flux d'abord, puis ceux du dossier
         feed["pause"] = group_cfg["pause"]
         accounts.setdefault(feed["account"], []).append(feed)
     return accounts
@@ -927,7 +927,7 @@ def link_preview(e, link, budget):
 
 
 # ---------------------------------------------------------- liste d'attente (attente.json)
-# Un article : id, nom (du flux), groupe, flux (adresse), titre, lien, date (parution), note (texte proposé), texte (version
+# Un article : id, nom (du flux), dossier, flux (adresse), titre, lien, date (parution), note (texte proposé), texte (version
 # personnalisée, si elle existe), statut, depuis (date du statut), motif, echecs, publie_sur.
 #   statut : attente -> valide -> publie, ou ecarte (motif : manuel, expire)
 def load_queue():
@@ -1270,7 +1270,7 @@ def read_feeds(groups, filters, state, articles, journal):
             if feed["pause"]:
                 # Mémoire effacée : à la reprise, les articles parus pendant la pause sont mémorisés sans être proposés
                 vus.pop(url, None)
-                print(color("  groupe en pause : flux non lu", GRAY))
+                print(color("  dossier en pause : flux non lu", GRAY))
                 continue
             act = activity_for(state, url, day)
             today = act["jours"][day]
@@ -1319,7 +1319,7 @@ def read_feeds(groups, filters, state, articles, journal):
                     links.insert(0, link)
                 articles.append({
                     "id": hashlib.sha256(f"{url}|{entry_id(e)}".encode()).hexdigest()[:20],
-                    "nom": name, "groupe": feed["groupe"], "flux": url, "titre": clean_text(e.get("title"))[:300], "lien": link,
+                    "nom": name, "dossier": feed["dossier"], "flux": url, "titre": clean_text(e.get("title"))[:300], "lien": link,
                     "date": published_at(e, now), "apercu": link_preview(e, link, budget),
                     "note": format_note(e, feed), "statut": "attente", "depuis": now})
                 added += 1

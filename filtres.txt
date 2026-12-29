@@ -44,7 +44,7 @@ url: /contenu-sponsorisé/
 url: /contenus-sponsorisés/
 url: /guide-achat/
 
-# ========== GROUPE medias-de-droite ==========
+# ========== DOSSIER medias-de-droite ==========
 
 # --- bvoltaire ---
 # Exclure

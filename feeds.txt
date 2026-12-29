@@ -1,18 +1,18 @@
 # select-nostr-feed : flux à lire, une ligne par flux :
-#   adresse-du-flux  nom  emoji  #hashtag #hashtag  max=N  categories=non  groupe=theme
+#   adresse-du-flux  nom  emoji  #hashtag #hashtag  max=N  categories=non  dossier=theme
 # Seuls l'adresse et le nom sont obligatoires. Ce fichier est géré par la page.
 # max=N : au plus N articles de ce flux proposés à chaque lecture (les plus récents).
 # categories=non : pas de hashtags tirés des catégories de l'article.
-# groupe=theme : groupe du flux (voir groupes.txt).
+# dossier=theme : dossier du flux (voir dossiers.txt).
 
-https://www.cointribune.com/feed/ cointribune categories=non groupe=cryptos
-https://journalducoin.com/feed/ journalducoin categories=non groupe=cryptos
+https://www.cointribune.com/feed/ cointribune categories=non dossier=cryptos
+https://journalducoin.com/feed/ journalducoin categories=non dossier=cryptos
 
-https://www.bvoltaire.fr/feed/ bvoltaire categories=non groupe=medias-de-droite
-https://www.ojim.fr/feed/ ojim categories=non groupe=medias-de-droite
-https://contrepoints.org/feed/ contrepoints categories=non groupe=medias-de-droite
-https://lincorrect.org/feed/ lincorrect categories=non groupe=medias-de-droite
-https://www.causeur.fr/feed causeur categories=non groupe=medias-de-droite
-https://tvl.fr/linfo-continue/feed tvlactu categories=non groupe=medias-de-droite
-https://tvl.fr/feed tvlibertes categories=non groupe=medias-de-droite
-https://institutdeslibertes.org/feed/ institut-libertes categories=non groupe=medias-de-droite
+https://www.bvoltaire.fr/feed/ bvoltaire categories=non dossier=medias-de-droite
+https://www.ojim.fr/feed/ ojim categories=non dossier=medias-de-droite
+https://contrepoints.org/feed/ contrepoints categories=non dossier=medias-de-droite
+https://lincorrect.org/feed/ lincorrect categories=non dossier=medias-de-droite
+https://www.causeur.fr/feed causeur categories=non dossier=medias-de-droite
+https://tvl.fr/linfo-continue/feed tvlactu categories=non dossier=medias-de-droite
+https://tvl.fr/feed tvlibertes categories=non dossier=medias-de-droite
+https://institutdeslibertes.org/feed/ institut-libertes categories=non dossier=medias-de-droite
