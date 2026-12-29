@@ -34,6 +34,22 @@
    "statut": "ecarte",
    "depuis": 1798565502,
    "motif": "manuel"
+  },
+  {
+   "id": "cda6ef7056d5e2202a90",
+   "nom": "bvoltaire",
+   "groupe": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Le protoxyde d’azote fabrique des automobilistes tueurs, mais le gouvernement regarde ailleurs",
+   "lien": "https://www.bvoltaire.fr/le-protoxyde-dazote-fabrique-des-automobilistes-tueurs-mais-le-gouvernement-regarde-ailleurs/",
+   "date": 1798565933,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/protoxyde-dazote-616x347.png",
+    "resume": "Face au danger et à l’inertie des pouvoirs publics, 40 millions d’automobilistes lance l’opération #Prothomicide."
+   },
+   "note": "Le protoxyde d’azote fabrique des automobilistes tueurs, mais le gouvernement regarde ailleurs\n\nhttps://www.bvoltaire.fr/le-protoxyde-dazote-fabrique-des-automobilistes-tueurs-mais-le-gouvernement-regarde-ailleurs/",
+   "statut": "attente",
+   "depuis": 1798566149
   }
  ]
 }

@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   10,
-  2997608
+  2997610
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/le-protoxyde-dazote-fabrique-des-automobilistes-tueurs-mais-le-gouvernement-regarde-ailleurs/",
   "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
   "https://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/"
  ],
@@ -41,6 +42,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=940973",
    "https://www.bvoltaire.fr/?p=940965",
    "https://www.bvoltaire.fr/?p=940731",
    "https://www.bvoltaire.fr/?p=940943",
@@ -108,7 +110,7 @@
     }
    },
    "lancement": {
-    "t": 1798565361,
+    "t": 1798566149,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -118,14 +120,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798565361,
+    "t": 1798566149,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -141,7 +143,7 @@
     }
    },
    "lancement": {
-    "t": 1798565361,
+    "t": 1798566149,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
