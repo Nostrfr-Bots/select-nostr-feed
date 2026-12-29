@@ -152,6 +152,31 @@ rugby seulement categorie: Rugby
 rugby ignorer url: /sport/      la règle commune « url: /sport/ » ne s'applique pas à rugby
 ```
 
+La page range le fichier toute seule : d'abord les règles de tous les flux, puis groupe par groupe et flux par flux.
+Dans chaque bloc, les règles suivent le même ordre : catégorie, titre, URL.
+
+```
+# ========== TOUS LES FLUX ==========
+
+# Exclure
+titre: horoscope
+url: /sport/
+
+# ========== GROUPE politique ==========
+
+# --- gazette ---
+gazette inclusion: oui
+# Retenir seulement
+gazette seulement categorie: Politique
+gazette seulement titre: budget
+
+# Exclure
+gazette titre: sondage
+gazette url: /culture/
+```
+
+Les titres (lignes qui commencent par `#`) servent à la lecture : le bot les ignore, et la page les réécrit.
+
 - Sans la ligne `inclusion: oui`, les règles `seulement` du flux sont en pause.
 - Avec `inclusion: oui` mais aucune règle `seulement`, tout ce qui n'est pas exclu est retenu.
 - `seulement`, `ignorer` et `inclusion` ne peuvent pas servir de nom de flux.

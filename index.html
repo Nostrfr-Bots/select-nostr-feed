@@ -660,7 +660,8 @@ let header = [];        // lignes de commentaire en tête de feeds.txt (conserv�
 let feeds = [];         // [{account, emoji, url, tags, max, cat}]
 let invalidLines = [];  // lignes non comprises (conservées en commentaire)
 let otherComments = []; // commentaires placés après les flux (conservés à la fin)
-let filtersSha = null, filtersSaved = "", filtersHeader = [], filtersInvalid = [];
+let filtersSha = null, filtersRaw = "", filtersSaved = "", // filtersRaw : le fichier tel qu'il est sur GitHub
+    filtersHeader = [], filtersInvalid = [];
 let filters = []; // [{compte, type: "exclure"|"seulement"|"ignorer", champ, texte}] ; compte "" = tous les flux
 const DEFAULT_FREQ = "20";
 let settingsSha = null, settingsSaved = "";
@@ -917,8 +918,8 @@ function renderSettingsInputs() {
 }
 
 // ---------- filtres.txt <-> données (mêmes règles que select-nostr-feed.py) ----------
-//   [compte] champ: texte          exclusion (sans compte : pour tous les flux)
-//   compte seulement champ: texte  inclusion (publier seulement si…)
+//   [flux] champ: texte          exclusion (sans nom de flux : pour tous les flux)
+//   flux seulement champ: texte  inclusion (retenir seulement si…)
 //   flux ignorer champ: texte    règle commune désactivée pour ce flux
 //   flux inclusion: oui          filtres d'inclusion activés pour ce flux
 const RULE_RE = /^([^:]*?)\s*\b(url|titre|cat[eé]gories?)\s*:\s*(.+)$/i;
@@ -942,7 +943,8 @@ const OLD_FILTERS_HEADER = [
   "# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).",
   "# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».",
   "# Les articles exclus sont mémorisés sans être publiés."];
-const SECTION_COMMENTS = ["# Pour tous les flux", "# Pour un flux seulement", "# Lignes non comprises par la page d'administration :"];
+const INVALID_TITLE = "# Lignes non comprises par la page d'administration :";
+const FIELD_ORDER = ["categorie", "titre", "url"]; // ordre des règles, dans le fichier et sur la page
 function norm(t) { return (t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 // Une ligne de règle -> {compte, type, champ, texte}, ou null si elle n'est pas comprise
 function parseRule(line) {
@@ -954,11 +956,13 @@ function parseRule(line) {
 }
 function parseFilters(text) {
   filtersHeader = []; filters = []; filtersInvalid = []; inclusionOn = [];
-  let inHeader = true;
+  let inHeader = true, inInvalid = false;
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
     if (!line) { inHeader = false; continue; }
-    if (SECTION_COMMENTS.includes(line)) { inHeader = false; continue; } // titres de section : réécrits à l'enregistrement
+    if (line === INVALID_TITLE) { inHeader = false; inInvalid = true; continue; }
+    if (inInvalid && line.startsWith("# ")) { filtersInvalid.push(line.slice(2)); continue; } // gardées d'un enregistrement à l'autre
+    // Les titres de section (après l'en-tête) sont ignorés ici et réécrits à l'enregistrement
     if (line.startsWith("#")) { if (inHeader) filtersHeader.push(raw.replace(/\s+$/, "")); continue; }
     inHeader = false;
     const sw = line.match(SWITCH_RE);
@@ -966,17 +970,39 @@ function parseFilters(text) {
     const f = parseRule(line);
     if (f) filters.push(f); else filtersInvalid.push(line);
   }
+  sortFilters();
 }
+// Catégorie, titre puis URL ; à type égal, l'ordre d'ajout est gardé
+function sortFilters() { filters.sort((a, b) => FIELD_ORDER.indexOf(a.champ) - FIELD_ORDER.indexOf(b.champ)); }
 function filterLine(f) { return (f.compte ? f.compte + " " : "") + (f.type === "exclure" ? "" : f.type + " ") + f.champ + ": " + f.texte; }
 function switchLine(a) { return a + " inclusion: oui"; }
 function currentFilterLines() { return [...inclusionOn.map(switchLine), ...filters.map(filterLine)]; }
+// Fichier rangé par groupe puis par flux (même ordre que la page), chaque bloc par catégorie, titre, URL
 function serializeFilters() {
   const oldHeader = filtersHeader.join("\n") === OLD_FILTERS_HEADER.join("\n");
   const out = [...(filtersHeader.length && !oldHeader ? filtersHeader : DEFAULT_FILTERS_HEADER), ""];
-  const all = filters.filter((f) => !f.compte), one = filters.filter((f) => f.compte);
-  if (all.length) out.push("# Pour tous les flux", ...all.map(filterLine), "");
-  if (one.length || inclusionOn.length) out.push("# Pour un flux seulement", ...inclusionOn.map(switchLine), ...one.map(filterLine), "");
-  if (filtersInvalid.length) out.push("# Lignes non comprises par la page d'administration :", ...filtersInvalid.map((l) => "# " + l), "");
+  const sorted = [...filters].sort((a, b) => FIELD_ORDER.indexOf(a.champ) - FIELD_ORDER.indexOf(b.champ));
+  const title = (t) => out.push("# ========== " + t + " ==========", "");
+  const block = (label, list) => { if (list.length) out.push(label, ...list.map(filterLine), ""); };
+  const common = sorted.filter((f) => !f.compte);
+  if (common.length) { title("TOUS LES FLUX"); block("# Exclure", common); }
+  const writeFeed = (name) => {
+    const own = (type) => sorted.filter((f) => f.compte === name && f.type === type), on = inclusionOn.includes(name);
+    out.push("# --- " + name + " ---");
+    if (on) out.push(switchLine(name));
+    block(on ? "# Retenir seulement" : "# Retenir seulement (en pause)", own("seulement"));
+    block("# Exclure", own("exclure"));
+    block("# Règles communes désactivées", own("ignorer"));
+    if (out[out.length - 1]) out.push("");
+  };
+  const used = new Set([...inclusionOn, ...filters.map((f) => f.compte)].filter(Boolean)), known = accountsInOrder();
+  for (const g of [...groups.map((x) => x.name), ""]) {
+    const names = known.filter((n) => used.has(n) && groupOfFeed(n) === g);
+    if (names.length) { title(g ? "GROUPE " + g : "SANS GROUPE"); names.forEach(writeFeed); }
+  }
+  const orphans = [...used].filter((n) => !known.includes(n));
+  if (orphans.length) { title("FLUX ABSENTS DE LA LISTE"); orphans.forEach(writeFeed); }
+  if (filtersInvalid.length) out.push(INVALID_TITLE, ...filtersInvalid.map((l) => "# " + l), "");
   return out.join("\n").replace(/\n+$/, "\n");
 }
 function savedFilterLines() {
@@ -1033,7 +1059,7 @@ async function loadAll() {
   relaysSha = rf.sha; parseRelays(decodeB64(rf.content));
   relaysSaved = serializeRelays();
   filtersSha = fl ? fl.sha : null; parseFilters(fl ? decodeB64(fl.content) : ""); // pas encore de filtres : fichier créé à l'enregistrement
-  filtersSaved = serializeFilters();
+  filtersRaw = fl ? decodeB64(fl.content) : ""; filtersSaved = serializeFilters();
   settingsSha = sf.sha; parseSettings(decodeB64(sf.content));
   settingsSaved = serializeSettings(); freqSaved = freq; interSaved = inter; expiSaved = expi; clientSaved = client.trim(); tokenExpSaved = tokenExp;
   renderSettingsInputs();
@@ -1072,14 +1098,15 @@ async function save() {
     if (feedsDirty()) { changes[FEEDS_PATH] = serializeFeeds(); labels.push("flux"); }
     if (groupsDirty()) { changes[GROUPS_PATH] = serializeGroups(); labels.push("groupes"); }
     if (relaysDirty()) { changes[RELAYS_PATH] = serializeRelays(); labels.push("relais"); }
-    if (filtersDirty()) { changes[FILTERS_PATH] = serializeFilters(); labels.push("filtres"); }
+    // Rangement du fichier (ordre, titres) : mis à jour avec n'importe quel enregistrement, sans compter comme une modification
+    if (filtersDirty() || (filtersSha && serializeFilters() !== filtersRaw)) { changes[FILTERS_PATH] = serializeFilters(); if (filtersDirty()) labels.push("filtres"); }
     if (settingsDirty()) { changes[SETTINGS_PATH] = serializeSettings(); labels.push("réglages"); }
     const shas = await commitFiles(changes, { [FEEDS_PATH]: fileSha, [GROUPS_PATH]: groupsSha, [RELAYS_PATH]: relaysSha, [FILTERS_PATH]: filtersSha,
       [SETTINGS_PATH]: settingsSha }, "select-nostr-feed (administration) : mise à jour des " + labels.join(", "));
     if (changes[FEEDS_PATH]) { fileSha = shas[FEEDS_PATH]; savedText = changes[FEEDS_PATH]; }
     if (changes[GROUPS_PATH]) { groupsSha = shas[GROUPS_PATH]; groupsSaved = changes[GROUPS_PATH]; }
     if (changes[RELAYS_PATH]) { relaysSha = shas[RELAYS_PATH]; relaysSaved = changes[RELAYS_PATH]; }
-    if (changes[FILTERS_PATH]) { filtersSha = shas[FILTERS_PATH]; filtersSaved = changes[FILTERS_PATH]; }
+    if (changes[FILTERS_PATH]) { filtersSha = shas[FILTERS_PATH]; filtersSaved = filtersRaw = changes[FILTERS_PATH]; }
     if (changes[SETTINGS_PATH]) { settingsSha = shas[SETTINGS_PATH]; settingsSaved = changes[SETTINGS_PATH]; freqSaved = freq; interSaved = inter; expiSaved = expi; clientSaved = client.trim(); tokenExpSaved = tokenExp; }
     notify("Enregistré. Les changements s'appliqueront au prochain lancement de select-nostr-feed.", "ok");
   } catch (e) {
@@ -1205,7 +1232,7 @@ function renderRuns() {
 function feedsDirty() { return serializeFeeds() !== savedText; }
 function relaysDirty() { return serializeRelays() !== relaysSaved; }
 function settingsDirty() { return serializeSettings() !== settingsSaved; }
-function filtersDirty() { return serializeFilters() !== filtersSaved; }
+function filtersDirty() { return [...currentFilterLines()].sort().join("\n") !== [...savedFilterLines()].sort().join("\n"); } // les règles, pas leur rangement
 function isDirty() { return loaded && (feedsDirty() || groupsDirty() || relaysDirty() || settingsDirty() || filtersDirty()); }
 function changeCount() {
   let n = 0;
@@ -1802,6 +1829,7 @@ function render() {
   const fl = freqLabel(freqSaved);
   $("freq-label").replaceChildren(svgIcon(CLOCK_PATHS), fl.charAt(0).toUpperCase() + fl.slice(1)); // horloge + fréquence
   $("conn-repo").textContent = cfg.repo;
+  sortFilters();
   renderAccounts();
   renderCompte();
   renderRelays();
