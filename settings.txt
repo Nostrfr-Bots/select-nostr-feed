@@ -8,3 +8,4 @@
 frequence: 20
 intervalle: 10
 expiration: 7
+client: Bot Test
