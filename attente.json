@@ -1,3 +1,36 @@
 {
- "articles": []
+ "articles": [
+  {
+   "id": "839e36790f7ddbac2c82",
+   "nom": "cointribune",
+   "groupe": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "IA : L’entreprise française Mistral confirme une intrusion dans ses sandboxes",
+   "lien": "https://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/",
+   "date": 1798563600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/mistral-intrusion-ia-vibe-sandboxes.png",
+    "resume": "Mistral confirme une intrusion dans des espaces de travail de Vibe créés les 3 et 4 novembre. Alertés le 24 décembre, les utilisateurs de cet outil IA doivent remplacer les secrets potentiellement…"
+   },
+   "note": "IA : L’entreprise française Mistral confirme une intrusion dans ses sandboxes\n\nhttps://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/",
+   "statut": "attente",
+   "depuis": 1798565361
+  },
+  {
+   "id": "4347a909639cbed6b6b1",
+   "nom": "bvoltaire",
+   "groupe": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] Cuba : Macron donne des leçons, Trump le renvoie dans ses buts",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
+   "date": 1798564007,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/07/trump-1-616x328.jpg",
+    "resume": "Notre président a pensé que l’attaque américaine sur Cuba serait pour lui l’occasion parfaite de briller."
+   },
+   "note": "[POINT DE VUE] Cuba : Macron donne des leçons, Trump le renvoie dans ses buts\n\nhttps://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
+   "statut": "attente",
+   "depuis": 1798565361
+  }
+ ]
 }

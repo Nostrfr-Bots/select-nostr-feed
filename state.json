@@ -20,11 +20,15 @@
  },
  "_dernier_creneau": [
   10,
-  2997606
+  2997608
  ],
- "_liens": [],
+ "_liens": [
+  "https://www.bvoltaire.fr/point-de-vue-cuba-macron-donne-des-lecons-trump-le-renvoie-dans-ses-buts/",
+  "https://www.cointribune.com/ia-lentreprise-francaise-mistral-confirme-une-intrusion-dans-ses-sandboxes/"
+ ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039246",
    "https://www.cointribune.com/?p=1039266",
    "https://www.cointribune.com/?p=1039220",
    "https://www.cointribune.com/?p=1039185",
@@ -37,6 +41,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=940965",
    "https://www.bvoltaire.fr/?p=940731",
    "https://www.bvoltaire.fr/?p=940943",
    "https://www.bvoltaire.fr/?p=940931",
@@ -96,14 +101,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798563632,
+    "t": 1798565361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -112,14 +117,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798563632,
+    "t": 1798565361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -135,14 +140,9 @@
     }
    },
    "lancement": {
-    "t": 1798563632,
+    "t": 1798565361,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.20minutes.fr/feeds/rss-une.xml",
-      "articles": 30
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  }
