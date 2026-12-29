@@ -44,3 +44,10 @@ url: /guide-achat/
 
 # Pour un flux seulement
 bvoltaire url: /test-test/
+ojim url: /test-test/
+contrepoints url: /test-test/
+lincorrect url: /test-test/
+causeur url: /test-test/
+tvlibertes1 url: /test-test/
+tvlibertes2 url: /test-test/
+institut-libertes url: /test-test/
