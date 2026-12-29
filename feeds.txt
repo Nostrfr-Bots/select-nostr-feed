@@ -6,3 +6,5 @@
 # groupe=theme : groupe du flux (voir groupes.txt).
 
 https://www.cointribune.com/feed/ cointribune categories=non groupe=cryptos
+
+https://www.bvoltaire.fr/feed/ bvoltaire categories=non groupe=medias-de-droite
