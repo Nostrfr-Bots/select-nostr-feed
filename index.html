@@ -329,11 +329,11 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .sh, .head, .card.compact .head, .fcard.dedans .sh { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
 .fcard .sh { min-height: 44px; } .fcard.folded { padding: 14px 0; } .fcard.folded .sh { padding: 0; }
 .sh > .si { display: none; }
-#communs:not(:empty) { border-bottom: 1px solid var(--line); margin-bottom: 14px; } /* séparation avec les dossiers */
+#communs:not(:empty) { border-bottom: 1px solid var(--line); } /* séparation avec les dossiers */
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
-svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-right: 6px; vertical-align: -.16em; } /* crayon des boutons Modifier */
+svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-right: 6px; vertical-align: -.16em; } /* icône devant le texte d'un bouton */
 .card > .head.mid { padding-bottom: 0; }
 .head > .si { width: 28px; height: 28px; margin-right: -4px; border-radius: 0; color: var(--accent); } /* icône devant le nom d'un dossier */
 .st { font-size: 18px; } .sd { font-size: 14px; }
@@ -346,7 +346,9 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 .badge { font-size: 13px; } .badge.neutral { background: none; }
 .chev { color: var(--muted); } .chev svg { width: 19px; height: 19px; }
 .edit.txt { width: auto; color: var(--muted); font-size: 16px; margin: 0; padding: 0; min-height: 44px; }
-.topbtns { display: flex; justify-content: flex-end; margin: 0; } .topbtns button { border: none; padding: 0; color: var(--muted); } .topbtns button.primary { color: var(--accent); background: none; }
+/* « Réorganiser les dossiers » et « + Dossier » : deux boutons sur la même ligne (l'un sous l'autre sur un très petit écran) */
+.topbtns { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; } .topbtns button { flex: 1 1 auto; font-size: 15px; padding: 8px 10px; white-space: nowrap; }
+#btn-reorder:not(.primary) { color: var(--accent); }
 .aseg { background: var(--card); } .savebar { box-shadow: none; }
 .sheet { border: 1px solid var(--line); border-bottom: none; } .sheet h2 { font-size: 22px; font-weight: 700; }
 .hrow { margin-top: 0; } #repo-label { display: none; } /* le dépôt est affiché dans Réglages, Avancé */
@@ -388,7 +390,6 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     <div class="titleline">
       <h1 id="page-title">Publications</h1>
       <button type="button" id="btn-run-complet" class="hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
-      <button type="button" id="btn-new-group" class="primary hidden" aria-label="Créer un dossier">+ Dossier</button>
     </div>
     <div class="hrow">
       <span class="sub" id="repo-label"></span>
@@ -446,7 +447,8 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     <div class="pane" id="tab-flux">
       <div id="communs"></div>
       <div class="topbtns">
-        <button id="btn-reorder" type="button">Réorganiser</button>
+        <button id="btn-reorder" type="button">Réorganiser les dossiers</button>
+        <button type="button" id="btn-new-group" class="primary" aria-label="Créer un dossier">+ Dossier</button>
       </div>
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
@@ -1448,7 +1450,8 @@ function renderAccounts() {
   if (feeds.length + groups.length < 2) reorderMode = false;
   // Boutons du haut : côte à côte ; un seul (pleine largeur) pendant la réorganisation ou s'il n'y a rien à réorganiser
   $("btn-reorder").classList.toggle("hidden", feeds.length + groups.length < 2);
-  $("btn-reorder").textContent = reorderMode ? "Terminé" : "Réorganiser";
+  $("btn-reorder").replaceChildren(...(reorderMode ? [svgIcon(["M5 12l5 5l10 -10"], "pen"), "Terminé"]
+    : [svgIcon(["M3 9l4 -4l4 4m-4 -4v14", "M21 15l-4 4l-4 -4m4 4v-14"], "pen"), "Réorganiser les dossiers"])); // flèches ↑↓
   $("btn-reorder").classList.toggle("primary", reorderMode);
   titleButtons();
   $("btn-reorder").parentElement.classList.toggle("one", reorderMode || feeds.length + groups.length < 2);
@@ -1883,10 +1886,10 @@ function showTab(name) {
 // Trois vues : connect (jeton), articles (la liste à valider) et main (l'administration)
 let currentView = "connect";
 function setHash(h) { try { history.replaceState(null, "", "#" + h); } catch (e) {} }
-// Bouton à droite du titre : « Chercher » dans Publications, « + Dossier » dans l'onglet Flux
+// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, masqué pendant la réorganisation
 function titleButtons() {
   $("btn-run-complet").classList.toggle("hidden", currentView !== "articles");
-  $("btn-new-group").classList.toggle("hidden", currentView !== "main" || currentTab !== "flux" || reorderMode);
+  $("btn-new-group").classList.toggle("hidden", reorderMode);
 }
 function showView(name) {
   currentView = name;
