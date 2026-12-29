@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   10,
-  2997639
+  2997642
  ],
  "_liens": [
   "https://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
@@ -231,10 +231,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -248,10 +255,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -280,10 +294,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -296,10 +317,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -312,10 +340,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -328,10 +363,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -344,10 +386,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -360,10 +409,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -376,16 +432,18 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
+    "t": 1798585513,
+    "flux_erreur": [],
     "nouveaux_flux": []
    }
   },
@@ -397,10 +455,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798583624,
+    "t": 1798585513,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
