@@ -8,3 +8,5 @@
 https://www.cointribune.com/feed/ cointribune categories=non groupe=cryptos
 
 https://www.bvoltaire.fr/feed/ bvoltaire categories=non groupe=medias-de-droite
+
+https://www.20minutes.fr/feeds/rss-une.xml 20minutes categories=non groupe=actus
