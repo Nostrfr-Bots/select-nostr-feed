@@ -119,6 +119,22 @@
    "statut": "ecarte",
    "depuis": 1798574312,
    "motif": "manuel"
+  },
+  {
+   "id": "f8d31a58fbc344482386",
+   "nom": "cointribune",
+   "groupe": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : Metaplanet lance une carte qui permet d’accumuler du BTC",
+   "lien": "https://www.cointribune.com/bitcoin-metaplanet-lance-une-carte-qui-permet-d-accumuler-du-btc/",
+   "date": 1798574400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Metaplanet-Card-Bitcoin.jpg",
+    "resume": "Metaplanet lance une carte de crédit pensée pour transformer les dépenses courantes en récompenses bitcoin. Baptisée « METAPLANET Card », cette offre marque un tournant concret pour l’entreprise…"
+   },
+   "note": "Bitcoin : Metaplanet lance une carte qui permet d’accumuler du BTC\n\nhttps://www.cointribune.com/bitcoin-metaplanet-lance-une-carte-qui-permet-d-accumuler-du-btc/",
+   "statut": "attente",
+   "depuis": 1798574858
   }
  ]
 }

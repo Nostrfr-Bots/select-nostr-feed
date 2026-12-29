@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   10,
-  2997620
+  2997624
  ],
  "_liens": [
+  "https://www.cointribune.com/bitcoin-metaplanet-lance-une-carte-qui-permet-d-accumuler-du-btc/",
   "https://www.bvoltaire.fr/34-chretiens-decapites-au-mozambique-leglise-denonce-des-persecutions/",
   "https://www.cointribune.com/zcash-anticipe-le-danger-quantique-et-devoile-une-mise-a-jour-strategique/",
   "https://www.bvoltaire.fr/domremy-le-maire-lance-un-appel-pour-sauver-lheritage-de-jeanne-darc/",
@@ -33,6 +34,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039279",
    "https://www.cointribune.com/?p=1039319",
    "https://www.cointribune.com/?p=1039237",
    "https://www.cointribune.com/?p=1039246",
@@ -205,14 +207,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 2,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -229,7 +231,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -261,7 +263,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -277,7 +279,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -293,7 +295,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -309,7 +311,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -325,7 +327,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -341,7 +343,7 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
+    "t": 1798574858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -357,8 +359,13 @@
     }
    },
    "lancement": {
-    "t": 1798572115,
-    "flux_erreur": [],
+    "t": 1798574858,
+    "flux_erreur": [
+     {
+      "url": "https://institutdeslibertes.org/feed/",
+      "raison": "réponse HTTP 415"
+     }
+    ],
     "nouveaux_flux": []
    }
   }
