@@ -209,3 +209,43 @@ tvlibertes url: /test-test/
 # --- institut-libertes ---
 # Exclure
 institut-libertes url: /test-test/
+
+
+
+tvlactu inclusion: oui
+tvlactu ignorer url: la-chronique-
+tvlactu seulement url: tvl.fr/actus/
+tvlactu url: /soutenez-tv-libertes
+tvlactu url: -vous-souhaite-un-joyeux-noel
+tvlactu url: /tvl-vous-souhaite-
+
+tvlibertes inclusion: oui
+tvlibertes ignorer url: la-chronique-
+tvlibertes seulement url: /alerte-generale-
+tvlibertes seulement url: bistro-libertes
+tvlibertes seulement url: /chocs-du-monde-
+tvlibertes seulement url: /contre-enquetes-
+tvlibertes seulement url: /derriere-le-decor-
+tvlibertes seulement url: i-media-
+tvlibertes seulement url: /le-samedi-politique-
+tvlibertes seulement url: /les-affranchis-
+tvlibertes seulement url: /les-conversations-
+tvlibertes seulement url: /conversations-inedites-
+tvlibertes seulement url: coleres-de-collard
+tvlibertes seulement url: /mes-libertes-politiques-
+tvlibertes seulement url: politique-eco
+tvlibertes seulement url: -a-clash-
+tvlibertes seulement url: /le-plus-d-elements-
+tvlibertes seulement url: /cette-annee-la-
+tvlibertes seulement url: /zoom-pierre-jovanovic-
+tvlibertes titre: [Rediffusion]
+tvlibertes titre: (Rediffusion)
+tvlibertes url: tvl.fr/actus/
+tvlibertes url: /soutenez-tv-libertes
+tvlibertes url: zoom-dete-
+tvlibertes url: -vous-souhaite-un-joyeux-noel
+tvlibertes url: /tvl-vous-souhaite-
+
+
+
+
