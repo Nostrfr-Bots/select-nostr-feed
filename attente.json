@@ -65,8 +65,8 @@
     "resume": "Alors que 2026 touche à sa fin, beaucoup d’investisseurs se demandent déjà ce que nous réserve Bitcoin en 2027. Plusieurs mois de consolidation nous attendent Mon scénario principal pour 2027 reste…"
    },
    "note": "Bitcoin en 2027 : Faut-il se préparer à plusieurs mois de marché baissier ?\n\nhttps://www.cointribune.com/bitcoin-en-2027-faut-il-se-preparer-a-plusieurs-mois-de-marche-baissier/",
-   "statut": "attente",
-   "depuis": 1798568592
+   "statut": "valide",
+   "depuis": 1798574312
   },
   {
    "id": "2064c32c47f00d20ec4d",
@@ -98,8 +98,8 @@
     "resume": "La menace des ordinateurs quantiques ne concerne plus seulement les infrastructures financières traditionnelles. Elle pousse aussi les réseaux blockchain à repenser leurs mécanismes de sécurité. Avec…"
    },
    "note": "Zcash anticipe le danger quantique et dévoile une mise à jour stratégique !\n\nhttps://www.cointribune.com/zcash-anticipe-le-danger-quantique-et-devoile-une-mise-a-jour-strategique/",
-   "statut": "attente",
-   "depuis": 1798572115
+   "statut": "valide",
+   "depuis": 1798574312
   },
   {
    "id": "ec692ad2228e7e4415bb",
@@ -114,8 +114,9 @@
     "resume": "Selon l'Église locale, 34 des fidèles enlevés lors d'une attaque djihadiste à Manlia ont été retrouvés décapités."
    },
    "note": "34 chrétiens décapités au Mozambique, l’Église dénonce des persécutions\n\nhttps://www.bvoltaire.fr/34-chretiens-decapites-au-mozambique-leglise-denonce-des-persecutions/",
-   "statut": "attente",
-   "depuis": 1798572115
+   "statut": "ecarte",
+   "depuis": 1798574312,
+   "motif": "manuel"
   }
  ]
 }
