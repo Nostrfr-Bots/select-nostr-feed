@@ -221,7 +221,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .ficon svg { width: 20px; height: 20px; } /* symbole RSS à la hauteur du nom du flux, en retrait sous le nom du dossier */
 .frow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 0; border-bottom: 1px solid #2a3f4c; font-size: 15px; }
 .flab { color: var(--muted); flex: none; } .fval { color: var(--text); text-align: right; min-width: 0; overflow-wrap: anywhere; } .fval.none { color: var(--muted); }
-.link.add.fedit { display: block; width: fit-content; margin-left: auto; text-align: right; } /* « Modifier le flux », à droite */
+.link.add.adroite { display: block; width: fit-content; margin-left: auto; text-align: right; } /* boutons de l'onglet Flux, à droite */
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
 .chev { color: var(--link); display: flex; align-items: center; flex-shrink: 0; }
@@ -329,6 +329,11 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .sh, .head, .card.compact .head, .fcard.dedans .sh { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
 .fcard .sh { min-height: 44px; } .fcard.folded { padding: 14px 0; } .fcard.folded .sh { padding: 0; }
 .sh > .si { display: none; }
+#communs:not(:empty) { border-bottom: 1px solid var(--line); margin-bottom: 14px; } /* séparation avec les dossiers */
+.nw { white-space: nowrap; }
+button:has(> svg.pen) { white-space: nowrap; }
+@media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
+svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-right: 6px; vertical-align: -.16em; } /* crayon des boutons Modifier */
 .card > .head.mid { padding-bottom: 0; }
 .head > .si { width: 28px; height: 28px; margin-right: -4px; border-radius: 0; color: var(--accent); } /* icône devant le nom d'un dossier */
 .st { font-size: 18px; } .sd { font-size: 14px; }
@@ -439,13 +444,13 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
 
     <!-- Flux et filtres -->
     <div class="pane" id="tab-flux">
+      <div id="communs"></div>
       <div class="topbtns">
         <button id="btn-reorder" type="button">Réorganiser</button>
       </div>
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
       <div id="invalid" class="card hidden"></div>
-      <div id="communs"></div>
       <button type="button" class="wide" id="btn-run-analyse">Tester les flux et les filtres</button>
       <div class="muted small" style="margin-top:8px">Liste tous les articles des flux, avec l'effet des filtres, sans rien enregistrer. Le résultat est dans le journal du lancement, onglet Suivi.</div>
     </div>
@@ -748,6 +753,8 @@ const SECTION_ICONS = {
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
 };
+// Crayon devant le texte des boutons « Modifier »
+function withPencil(text) { return [svgIcon(["M4 20h4l10.5 -10.5a2.8 2.8 0 0 0 -4 -4l-10.5 10.5v4", "M13.5 6.5l4 4"], "pen"), text]; }
 // Chevron › dessiné en SVG : centré verticalement, quelle que soit la police
 function chevron(open) { return el("span", { class: "chev" + (open ? " rot" : "") }, svgIcon(["M9 6l6 6l-6 6"])); }
 function sectionIcon(key) { return svgIcon(SECTION_ICONS[key] || []); }
@@ -1454,7 +1461,7 @@ function renderAccounts() {
     card.append(el("div", { class: "head mid" }, groupIcon(),
       el("div", { class: "grow" }, el("div", { class: "name" }, g ? g.name : "Sans dossier", g && g.pause ? el("span", { class: "badge warn", style: "margin-left:8px" }, "en pause") : null)),
       ...(!g ? [] : reorderMode ? [arrow(true, g.name, k === 0, () => moveGroup(k, -1)), arrow(false, g.name, k === groups.length - 1, () => moveGroup(k, 1))]
-        : [el("button", { type: "button", class: "edit txt", "aria-label": "Modifier le dossier " + g.name, onclick: () => openForm({ mode: "group-edit", index: k }) }, "Modifier")])),
+        : [el("button", { type: "button", class: "edit txt", "aria-label": "Modifier le dossier " + g.name, onclick: () => openForm({ mode: "group-edit", index: k }) }, ...withPencil("Modifier"))])),
       // Sous le nom : le nombre de flux, puis les hashtags du dossier
       el("div", { class: "ginfo sd" }, el("div", {}, mine.length ? mine.length + " flux RSS" : "Aucun flux RSS"),
         g ? el("div", tags.length ? { class: "gtags" } : {}, tags.length ? tags.map((t) => "#" + t).join(" ") : "Aucun hashtag pour ce dossier") : null));
@@ -1464,7 +1471,7 @@ function renderAccounts() {
           arrow(true, f.account, n === 0, () => moveFeed(f, -1)), arrow(false, f.account, n === mine.length - 1, () => moveFeed(f, 1))));
       } else card.append(...feedRow(f, saved, n === mine.length - 1 && !g));
     });
-    if (!reorderMode && g) card.append(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "feed-new", group: g.name }) }, "+ Ajouter un flux"));
+    if (!reorderMode && g) card.append(el("button", { type: "button", class: "link add adroite", onclick: () => openForm({ mode: "feed-new", group: g.name }) }, "+ Ajouter un flux"));
     list.append(card);
   }
   if (!reorderMode) { // filtres communs, puis règles d'un nom qui n'existe plus dans les flux
@@ -1486,11 +1493,13 @@ function renderAccounts() {
 // Un flux dans la carte de son dossier : une ligne ; touchée, elle montre ses réglages et ses filtres
 function feedRow(f, saved, last) {
   const acc = f.account, i = feeds.indexOf(f), open = openFilterCards.has(acc), a = actOf(acc), bad = a && a.lancement && (a.lancement.flux_erreur || []).length;
-  const nf = filters.filter((x) => x.compte === acc && x.type !== "ignorer").length;
+  // « 2 inclusions · Aucune exclusion »
+  const nIn = filters.filter((x) => x.compte === acc && x.type === "seulement").length, nEx = filters.filter((x) => x.compte === acc && x.type === "exclure").length;
+  const count = (n, what) => (n || "Aucune") + " " + what + (n > 1 ? "s" : "");
   const row = clickable(el("div", { class: "item" + (open ? " open" : last ? " last" : "") + (saved.includes(feedLine(f)) ? "" : " changed"), "aria-expanded": String(open), "data-feed": acc },
     el("div", { class: "em ficon" }, sectionIcon("rss")),
     el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc),
-      el("div", { class: "muted small" }, nf ? plural(nf, "filtre", "filtres") : "aucun filtre", inclusionOn.includes(acc) ? " · inclusion" : "")),
+      el("div", { class: "muted small" }, el("span", { class: "nw" }, count(nIn, "inclusion") + (nIn && !inclusionOn.includes(acc) ? " (en pause)" : "") + " ·"), " ", el("span", { class: "nw" }, count(nEx, "exclusion")))),
     bad && !isPaused(acc) ? el("span", { class: "badge bad" }, "en erreur") : null, chevron(open)),
     () => { open ? openFilterCards.delete(acc) : openFilterCards.add(acc); renderAccounts(); });
   if (!open) return [row];
@@ -1504,7 +1513,7 @@ function feedRow(f, saved, last) {
       ["Catégories", f.cat ? "En hashtags" : "Sans hashtags", !f.cat],
       ["Articles maximum", f.max || "Illimité", !f.max],
     ].map(([label, value, none]) => el("div", { class: "frow" }, el("span", { class: "flab" }, label), el("span", { class: "fval" + (none ? " none" : "") }, value)))),
-    el("button", { type: "button", class: "link add fedit", onclick: () => openForm({ mode: "feed-edit", index: i }) }, "Modifier le flux"),
+    el("button", { type: "button", class: "link add adroite", onclick: () => openForm({ mode: "feed-edit", index: i }) }, ...withPencil("Modifier ce flux")),
     ...filterRules(acc));
   return [row, body];
 }
@@ -1553,8 +1562,8 @@ function filterRules(g) {
         out.push(det);
       }
     }
-    out.push(el("button", { type: "button", class: "link add", onclick: () => openForm({ mode: "filter-new", compte: g }) },
-      g ? "+ Ajouter un filtre pour " + g : "+ Ajouter un filtre commun"));
+    out.push(el("button", { type: "button", class: "link add adroite", onclick: () => openForm({ mode: "filter-new", compte: g }) },
+      g ? "+ Ajouter un filtre pour ce flux" : "+ Ajouter un filtre commun"));
     return out;
 }
 function filterCard(g) {
@@ -1824,7 +1833,7 @@ function expBadge(iso) {
 }
 function renderToken() {
   $("exp-val").replaceChildren(expBadge(tokenExp), " ",
-    el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "token-exp" }) }, tokenExp ? "Modifier" : "Ajouter"));
+    el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "token-exp" }) }, ...(tokenExp ? withPencil("Modifier") : ["Ajouter"])));
   $("exp-row").classList.toggle("changed", tokenExp !== tokenExpSaved);
   const mark = (ok) => (ok === null ? "?" : ok ? "✓" : "✗");
   $("perm-val").textContent = "Fichiers ✓ · Secrets " + mark(secretNames !== null) + " · Actions " + mark(actionsOk);
@@ -1898,7 +1907,7 @@ function openForm(state) {
   editing = state;
   const kind = state.mode === "token-exp" ? "exp" : state.mode.split("-")[0]; // group, feed, relay, filter ou exp
   const f = state.mode === "feed-edit" ? feeds[state.index] : null;
-  $("form-title").textContent = { "token-exp": "Expiration du jeton", "group-new": "Nouveau dossier", "group-edit": "Modifier le dossier", "feed-new": "Nouveau flux", "feed-edit": "Modifier le flux",
+  $("form-title").textContent = { "token-exp": "Expiration du jeton", "group-new": "Nouveau dossier", "group-edit": "Modifier le dossier", "feed-new": "Nouveau flux", "feed-edit": "Modifier ce flux",
     "relay-new": "Ajouter un relais", "relay-edit": "Modifier le relais", "filter-new": "Ajouter un filtre", "filter-edit": "Modifier le filtre" }[state.mode];
   for (const k of ["group", "feed", "relay", "filter", "exp"]) $("form-" + k + "-wrap").classList.toggle("hidden", k !== kind);
   $("f-exp").value = tokenExp;
@@ -2196,12 +2205,12 @@ const MOTIFS_ECART = { manuel: "Écartée par toi", expire: "Restée sans répon
 // Une seule mise en forme pour toutes les listes : provenance, note complète, état, boutons
 function articleCard(a) {
   const c = choices[a.id], text = c && c.note !== undefined ? c.note.trim() : a.texte || a.note, link = safeUrl(a.lien);
-  const button = (label, action, cls) => el("button", { type: "button", class: cls || "", onclick: action }, label);
+  const button = (label, action, cls) => el("button", { type: "button", class: cls || "", onclick: action }, ...[].concat(label));
   const back = (label) => [button(label, () => choose(a.id, "remettre"))], undo = [button("Annuler ce choix", () => choose(a.id, null))];
   let state, buttons;
   if (c) [state, buttons] = [{ valider: ["ok", "Validée, à envoyer"], ecarter: ["bad", "Écartée, à envoyer"], remettre: ["warn", "Remise à valider, à envoyer"] }[c.action], undo];
   else if (a.statut === "attente") [state, buttons] = [null, [button("Valider", () => choose(a.id, "valider"), "primary"),
-    button("Modifier", () => openNote(a.id)), button("Écarter", () => choose(a.id, "ecarter"), "danger")]];
+    button(withPencil("Modifier"), () => openNote(a.id)), button("Écarter", () => choose(a.id, "ecarter"), "danger")]];
   else if (a.statut === "valide") {
     const problem = bunkerProblem() || relayProblem();
     [state, buttons] = [problem ? ["bad", problem] : a.echecs ? ["bad", "Échec, nouvel essai prévu"] : ["warn", "En file de publication"], back("Remettre à valider")];

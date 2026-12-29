@@ -42,7 +42,7 @@ La première lecture d'un flux mémorise les articles déjà parus sans les prop
 
 **Administration**
 
-- **Flux** : une carte par dossier (politique, tech, culture…). Touche un flux pour voir ses réglages et ses filtres. Les filtres communs sont en dessous.
+- **Flux** : une carte par dossier (politique, tech, culture…). Touche un flux pour voir ses réglages et ses filtres. Les filtres communs sont tout en haut.
 - **Réglages** : le compte et la liaison avec Clave, les délais, puis « Avancé ».
 - **Suivi** : les derniers lancements et l'activité.
 
