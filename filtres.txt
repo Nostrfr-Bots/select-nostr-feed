@@ -132,7 +132,12 @@ ojim url: /inquietude-pour-lojim-
 
 # --- contrepoints ---
 # Exclure
-contrepoints url: /test-test/
+contrepoints categorie: Evènements
+contrepoints categorie: Annonces de la rédaction
+contrepoints titre: Un colloque
+contrepoints titre: Colloque — Partie
+contrepoints url: -inscrire-a-notre-colloque-
+contrepoints url: /iref-contrepoints-continue-a-oeuvrer-
 
 # --- lincorrect ---
 lincorrect inclusion: oui
@@ -173,12 +178,3 @@ tvlibertes2 url: /test-test/
 # --- institut-libertes ---
 # Exclure
 institut-libertes url: /test-test/
-
-
-
-contrepoints categorie: Evènements
-contrepoints categorie: Annonces de la rédaction
-contrepoints titre: Un colloque
-contrepoints titre: Colloque — Partie
-contrepoints url: -inscrire-a-notre-colloque-
-contrepoints url: /iref-contrepoints-continue-a-oeuvrer-
