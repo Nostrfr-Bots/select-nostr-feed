@@ -6,19 +6,13 @@
 # groupe=theme : groupe du flux (voir groupes.txt).
 
 https://www.cointribune.com/feed/ cointribune categories=non groupe=cryptos
+https://journalducoin.com/feed/ journalducoin categories=non groupe=cryptos
 
 https://www.bvoltaire.fr/feed/ bvoltaire categories=non groupe=medias-de-droite
-
 https://www.ojim.fr/feed/ ojim categories=non groupe=medias-de-droite
-
 https://contrepoints.org/feed/ contrepoints categories=non groupe=medias-de-droite
-
 https://lincorrect.org/feed/ lincorrect categories=non groupe=medias-de-droite
-
 https://www.causeur.fr/feed causeur categories=non groupe=medias-de-droite
-
-https://tvl.fr/linfo-continue/feed tvlibertes1 categories=non groupe=medias-de-droite
-
-https://tvl.fr/feed tvlibertes2 categories=non groupe=medias-de-droite
-
+https://tvl.fr/linfo-continue/feed tvlactu categories=non groupe=medias-de-droite
+https://tvl.fr/feed tvlibertes categories=non groupe=medias-de-droite
 https://institutdeslibertes.org/feed/ institut-libertes categories=non groupe=medias-de-droite

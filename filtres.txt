@@ -198,13 +198,13 @@ causeur url: /mort-de-l-actrice-
 causeur url: /ballon-d-or-
 causeur url: /mort-de-l-acteur-
 
-# --- tvlibertes1 ---
+# --- tvlactu ---
 # Exclure
-tvlibertes1 url: /test-test/
+tvlactu url: /test-test/
 
-# --- tvlibertes2 ---
+# --- tvlibertes ---
 # Exclure
-tvlibertes2 url: /test-test/
+tvlibertes url: /test-test/
 
 # --- institut-libertes ---
 # Exclure
