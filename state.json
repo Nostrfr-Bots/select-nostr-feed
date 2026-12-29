@@ -17,5 +17,47 @@
   "date": 1798065147,
   "vu": 1798561926,
   "etat": "ok"
+ },
+ "_dernier_creneau": [
+  20,
+  1498802
+ ],
+ "_liens": [],
+ "_vus": {
+  "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039266",
+   "https://www.cointribune.com/?p=1039220",
+   "https://www.cointribune.com/?p=1039185",
+   "https://www.cointribune.com/?p=1039053",
+   "https://www.cointribune.com/?p=1039156",
+   "https://www.cointribune.com/?p=1039208",
+   "https://www.cointribune.com/?p=1039124",
+   "https://www.cointribune.com/?p=1039126",
+   "https://www.cointribune.com/?p=1039110",
+   "https://www.cointribune.com/?p=1039067"
+  ]
+ },
+ "_activite": {
+  "https://www.cointribune.com/feed/": {
+   "jours": {
+    "2026-12-29": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798562425,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://www.cointribune.com/feed/",
+      "articles": 10
+     }
+    ]
+   }
+  }
  }
 }
