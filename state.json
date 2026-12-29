@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   10,
-  2997614
+  2997620
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/34-chretiens-decapites-au-mozambique-leglise-denonce-des-persecutions/",
+  "https://www.cointribune.com/zcash-anticipe-le-danger-quantique-et-devoile-une-mise-a-jour-strategique/",
   "https://www.bvoltaire.fr/domremy-le-maire-lance-un-appel-pour-sauver-lheritage-de-jeanne-darc/",
   "https://www.cointribune.com/bitcoin-en-2027-faut-il-se-preparer-a-plusieurs-mois-de-marche-baissier/",
   "https://www.bvoltaire.fr/le-protoxyde-dazote-fabrique-des-automobilistes-tueurs-mais-le-gouvernement-regarde-ailleurs/",
@@ -31,6 +33,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039319",
    "https://www.cointribune.com/?p=1039237",
    "https://www.cointribune.com/?p=1039246",
    "https://www.cointribune.com/?p=1039266",
@@ -45,6 +48,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941016",
    "https://www.bvoltaire.fr/?p=940980",
    "https://www.bvoltaire.fr/?p=940973",
    "https://www.bvoltaire.fr/?p=940965",
@@ -201,14 +205,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 1,
-     "retenus": 2,
+     "retenus": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -218,14 +222,14 @@
    "jours": {
     "2026-12-29": {
      "notes": 0,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -257,14 +261,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.ojim.fr/feed/",
-      "articles": 12
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://contrepoints.org/feed/": {
@@ -278,14 +277,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://contrepoints.org/feed/",
-      "articles": 10
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://lincorrect.org/feed/": {
@@ -299,14 +293,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://lincorrect.org/feed/",
-      "articles": 10
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://www.causeur.fr/feed": {
@@ -320,14 +309,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.causeur.fr/feed",
-      "articles": 10
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://tvl.fr/linfo-continue/feed": {
@@ -341,14 +325,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://tvl.fr/linfo-continue/feed",
-      "articles": 20
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://tvl.fr/feed": {
@@ -362,14 +341,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://tvl.fr/feed",
-      "articles": 20
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://institutdeslibertes.org/feed/": {
@@ -383,14 +357,9 @@
     }
    },
    "lancement": {
-    "t": 1798568592,
+    "t": 1798572115,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "articles": 30
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  },
