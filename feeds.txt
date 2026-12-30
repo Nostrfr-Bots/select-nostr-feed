@@ -19,3 +19,4 @@ https://institutdeslibertes.org/feed/ institut-libertes categories=non dossier=m
 https://contribuablesassocies.org/feed/ contribuables categories=non dossier=medias-de-droite
 https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categories=non dossier=medias-de-droite
 https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=medias-de-droite
+https://h16free.com/feed hashtable categories=non dossier=medias-de-droite
