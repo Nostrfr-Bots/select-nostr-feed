@@ -264,3 +264,9 @@ contribuables url: -ouest-france/
 contribuables url: -t-18/
 contribuables url: plateforme-citoyenne-
 contribuables url: dossier-special-gratuit-
+
+
+libertis inclusion: oui
+libertis seulement url: /fr/
+libertis url: -vie-amoureuse-
+
