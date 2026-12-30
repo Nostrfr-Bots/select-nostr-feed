@@ -17,6 +17,7 @@
   --ok: #30d158; --ok-bg: rgba(48, 209, 88, .13); /* vert, orange et rouge système d'iOS (mode sombre) */
   --warn: #ff9f0a; --warn-bg: rgba(255, 159, 10, .13); --warn-dot: #ff9f0a;
   --danger: #ff453a; --danger-bg: rgba(255, 69, 58, .13);
+  --note: #409cff; /* bleu système d'iOS (mode sombre, contraste élevé) */
   --radius: 8px; font-size: 16px;
 }
 * { box-sizing: border-box; }
@@ -279,7 +280,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 .art { padding: 12px 14px; }
 .anote { background: var(--bg); border-radius: 10px; padding: 11px 12px; margin: 10px 0; }
 .anote .txt { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.45; }
-.anote .txt a { color: var(--link); text-decoration: none; } .anote .txt .h { color: var(--accent); }
+.anote .txt a, .anote .txt .h { color: var(--note); text-decoration: none; } /* liens, hashtags et mentions d'une note : en bleu */
 .art.out .anote .txt { color: var(--muted); } .art.out .lcard img { opacity: .55; }
 .lcard { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 8px 0 2px; white-space: normal; text-decoration: none; background: var(--card); }
 .lcard img { display: block; width: 100%; aspect-ratio: 1.91; object-fit: cover; background: var(--head); }
@@ -289,7 +290,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 .person { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: none; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 9px 2px; }
 .person .mini { width: 34px; height: 34px; } .person .grow { overflow-wrap: anywhere; line-height: 1.3; }
 #mention { border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px 10px; margin-top: 6px; }
-.alink { font-size: 14px; color: var(--link); text-decoration: none; display: inline-block; padding: 4px 0; overflow-wrap: anywhere; }
+.alink { font-size: 14px; color: var(--note); text-decoration: none; display: inline-block; padding: 4px 0; overflow-wrap: anywhere; }
 .astate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .abtns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .abtns.one { grid-template-columns: 1fr; }
@@ -364,7 +365,7 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 .abar { margin: 8px 0 0; } .abar select { font-size: 16px; background-color: transparent; border-color: transparent; padding-right: 30px; background-position: right 2px center; font-weight: 600; }
 .art { padding: 16px 0 18px; } .art + .art { border-top: 1px solid var(--line); }
 .anote { background: none; border-radius: 0; padding: 0; margin: 10px 0 0; }
-.anote .txt { font-size: 17px; line-height: 1.5; } .anote .txt .h { color: var(--accent); }
+.anote .txt { font-size: 17px; line-height: 1.5; }
 .lcard { border: none; border-radius: 8px; background: var(--card); margin: 8px 0 4px; }
 .lcard img { aspect-ratio: 1.91; } .lcard .in { padding: 10px 12px 11px; } .lcard .site { font-size: 14px; }
 .lcard .lt { font-size: 16px; font-weight: 500; } .lcard .ld { font-size: 15px; line-height: 1.4; }
