@@ -18,5 +18,15 @@
    "motif": "selection",
    "regle": "hors sélection"
   }
+ ],
+ "https://www.causeur.fr/feed": [
+  {
+   "t": 1798625290,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Espagne : l’union des droites, naturellement",
+   "lien": "https://www.causeur.fr/espagne-lunion-des-droites-naturellement-340031",
+   "motif": "filtre",
+   "regle": "causeur categorie: Édition Abonné"
+  }
  ]
 }

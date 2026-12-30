@@ -227,8 +227,9 @@
     "Cuba",
     "DonaldTrump"
    ],
-   "statut": "attente",
-   "depuis": 1798608591
+   "statut": "ecarte",
+   "depuis": 1798624534,
+   "motif": "manuel"
   },
   {
    "id": "6bb217e845e976d6903d",
@@ -248,8 +249,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798616173
+   "statut": "ecarte",
+   "depuis": 1798624534,
+   "motif": "manuel"
   },
   {
    "id": "d129dfa269d36304a534",
@@ -269,8 +271,9 @@
     "Altcoins",
     "ArticleLong"
    ],
-   "statut": "attente",
-   "depuis": 1798619374
+   "statut": "ecarte",
+   "depuis": 1798624534,
+   "motif": "manuel"
   },
   {
    "id": "4c299a49219e676858c6",
@@ -290,8 +293,71 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
+   "statut": "ecarte",
+   "depuis": 1798624534,
+   "motif": "manuel"
+  },
+  {
+   "id": "a0940e07f3051c150066",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Strategy achète 2 500 bitcoins, mais chaque action en contient 5 % de moins",
+   "lien": "https://www.cointribune.com/strategy-achete-2-500-bitcoins-mais-chaque-action-en-contient-5-de-moins/",
+   "date": 1798624800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/saylor-bitcoin-1-1.png",
+    "resume": "Avec 855 000 bitcoins en portefeuille, Strategy n’en a jamais détenu autant. Pourtant, entre le 30 novembre et le 27 décembre, la quantité de bitcoin par action a reculé de 5 %. Durant cette période…"
+   },
+   "note": "Strategy achète 2 500 bitcoins, mais chaque action en contient 5 % de moins\n\nhttps://www.cointribune.com/strategy-achete-2-500-bitcoins-mais-chaque-action-en-contient-5-de-moins/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
    "statut": "attente",
-   "depuis": 1798622355
+   "depuis": 1798625287
+  },
+  {
+   "id": "184038d0e8826acfb0d1",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Nouvel an : des musulmans appellent au boycott des « fêtes des kouffars »",
+   "lien": "https://www.bvoltaire.fr/nouvel-an-des-musulmans-appellent-au-boycott-des-fetes-des-kouffars/",
+   "date": 1798624590,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/11/supplicating-pilgrim-at-masjid-al-haram-mecca-saudi-arabia-616x462.jpg",
+    "resume": "Sur X, des musulmans veulent détourner leurs coreligionnaires des fêtes occidentales jugées incompatibles avec l'islam."
+   },
+   "note": "Nouvel an : des musulmans appellent au boycott des « fêtes des kouffars »\n\nhttps://www.bvoltaire.fr/nouvel-an-des-musulmans-appellent-au-boycott-des-fetes-des-kouffars/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Société"
+   ],
+   "statut": "attente",
+   "depuis": 1798625287
+  },
+  {
+   "id": "a8a0ad50ec469e158421",
+   "nom": "ojim",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.ojim.fr/feed/",
+   "titre": "Pertes persistantes au Parisien : LVMH exige un redressement avant fin mars 2027",
+   "lien": "https://www.ojim.fr/pertes-persistantes-au-parisien-lvmh-exige-un-redressement-avant-fin-mars-2027/",
+   "date": 1798625212,
+   "apercu": {
+    "image": "https://www.ojim.fr/wp-content/uploads/2026/12/illustration-le-parisien.jpg",
+    "resume": "Propriété du groupe LVMH, Le Parisien continue d’accumuler les déficits. Un an après avoir refusé une cession à Vincent Bolloré, le quotidien enregistre 40 millions d’euros de pertes. Un plan…"
+   },
+   "note": "Pertes persistantes au Parisien : LVMH exige un redressement avant fin mars 2027\n\nhttps://www.ojim.fr/pertes-persistantes-au-parisien-lvmh-exige-un-redressement-avant-fin-mars-2027/\n#nostrfr",
+   "categories": [
+    "Décryptages",
+    "LeParisien",
+    "LVMH"
+   ],
+   "statut": "attente",
+   "depuis": 1798625287
   }
  ]
 }

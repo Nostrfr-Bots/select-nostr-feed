@@ -20,9 +20,12 @@
  },
  "_dernier_creneau": [
   20,
-  1498851
+  1498854
  ],
  "_liens": [
+  "https://www.ojim.fr/pertes-persistantes-au-parisien-lvmh-exige-un-redressement-avant-fin-mars-2027/",
+  "https://www.bvoltaire.fr/nouvel-an-des-musulmans-appellent-au-boycott-des-fetes-des-kouffars/",
+  "https://www.cointribune.com/strategy-achete-2-500-bitcoins-mais-chaque-action-en-contient-5-de-moins/",
   "https://www.cointribune.com/bitcoin-depasse-le-million-de-transactions-par-jour/",
   "https://www.cointribune.com/bitcoin-une-fracture-majeure-pourrait-profiter-aux-altcoins-selon-haseeb-qureshi/",
   "https://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/",
@@ -42,6 +45,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039410",
    "https://www.cointribune.com/?p=1039339",
    "https://www.cointribune.com/?p=1039373",
    "https://www.cointribune.com/?p=1039304",
@@ -61,6 +65,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941038",
    "https://www.bvoltaire.fr/?p=941016",
    "https://www.bvoltaire.fr/?p=940980",
    "https://www.bvoltaire.fr/?p=940973",
@@ -87,6 +92,7 @@
    "https://www.bvoltaire.fr/?p=940565"
   ],
   "https://www.ojim.fr/feed/": [
+   "https://www.ojim.fr/?p=98600",
    "https://www.ojim.fr/?p=98597",
    "https://www.ojim.fr/?p=98593",
    "https://www.ojim.fr/?page_id=58801",
@@ -130,6 +136,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340031",
    "https://www.causeur.fr/?p=340017",
    "https://www.causeur.fr/?p=340005",
    "https://www.causeur.fr/?p=339995",
@@ -230,6 +237,17 @@
    "https://journalducoin.com/?p=832279",
    "https://journalducoin.com/actualites/nsa-post-quantique-decouvertes-ia-crypto/",
    "https://journalducoin.com/solana-validateurs-replay-blocs-perdus/"
+  ],
+  "https://contribuablesassocies.org/feed/": [
+   "https://contribuablesassocies.org/?p=49724",
+   "https://contribuablesassocies.org/?p=49580",
+   "https://contribuablesassocies.org/?p=49757",
+   "https://contribuablesassocies.org/?p=49788",
+   "https://contribuablesassocies.org/?p=49860",
+   "https://contribuablesassocies.org/?p=49855",
+   "https://contribuablesassocies.org/?p=49831",
+   "https://contribuablesassocies.org/?p=49825",
+   "https://contribuablesassocies.org/?p=49755"
   ]
  },
  "_activite": {
@@ -244,14 +262,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -268,14 +286,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -307,14 +325,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -337,7 +355,7 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -361,7 +379,7 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -378,13 +396,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 1,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -407,7 +425,7 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -430,7 +448,7 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -453,7 +471,7 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -476,9 +494,30 @@
     }
    },
    "lancement": {
-    "t": 1798622355,
+    "t": 1798625287,
     "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://contribuablesassocies.org/feed/": {
+   "jours": {
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798625287,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://contribuablesassocies.org/feed/",
+      "articles": 9
+     }
+    ]
    }
   }
  },
