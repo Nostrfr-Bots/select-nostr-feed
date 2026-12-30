@@ -135,8 +135,9 @@
     "resume": "Metaplanet lance une carte de crédit pensée pour transformer les dépenses courantes en récompenses bitcoin. Baptisée « METAPLANET Card », cette offre marque un tournant concret pour l’entreprise…"
    },
    "note": "Bitcoin : Metaplanet lance une carte qui permet d’accumuler du BTC\n\nhttps://www.cointribune.com/bitcoin-metaplanet-lance-une-carte-qui-permet-d-accumuler-du-btc/",
-   "statut": "attente",
-   "depuis": 1798574858
+   "statut": "ecarte",
+   "depuis": 1798591782,
+   "motif": "manuel"
   },
   {
    "id": "c56fc4aee2d3d828ce98",
@@ -151,8 +152,9 @@
     "resume": "Lundi 28 décembre, quatre chasseurs furtifs américains F-35A ont largué 32 bombes de précision sur une installation militaire et un chantier naval du port de La Havane. Donald Trump justifie cette…"
    },
    "note": "« Cuba sera libre » : Trump promet la fin de la dernière dictature communiste des Amériques\n\nhttps://contrepoints.org/cuba-sera-libre-trump-promet-la-fin-de-la-derniere-dictature-communiste-des-ameriques/",
-   "statut": "attente",
-   "depuis": 1798579588
+   "statut": "ecarte",
+   "depuis": 1798591782,
+   "motif": "manuel"
   },
   {
    "id": "261a3fab7b98157ba378",
@@ -166,7 +168,7 @@
     "image": "https://contrepoints.org/wp-content/uploads/Paperasse-_-lEurope-consacre-deux-fois-plus-demplois-a-remplir-des-formulaires-qua-innover.jpg",
     "resume": "Remplir des formulaires, justifier ses activités, répondre aux obligations de reporting… Pour les entreprises européennes, la conformité réglementaire prend une place de plus en plus importante…"
    },
-   "note": "Paperasse : l’Europe consacre deux fois plus d’emplois à remplir des formulaires qu’à innover\n\nhttps://contrepoints.org/paperasse-leurope-consacre-deux-fois-plus-demplois-a-remplir-des-formulaires-qua-innover/",
+   "note": "Paperasse : l’Europe consacre deux fois plus d’emplois à remplir des formulaires qu’à innover\n\nhttps://contrepoints.org/paperasse-leurope-consacre-deux-fois-plus-demplois-a-remplir-des-formulaires-qua-innover/\n#nostrfr",
    "statut": "attente",
    "depuis": 1798579588
   },
@@ -182,7 +184,7 @@
     "image": "https://contrepoints.org/wp-content/uploads/Assurance-habitation-_derriere-la-hausse-des-primes-il-y-a-lEtat.jpg",
     "resume": "Selon le comparateur Assurland, les primes d’assurance habitation devraient encore augmenter de 8 à 9 % en 2027, après une hausse proche de 13 % sur les deux dernières années. L’explication…"
    },
-   "note": "Assurance habitation : derrière la hausse des primes, il y a l’État\n\nhttps://contrepoints.org/assurance-habitation-derriere-la-hausse-des-primes-il-y-a-letat/",
+   "note": "Assurance habitation : derrière la hausse des primes, il y a l’État\n\nhttps://contrepoints.org/assurance-habitation-derriere-la-hausse-des-primes-il-y-a-letat/\n#nostrfr",
    "statut": "attente",
    "depuis": 1798579588
   },
@@ -199,8 +201,9 @@
     "resume": "En 1986, le PIB par habitant irlandais plafonnait à environ 60 % de la moyenne communautaire. L’Irlande était alors l’un des pays les plus pauvres d’Europe de l’Ouest, minée par le chômage…"
    },
    "note": "Irlande, un miracle? Non, la liberté au pouvoir!\n\nhttps://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
-   "statut": "attente",
-   "depuis": 1798579588
+   "statut": "ecarte",
+   "depuis": 1798591782,
+   "motif": "manuel"
   }
  ]
 }
