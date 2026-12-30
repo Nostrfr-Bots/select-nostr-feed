@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498837
+  1498840
  ],
  "_liens": [
+  "https://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017",
   "https://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
   "https://contrepoints.org/assurance-habitation-derriere-la-hausse-des-primes-il-y-a-letat/",
   "https://contrepoints.org/paperasse-leurope-consacre-deux-fois-plus-demplois-a-remplir-des-formulaires-qua-innover/",
@@ -122,6 +123,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340017",
    "https://www.causeur.fr/?p=340005",
    "https://www.causeur.fr/?p=339995",
    "https://www.causeur.fr/?p=339988",
@@ -241,7 +243,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -265,7 +267,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -304,7 +306,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -327,7 +329,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -351,7 +353,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -367,14 +369,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -397,7 +399,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -420,7 +422,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -443,7 +445,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -466,7 +468,7 @@
     }
    },
    "lancement": {
-    "t": 1798605415,
+    "t": 1798608591,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

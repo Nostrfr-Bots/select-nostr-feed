@@ -208,6 +208,27 @@
    "statut": "ecarte",
    "depuis": 1798591782,
    "motif": "manuel"
+  },
+  {
+   "id": "9efeea832f724eeff5d9",
+   "nom": "causeur",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Et si les États-Unis attaquaient Cuba par l’Est : quelles sont les options militaires pour Donald Trump ?",
+   "lien": "https://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017",
+   "date": 1798606680,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2026/12/Miguel-Diaz-Canel-2.jpg",
+    "resume": "Après la frappe sur La Havane, jusqu’où ira Donald Trump ? Le blocus épuise Cuba sans faire tomber le régime, et une invasion totale coûterait cher. Reste une piste : viser l’Est de l’île, frondeur…"
+   },
+   "note": "Et si les États-Unis attaquaient Cuba par l’Est : quelles sont les options militaires pour Donald Trump ?\n\nhttps://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017\n#nostrfr",
+   "categories": [
+    "Monde",
+    "Cuba",
+    "DonaldTrump"
+   ],
+   "statut": "attente",
+   "depuis": 1798608591
   }
  ]
 }
