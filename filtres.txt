@@ -44,7 +44,7 @@ url: /contenu-sponsorisé/
 url: /contenus-sponsorisés/
 url: /guide-achat/
 
-# ========== DOSSIER medias-de-droite ==========
+# ========== DOSSIER politique-economie ==========
 
 # --- bvoltaire ---
 # Exclure
@@ -273,6 +273,8 @@ libertis seulement url: /fr/
 # Exclure
 libertis url: -vie-amoureuse-
 
+# --- hashtable ---
+# Exclure
 hashtable categorie: vacances
 hashtable categorie: publicité
 hashtable categorie: le 10eme Homme
@@ -285,5 +287,3 @@ hashtable categorie: tasty crousty
 hashtable url: -message-de-service
 hashtable url: -manuel-de-survie-solide
 hashtable url: assemblee-sortie-de-banque
-
-
