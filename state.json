@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   20,
-  1498863
+  1498865
  ],
  "_liens": [
   "https://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
@@ -69,6 +69,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941042",
    "https://www.bvoltaire.fr/?p=941052",
    "https://www.bvoltaire.fr/?p=939134",
    "https://www.bvoltaire.fr/?p=941056",
@@ -327,7 +328,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -345,13 +346,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 3,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -390,7 +391,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -413,7 +414,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -437,7 +438,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -460,7 +461,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -483,7 +484,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -506,7 +507,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -529,7 +530,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -552,7 +553,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -568,7 +569,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -584,7 +585,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -600,7 +601,7 @@
     }
    },
    "lancement": {
-    "t": 1798635652,
+    "t": 1798638997,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

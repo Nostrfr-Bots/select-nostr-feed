@@ -401,8 +401,9 @@
     "SantéEtPolitique",
     "EntretiensRéactions"
    ],
-   "statut": "attente",
-   "depuis": 1798632577
+   "statut": "ecarte",
+   "depuis": 1798638247,
+   "motif": "manuel"
   },
   {
    "id": "4e5a3197670b2805ac69",
@@ -420,8 +421,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798635652
+   "statut": "ecarte",
+   "depuis": 1798638247,
+   "motif": "manuel"
   }
  ]
 }

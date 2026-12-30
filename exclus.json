@@ -47,6 +47,14 @@
  ],
  "https://www.bvoltaire.fr/feed/": [
   {
+   "t": 1798638998,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[VOTRE AVIS] Approuvez-vous l’intervention de Trump à Cuba ?",
+   "lien": "https://www.bvoltaire.fr/votre-avis-approuvez-vous-lintervention-de-trump-a-cuba/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Nos Actions"
+  },
+  {
    "t": 1798630073,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[BRÈVE] Cuba : quatorze pays d’Amérique latine soutiennent Donald Trump",
