@@ -229,6 +229,27 @@
    ],
    "statut": "attente",
    "depuis": 1798608591
+  },
+  {
+   "id": "6bb217e845e976d6903d",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : le Kazakhstan verse ses bitcoins minés dans sa réserve nationale",
+   "lien": "https://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/",
+   "date": 1798614000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/bitcoin-kazakhstan-reserve-nationale-2026.png",
+    "resume": "Bitcoin : le Kazakhstan verse une partie de ses bitcoins minés localement dans sa réserve crypto nationale, dotée de 700 millions de dollars. L’article Bitcoin : le Kazakhstan verse ses bitcoins…"
+   },
+   "note": "Bitcoin : le Kazakhstan verse ses bitcoins minés dans sa réserve nationale\n\nhttps://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798616173
   }
  ]
 }

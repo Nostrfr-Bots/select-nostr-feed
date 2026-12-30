@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498843
+  1498846
  ],
  "_liens": [
+  "https://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/",
   "https://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017",
   "https://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
   "https://contrepoints.org/assurance-habitation-derriere-la-hausse-des-primes-il-y-a-letat/",
@@ -39,6 +40,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039304",
    "https://www.cointribune.com/?p=1039279",
    "https://www.cointribune.com/?p=1039319",
    "https://www.cointribune.com/?p=1039237",
@@ -158,6 +160,7 @@
    "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
   ],
   "https://tvl.fr/feed": [
+   "https://tvl.fr/plus-d-un-million-d-abonnes-imaginez-si-tout-le-monde-se-mobilise",
    "https://tvl.fr/cuba-l-onu-aboie-la-caravan-trump-passe-jt-du-mardi-29-decembre-2026",
    "https://tvl.fr/chocs-du-monde-avec-antoine-de-lacoste-changement-de-regime-a-cuba-ou-escalade-en-ukraine-que-nous-reserve-2027",
    "https://tvl.fr/macron-il-y-a-10-ans-qui-en-2027-ils-nous-refont-le-coup",
@@ -236,14 +239,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -267,7 +270,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -306,7 +309,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -329,7 +332,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -353,7 +356,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -376,7 +379,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -399,7 +402,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -416,13 +419,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -445,7 +448,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -468,7 +471,7 @@
     }
    },
    "lancement": {
-    "t": 1798611647,
+    "t": 1798616173,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
