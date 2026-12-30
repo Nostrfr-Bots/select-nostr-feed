@@ -380,8 +380,9 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798632577
+   "statut": "ecarte",
+   "depuis": 1798651271,
+   "motif": "manuel"
   },
   {
    "id": "c09273214c42e41fda8a",
@@ -443,8 +444,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798641650
+   "statut": "ecarte",
+   "depuis": 1798651271,
+   "motif": "manuel"
   },
   {
    "id": "a9f70058a982d703d62f",
@@ -464,8 +466,8 @@
     "ArticleLong",
     "Binance"
    ],
-   "statut": "attente",
-   "depuis": 1798644576
+   "statut": "valide",
+   "depuis": 1798651382
   },
   {
    "id": "e96ca4cd87dcaa444d3a",
@@ -485,8 +487,9 @@
     "DeFiFinanceDécentralisée",
     "Hacks"
    ],
-   "statut": "attente",
-   "depuis": 1798644576
+   "statut": "ecarte",
+   "depuis": 1798651271,
+   "motif": "manuel"
   },
   {
    "id": "7d56cd2ab54a03bd1c8f",
@@ -504,8 +507,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798644576
+   "statut": "ecarte",
+   "depuis": 1798651382,
+   "motif": "manuel"
   },
   {
    "id": "0f46fac30442f4c0a5b9",
@@ -524,8 +528,8 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798647655
+   "statut": "valide",
+   "depuis": 1798651382
   },
   {
    "id": "3c2463073d5f0b3594d6",
@@ -545,8 +549,8 @@
     "DavidLisnard",
     "EdouardPhilippe"
    ],
-   "statut": "attente",
-   "depuis": 1798647655
+   "statut": "valide",
+   "depuis": 1798651382
   },
   {
    "id": "bd17f07ad15368ca8ce4",
@@ -566,8 +570,9 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798650400
+   "statut": "ecarte",
+   "depuis": 1798651382,
+   "motif": "manuel"
   }
  ]
 }
