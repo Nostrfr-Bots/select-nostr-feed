@@ -577,6 +577,26 @@
    "statut": "ecarte",
    "depuis": 1798651382,
    "motif": "manuel"
+  },
+  {
+   "id": "3c0f85b37457d27831e2",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Rejeter le macronisme et Reconquête : le périlleux grand écart de David Lisnard",
+   "lien": "https://www.bvoltaire.fr/rejeter-le-macronisme-et-reconquete-le-perilleux-grand-ecart-de-david-lisnard/",
+   "date": 1798653466,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/lisnard-knafo-le-maire-616x347.jpeg",
+    "resume": "La ligne de crête sur laquelle le maire de Cannes trace sa campagne est à haut risque."
+   },
+   "note": "Rejeter le macronisme et Reconquête : le périlleux grand écart de David Lisnard\n\nhttps://www.bvoltaire.fr/rejeter-le-macronisme-et-reconquete-le-perilleux-grand-ecart-de-david-lisnard/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798654844
   }
  ]
 }
