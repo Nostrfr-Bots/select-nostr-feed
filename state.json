@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498860
+  1498863
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
   "https://www.bvoltaire.fr/sante-la-derive-du-ccne-pietiner-toujours-davantage-la-dignite-humaine/",
   "https://www.cointribune.com/les-etats-unis-empruntent-a-plus-de-5-pourquoi-le-bitcoin-en-souffre/",
   "https://www.ojim.fr/pertes-persistantes-au-parisien-lvmh-exige-un-redressement-avant-fin-mars-2027/",
@@ -68,6 +69,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941052",
    "https://www.bvoltaire.fr/?p=939134",
    "https://www.bvoltaire.fr/?p=941056",
    "https://www.bvoltaire.fr/?p=941038",
@@ -142,6 +144,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340040",
    "https://www.causeur.fr/?p=340031",
    "https://www.causeur.fr/?p=340017",
    "https://www.causeur.fr/?p=340005",
@@ -324,7 +327,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -341,14 +344,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 2,
+     "retenus": 3,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -387,7 +390,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -410,7 +413,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -434,7 +437,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -451,13 +454,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 1,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -480,7 +483,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -503,7 +506,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -526,7 +529,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -549,7 +552,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -565,7 +568,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -581,7 +584,7 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -597,14 +600,9 @@
     }
    },
    "lancement": {
-    "t": 1798632577,
+    "t": 1798635652,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml",
-      "articles": 20
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  },

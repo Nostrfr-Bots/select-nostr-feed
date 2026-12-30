@@ -29,6 +29,14 @@
  ],
  "https://www.causeur.fr/feed": [
   {
+   "t": 1798635656,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Le physicien qui était pédophile – ou qui ne l’était pas!",
+   "lien": "https://www.causeur.fr/le-physicien-qui-etait-pedophile-ou-qui-ne-letait-pas-340040",
+   "motif": "filtre",
+   "regle": "causeur categorie: Édition Abonné"
+  },
+  {
    "t": 1798625290,
    "flux": "https://www.causeur.fr/feed",
    "titre": "Espagne : l’union des droites, naturellement",

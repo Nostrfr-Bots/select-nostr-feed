@@ -403,6 +403,25 @@
    ],
    "statut": "attente",
    "depuis": 1798632577
+  },
+  {
+   "id": "4e5a3197670b2805ac69",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "La campagne britannique raciste ? L’université de Leicester remet ça !",
+   "lien": "https://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
+   "date": 1798632941,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/campagne-anglaise-616x347.jpg",
+    "resume": "Les universitaires menacent les ruraux de la police et d’« un déclin démographique et économique » s'ils ne s'amendent."
+   },
+   "note": "La campagne britannique raciste ? L’université de Leicester remet ça !\n\nhttps://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
+   "statut": "attente",
+   "depuis": 1798635652
   }
  ]
 }
