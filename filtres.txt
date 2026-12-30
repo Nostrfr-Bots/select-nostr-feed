@@ -272,3 +272,18 @@ libertis seulement url: /fr/
 
 # Exclure
 libertis url: -vie-amoureuse-
+
+hashtable categorie: vacances
+hashtable categorie: publicité
+hashtable categorie: le 10eme Homme
+hashtable categorie: bonne année
+hashtable categorie: anniversaire
+hashtable categorie: 1er Avril
+hashtable categorie: football
+hashtable categorie: Sommet des Libertés
+hashtable categorie: tasty crousty
+hashtable url: -message-de-service
+hashtable url: -manuel-de-survie-solide
+hashtable url: assemblee-sortie-de-banque
+
+
