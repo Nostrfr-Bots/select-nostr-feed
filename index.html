@@ -297,7 +297,7 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .tab.on { background: none; color: var(--text); font-weight: 700; border-bottom-color: var(--accent); }
 .tab .dot { right: -11px; }
 .sh, .head { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
-.fcard .sh { min-height: 44px; } .fcard.folded .sh { padding: 0; }
+.fcard .sh { min-height: 44px; padding: 0; margin-bottom: 6px; }
 #communs:not(:empty) { border-bottom: 1px solid var(--line); } /* séparation avec les dossiers */
 /* Barre en haut d'un article : dossier, puis flux en léger retrait ; date et heure à droite, centrées */
 .abarre { display: flex; align-items: center; gap: 10px; padding: 9px 12px; margin-bottom: 12px; border-radius: 8px; background: var(--line); }
@@ -345,7 +345,7 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 .abtns button.primary { flex: 1; background: var(--accent); } .abtns button.danger { border-color: transparent; padding: 8px 6px; }
 #articles > .wide { margin-top: 6px; }
 /* respiration autour des lignes qui séparent les sections */
-.card, .art { padding: 30px 0; } .fcard.folded { padding: 24px 0; }
+.card, .art { padding: 30px 0; } .card.fcard { padding-top: 24px; } .card.fcard.folded { padding-bottom: 24px; } /* même marge en haut, repliée ou ouverte : le titre ne saute pas */
 .art { padding-bottom: 32px; }
 section.card, .pane > .card:first-child, #accounts > .card:first-child { padding-top: 18px; } #articles > .art:first-child { padding-top: 16px; }
 .fbody.fcard { padding: 2px 0 18px; }
@@ -393,7 +393,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <summary class="muted">Comment créer le jeton ?</summary>
       <ol class="help">
         <li>Sur GitHub : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
-        <li><b>Repository access</b> : « Only select repositories » → choisis uniquement le dépôt select-nostr-feed.</li>
+        <li><b>Repository access</b> : « Only select repositories » → choisis uniquement le dépôt select-nostr-feed.</li>
         <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire) ; <b>Secrets</b> = Read-only (facultatif : vérifie que l'adresse du signer distant est en place) ; <b>Actions</b> = Read and write (facultatif : publication dès l'envoi de tes choix, recherche et test à la demande).</li>
         <li>Choisis une date d'expiration, génère le jeton et colle-le ici.</li>
       </ol>
@@ -427,7 +427,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <button type="button" id="btn-new-group" class="primary" aria-label="Créer un dossier">+ Dossier</button>
       </div>
       <div id="accounts"></div>
-      <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
+      <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
       <div id="invalid" class="card hidden"></div>
       <button type="button" class="wide" id="btn-run-analyse">Tester les flux et les filtres</button>
       <div class="muted small" style="margin-top:8px">Liste tous les articles des flux, avec l'effet des filtres, sans rien enregistrer. Le résultat est dans le journal du lancement, onglet Suivi.</div>
@@ -462,7 +462,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <div class="card">
         <div class="sh"><div><div class="st">Articles sans réponse</div><div class="sd">Durée de garde dans la liste à valider</div></div></div>
         <select id="s-expi" aria-label="Durée de garde" style="margin-top:12px"></select>
-        <div class="muted small" style="margin-top:8px">Passé ce délai, l'article est écarté. Il reste 7 jours dans « Écartées », où tu peux le remettre à valider.</div>
+        <div class="muted small" style="margin-top:8px">Passé ce délai, l'article est écarté. Il reste 7 jours dans « Écartées », où tu peux le remettre à valider.</div>
       </div>
 
       <div class="card fcard folded" data-fold="avance">
@@ -659,9 +659,9 @@ let settingsSha = null, settingsSaved = "";
 let settingsHeader = [], settingsOther = [];
 let freq = DEFAULT_FREQ, freqSaved = DEFAULT_FREQ;
 let inter = "10", interSaved = "10";   // minutes entre deux notes d'un compte (0 = sans attendre)
-let client = "", clientSaved = "";     // mention « via … » jointe aux notes
+let client = "", clientSaved = "";     // mention « via … » jointe aux notes
 let expi = "7", expiSaved = "7";       // jours de garde d'un article sans réponse (0 = sans limite)
-let tokenExp = "", tokenExpSaved = ""; // « jeton_expire: AAAA-MM-JJ » dans settings.txt
+let tokenExp = "", tokenExpSaved = ""; // « jeton_expire: AAAA-MM-JJ » dans settings.txt
 let relaysSha = null, relaysSaved = "";
 let relaysHeader = [], relays = [], relaysOther = []; // relays : [{url, on}]
 let savedText = "";
@@ -672,9 +672,9 @@ let runs = null;        // derniers lancements du workflow (null = pas encore ch
 let accountRelays = null; // liste de relais du compte, lue par le bot (state.json)
 let bunker = null;        // liaison avec le signer distant, notée par le bot (state.json)
 let lastSend = null;      // relais du dernier envoi
-let npubs = {};         // compte -> npub, lu dans state.json (branche « etat »)
+let npubs = {};         // compte -> npub, lu dans state.json (branche « etat »)
 let activity = null;    // compte -> activité, lue dans state.json (null = pas encore chargée)
-let journal = {};       // compte -> articles écartés (exclus.json, branche « etat »)
+let journal = {};       // compte -> articles écartés (exclus.json, branche « etat »)
 const journalView = {}; // flux -> {motif affiché, liste dépliée}
 const openActivity = new Set(); // comptes dépliés dans l'onglet Suivi
 
@@ -713,7 +713,7 @@ function decodeB64(b64) {
   const bin = atob(b64.replace(/\n/g, ""));
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
 }
-// Adresse venue d'un flux : seuls http et https sont acceptés (jamais « javascript: »)
+// Adresse venue d'un flux : seuls http et https sont acceptés (jamais « javascript: »)
 function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
 // Rend une ligne cliquable (souris, doigt et clavier)
 function clickable(node, action) {
@@ -731,7 +731,7 @@ const SECTION_ICONS = {
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
 };
-// Crayon devant le texte des boutons « Modifier »
+// Crayon devant le texte des boutons « Modifier »
 function withPencil(text) { return [svgIcon(["M4 20h4l10.5 -10.5a2.8 2.8 0 0 0 -4 -4l-10.5 10.5v4", "M13.5 6.5l4 4"], "pen"), text]; }
 // Chevron › dessiné en SVG : centré verticalement, quelle que soit la police
 function chevron(open) { return el("span", { class: "chev" + (open ? " rot" : "") }, svgIcon(["M9 6l6 6l-6 6"])); }
@@ -763,7 +763,7 @@ function parseFeeds(text) {
     if (typeof f === "string") invalidLines.push(line); else feeds.push(f);
   }
 }
-// Même règle que select-nostr-feed.py : « adresse nom [emoji] [#hashtag ...] [max=N] [categories=non] [dossier=theme] »
+// Même règle que select-nostr-feed.py : « adresse nom [emoji] [#hashtag ...] [max=N] [categories=non] [dossier=theme] »
 function parseFeedLine(line) {
   const tok = line.split(/\s+/);
   if (tok.length < 2 || !/^https?:\/\/\S+$/.test(tok[0])) return "format";
@@ -887,7 +887,7 @@ function serializeSettings() {
 }
 function settingsError() {
   if (!/^[1-9]\d*0$/.test(freq)) return "Fréquence : un multiple de 10 minutes.";
-  if (client.trim().length > 50 || client.includes("#")) return "Mention client : 50 caractères au plus, sans « # ».";
+  if (client.trim().length > 50 || client.includes("#")) return "Mention client : 50 caractères au plus, sans « # ».";
   return "";
 }
 function freqLabel(v) {
@@ -925,7 +925,7 @@ const DEFAULT_FILTERS_HEADER = [
   "# select-nostr-feed : filtres des articles, une règle par ligne (champ : url, titre ou categorie).",
   "#   url: texte                   -> exclut les articles dont l'URL contient ce texte (tous les flux)",
   "#   lexpress url: /styles/       -> la même chose pour un seul flux",
-  "#   rugby inclusion: oui         -> le flux « rugby » ne retient que ce que ses règles « seulement » retiennent",
+  "#   rugby inclusion: oui         -> le flux « rugby » ne retient que ce que ses règles « seulement » retiennent",
   "#   rugby seulement titre: rugby -> règle d'inclusion",
   "#   rugby ignorer url: /sport/   -> désactive une règle commune pour ce flux",
   "# Majuscules et accents ne comptent pas. Les articles exclus ne sont pas proposés à la validation."];
@@ -934,8 +934,8 @@ const OLD_FILTERS_HEADER = [
   "# select-nostr-feed : articles à ne pas publier, une règle par ligne.",
   "#   url: texte     -> exclut les articles dont l'adresse contient ce texte",
   "#   titre: texte   -> exclut les articles dont le titre contient ce texte",
-  "# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).",
-  "# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».",
+  "# Majuscules et accents ne comptent pas (« /vidéo/ » attrape aussi « /video/ »).",
+  "# Un nom de compte devant la règle la limite à ce compte : « lexpress url: /styles/ ».",
   "# Les articles exclus sont mémorisés sans être publiés."];
 const INVALID_TITLE = "# Lignes non comprises par la page d'administration :";
 const FIELD_ORDER = ["categorie", "titre", "url"]; // ordre des règles, dans le fichier et sur la page
@@ -1004,7 +1004,7 @@ function savedFilterLines() {
     .map((l) => { const sw = l.match(SWITCH_RE); if (sw) return sw[2].toLowerCase() === "oui" ? switchLine(sw[1].toLowerCase()) : null;
                   const f = parseRule(l); return f ? filterLine(f) : null; }).filter(Boolean);
 }
-// Une règle commune et une ligne « ignorer » se correspondent (même champ, même texte sans accents ni majuscules)
+// Une règle commune et une ligne « ignorer » se correspondent (même champ, même texte sans accents ni majuscules)
 function sameRule(a, b) { return a.champ === b.champ && norm(a.texte) === norm(b.texte); }
 function isIgnored(acc, common) { return filters.some((f) => f.compte === acc && f.type === "ignorer" && sameRule(f, common)); }
 
@@ -1147,15 +1147,15 @@ async function launch(kind) {
   } catch (e) {
     if (e.status === 403 || e.status === 404) {
       setActions(false);
-      notify("Pour lancer select-nostr-feed depuis la page, ajoute au jeton la permission « Actions : Read and write » (GitHub → Settings → Developer settings → Fine-grained tokens).", "warn");
+      notify("Pour lancer select-nostr-feed depuis la page, ajoute au jeton la permission « Actions : Read and write » (GitHub → Settings → Developer settings → Fine-grained tokens).", "warn");
     } else notify(explain(e), "error");
   } finally {
     btns.forEach((b) => (b.disabled = false));
   }
 }
 async function loadEtat() {
-  // Branche « etat » : state.json (compte, liaison, activité) et exclus.json (articles exclus par les filtres).
-  // Format « brut » : accepté jusqu'à 100 Mo (le format habituel s'arrête à 1 Mo). Fichier absent : valeur vide.
+  // Branche « etat » : state.json (compte, liaison, activité) et exclus.json (articles exclus par les filtres).
+  // Format « brut » : accepté jusqu'à 100 Mo (le format habituel s'arrête à 1 Mo). Fichier absent : valeur vide.
   const raw = (name) => gh(`/repos/${cfg.repo}/contents/${name}?ref=etat`, { headers: { "Accept": "application/vnd.github.raw+json" } }).catch(() => null);
   const [st, ex] = await Promise.all([raw("state.json"), raw("exclus.json")]);
   const s = st || {};
@@ -1269,7 +1269,7 @@ function svgIcon(paths, cls, title) {
 // ---------- profils Nostr (nom et photo des comptes, lus sur les relais) ----------
 const PROFILE_RELAYS = ["wss://purplepag.es"]; // annuaire de profils, en plus des relais de relays.txt
 let profiles = {};          // npub -> {nom, alias, nip05, photo}
-// Codes « npub1… » et « nprofile1… » (bech32), avec vérification de la somme de contrôle
+// Codes « npub1… » et « nprofile1… » (bech32), avec vérification de la somme de contrôle
 const B32 = "qpzry9x8gf2tvdw0s3jn54khce6mua7l";
 function b32sum(hrp, data) {
   let c = 1; const G = [0x3b6a57b2, 0x26508e6d, 0x1ea119fa, 0x3d4233dd, 0x2a1462b3], x = [...hrp].map((h) => h.charCodeAt(0));
@@ -1350,8 +1350,8 @@ function profileName() { const p = profiles[nostrNpub()]; return p && p.nom ? p.
 // Liaison avec le signer distant : [classe du badge, texte court, explication]
 function bunkerStatus() {
   const has = secretNames === null ? null : secretNames.has(BUNKER_SECRET), b = bunker || {};
-  if (has === false) return ["bad", "Adresse absente", "Dans ton signer distant, crée une adresse bunker://. Dans GitHub, ajoute-la dans un secret nommé " + BUNKER_SECRET + ", puis touche « Vérifier la liaison »."];
-  if (!b.etat || (b.etat === "manquant" && has)) return ["neutral", "Pas encore vérifiée", "Touche « Vérifier la liaison », avec ton iPhone connecté à Internet."];
+  if (has === false) return ["bad", "Adresse absente", "Dans ton signer distant, crée une adresse bunker://. Dans GitHub, ajoute-la dans un secret nommé " + BUNKER_SECRET + ", puis touche « Vérifier la liaison »."];
+  if (!b.etat || (b.etat === "manquant" && has)) return ["neutral", "Pas encore vérifiée", "Touche « Vérifier la liaison », avec ton iPhone connecté à Internet."];
   return { ok: ["ok", "Le signer répond", ""], manquant: ["bad", "Adresse absente", "Ajoute l'adresse bunker:// de ton signer distant dans le secret GitHub " + BUNKER_SECRET + "."],
     adresse: ["bad", "Adresse invalide", "L'adresse bunker:// du secret " + BUNKER_SECRET + " est incomplète. Copie-la de nouveau depuis ton signer distant."],
     injoignable: ["warn", "Relais injoignable", "Le relais utilisé par le signer distant n'a pas répondu. Nouvel essai au prochain lancement."],
@@ -1363,7 +1363,7 @@ function bunkerProblem() { const [c, t] = bunkerStatus(); return c === "ok" || c
 function relayProblem() {
   return accountRelays ? { absente: "Aucune liste de relais", vide: "Aucun relais d'écriture", injoignable: "Liste de relais injoignable" }[accountRelays.etat] || "" : "";
 }
-// Carte « Compte Nostr » des Réglages : profil, liaison avec le signer distant, relais, mention client
+// Carte « Compte Nostr » des Réglages : profil, liaison avec le signer distant, relais, mention client
 function renderCompte() {
   const box = $("compte"); if (box.contains(document.activeElement) && document.activeElement.id === "s-client") return; // saisie en cours
   const [cls, txt, help] = bunkerStatus(), pb = relayProblem(), r = accountRelays;
@@ -1382,7 +1382,7 @@ function renderCompte() {
   const inp = el("input", { id: "s-client", maxlength: "50", placeholder: "ex. Ma sélection", autocomplete: "off", spellcheck: "false" }); inp.value = client;
   inp.addEventListener("input", () => { client = inp.value; updateSavebar(); });
   box.append(el("label", { for: "s-client" }, "Mention client (facultatif)"), inp,
-    el("div", { class: "muted small", style: "margin:4px 0 12px" }, "Certaines applis Nostr affichent « via … » sous la note."),
+    el("div", { class: "muted small", style: "margin:4px 0 12px" }, "Certaines applis Nostr affichent « via … » sous la note."),
     el("button", { type: "button", class: "wide primary", id: "btn-run-connexion", onclick: () => launch("connexion") }, "Vérifier la liaison"));
   updateSavebar();
 }
@@ -1408,7 +1408,7 @@ function secretButton(secret) {
   return b;
 }
 
-// Mode « Réorganiser » : flèches ↑ ↓ pour les dossiers, et pour les flux dans leur dossier
+// Mode « Réorganiser » : flèches ↑ ↓ pour les dossiers, et pour les flux dans leur dossier
 let reorderMode = false;
 function swap(list, i, j) { [list[i], list[j]] = [list[j], list[i]]; }
 function moveGroup(k, step) { if (groups[k + step]) { swap(groups, k, k + step); render(); } }
@@ -1458,12 +1458,12 @@ function renderAccounts() {
   inv.classList.toggle("hidden", invalidLines.length === 0);
   if (invalidLines.length) {
     inv.append(el("div", { class: "notice warn", style: "margin:0 0 8px" },
-      invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse nom emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
+      invalidLines.length + " ligne(s) de feeds.txt ne respectent pas le format « adresse nom emoji #hashtags ». Elles sont conservées en commentaire à l'enregistrement :"));
     for (const l of invalidLines) inv.append(el("div", { class: "url muted small" }, l));
   }
 }
 
-// Filtres propres à un flux : [« 2 inclusions », « Aucune exclusion »]
+// Filtres propres à un flux : [« 2 inclusions », « Aucune exclusion »]
 function filterCounts(acc) {
   const count = (type, what) => { const n = filters.filter((x) => x.compte === acc && x.type === type).length; return [n, (n || "Aucune") + " " + what + (n > 1 ? "s" : "")]; };
   const [n, incl] = count("seulement", "inclusion");
@@ -1524,18 +1524,18 @@ function filterRules(g) {
             return el("div", { class: "item ro" + (offNow !== offSaved ? " changed" : "") },
               el("div", { class: "grow line" }, ...rule(c, offNow ? "off" : "")), sw);
           }),
-          note("Les règles communes se modifient dans la carte « Filtres communs ». Ici, on choisit seulement si elles s'appliquent à ce flux."));
+          note("Les règles communes se modifient dans la carte « Filtres communs ». Ici, on choisit seulement si elles s'appliquent à ce flux."));
         if (openCommons.has(g)) det.open = true;
         det.addEventListener("toggle", () => { det.open ? openCommons.add(g) : openCommons.delete(g); });
         out.push(det);
       }
-      // Filtres propres : ouverts d'eux-mêmes après un ajout, une modification ou « Voir la règle »
+      // Filtres propres : ouverts d'eux-mêmes après un ajout, une modification ou « Voir la règle »
       const on = inclusionOn.includes(g), own = el("details", { class: "common propres" }, el("summary", {}, `Filtres propres (${filterCounts(g).join(" · ")})`));
       if (on || incl.length) {
         // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le flux)
         own.append(el("div", { class: "fgrp " + (on ? "in" : "paused") }, on ? "✓ Retenir seulement si…" : "Retenir seulement si… (en pause)"));
         if (on && !incl.length) own.append(note("Aucune règle d'inclusion : le flux retient tous les articles non exclus.", "warn-text"));
-        else own.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du flux est décochée."));
+        else own.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du flux est décochée."));
         own.append(...rows(incl, on ? "in" : "off"));
       }
       own.append(el("div", { class: "fgrp out" }, "✕ Exclure si…")); // toujours affichée, avec ou sans inclusion
@@ -1595,7 +1595,7 @@ function activityStatus(acc, a) {
   if (readFails(a)) return readFails(a) >= FAILS_RED ? "r" : "o";
   return (a.lancement.nouveaux_flux || []).length ? "o" : "g";
 }
-// « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
+// « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
 function lastPublication(t) {
   if (!t) return "Aucune publication";
   const d = new Date(t * 1000), now = new Date();
@@ -1784,7 +1784,7 @@ function journalSection(acc) {
       "Voir " + (list.length - 4 > 1 ? "les " + (list.length - 4) + " autres" : "l'autre")));
   return box;
 }
-// « Voir la règle » : onglet Filtres, carte concernée, règle mise en évidence
+// « Voir la règle » : onglet Filtres, carte concernée, règle mise en évidence
 function showRule(acc, x) {
   showTab("flux");
   // La carte concernée est ouverte d'abord (les cartes de filtres sont repliées par défaut)
@@ -1869,7 +1869,7 @@ function showTab(name) {
 // Trois vues : connect (jeton), articles (la liste à valider) et main (l'administration)
 let currentView = "connect";
 function setHash(h) { try { history.replaceState(null, "", "#" + h); } catch (e) {} }
-// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, masqué pendant la réorganisation
+// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, masqué pendant la réorganisation
 function titleButtons() {
   $("btn-run-complet").classList.toggle("hidden", currentView !== "articles");
   $("btn-new-group").classList.toggle("hidden", reorderMode);
@@ -1921,7 +1921,7 @@ function openForm(state) {
   $("overlay").classList.remove("hidden");
   setTimeout(() => $({ exp: "f-exp", group: "f-gname", filter: "f-ftexte", relay: "f-relay", feed: f ? "f-url" : "f-account" }[kind]).focus(), 50);
 }
-// Formulaire d'un filtre : la case « Règle d'inclusion » n'existe que pour un flux
+// Formulaire d'un filtre : la case « Règle d'inclusion » n'existe que pour un flux
 function syncFilterForm() {
   const forAccount = $("f-fcompte").value !== "";
   if (!forAccount) $("f-fincl").checked = false;
@@ -1992,7 +1992,7 @@ function submitForm() {
 
   const old = m === "feed-edit" ? feeds[editing.index].account : null, others = feeds.filter((f, i) => !(m === "feed-edit" && i === editing.index));
   if (!ACCOUNT_RE.test(account)) return err("Nom invalide : lettres minuscules, chiffres, - ou _ (40 caractères max).");
-  if (RESERVED.includes(account)) return err("« " + account + " » est réservé aux filtres : choisis un autre nom.");
+  if (RESERVED.includes(account)) return err("« " + account + " » est réservé aux filtres : choisis un autre nom.");
   if (others.some((f) => f.account === account)) return err("Un autre flux porte déjà ce nom.");
   if (!/^https?:\/\/\S+$/.test(url)) return err("L'adresse du flux doit commencer par https:// (sans espace).");
   if (others.some((f) => f.url === url)) return err("Ce flux est déjà dans la liste.");
@@ -2014,7 +2014,7 @@ function submitForm() {
 function deleteFromForm() {
   if (editing.mode === "group-edit") {
     const g = groups[editing.index], n = feeds.filter((f) => f.group === g.name).length;
-    if (!confirm(`Supprimer le dossier « ${g.name} » ?` + (n ? ` ${n > 1 ? "Ses " + n + " flux sont gardés" : "Son flux est gardé"}, dans « Sans dossier ».` : ""))) return;
+    if (!confirm(`Supprimer le dossier « ${g.name} » ?` + (n ? ` ${n > 1 ? "Ses " + n + " flux sont gardés" : "Son flux est gardé"}, dans « Sans dossier ».` : ""))) return;
     for (const f of feeds) if (f.group === g.name) f.group = "";
     groups.splice(editing.index, 1); closeForm(); render(); return;
   }
@@ -2023,7 +2023,7 @@ function deleteFromForm() {
     if (!confirm("Supprimer ce filtre ?")) return;
     const [gone] = filters.splice(editing.index, 1);
     openFilterCards.add(gone.compte); openOwn.add(gone.compte);
-    // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
+    // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
     if (!gone.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, gone)));
     // Dernière règle d'inclusion d'un flux : proposer de désactiver aussi le réglage
     if (gone.type === "seulement" && inclusionOn.includes(gone.compte)
@@ -2038,13 +2038,13 @@ function deleteFromForm() {
     closeForm(); render(); return;
   }
   const name = feeds[editing.index].account, nf = filters.filter((f) => f.compte === name).length;
-  if (!confirm(`Supprimer le flux « ${name} »${nf ? (nf > 1 ? " et ses " + nf + " filtres" : " et son filtre") : ""} ? Ses articles déjà proposés restent dans la liste.`)) return;
+  if (!confirm(`Supprimer le flux « ${name} »${nf ? (nf > 1 ? " et ses " + nf + " filtres" : " et son filtre") : ""} ? Ses articles déjà proposés restent dans la liste.`)) return;
   feeds.splice(editing.index, 1);
   filters = filters.filter((f) => f.compte !== name); inclusionOn = inclusionOn.filter((a) => a !== name); openFilterCards.delete(name);
   closeForm(); render();
 }
 
-// ---------- articles à valider (attente.json et choix/, branche « etat ») ----------
+// ---------- articles à valider (attente.json et choix/, branche « etat ») ----------
 // Le bot est seul à écrire attente.json. La page ajoute un fichier dans choix/ à chaque envoi ; le bot
 // l'applique puis le supprime. Les deux peuvent donc écrire en même temps sans se gêner.
 const DRAFT_KEY = "select-nostr-feed-brouillon";
@@ -2206,7 +2206,7 @@ function articleCard(a) {
   return el("div", { class: "card art" + (out ? " out" : ""), "data-id": a.id },
     el("div", { class: "abarre" }, el("div", { class: "asrc" }, groupOf(a) ? el("div", {}, sectionIcon("dossier"), el("span", {}, groupOf(a))) : null,
       el("div", {}, sectionIcon("rss"), el("span", {}, fluxOf(a)))), el("div", { class: "adate" }, when(a.date))),
-    el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
+    el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
     link && !text.includes(a.lien) ? el("div", {}, el("a", { class: "alink", href: link, target: "_blank", rel: "noopener noreferrer" }, "Lire l'article sur " + (siteOf(link) || "le site"))) : null,
     state || text !== a.note ? el("div", { class: "astate" }, state ? el("span", { class: "badge " + state[0] }, state[1]) : null, text !== a.note ? el("span", { class: "badge neutral" }, "texte modifié") : null) : null,
     buttons.length ? el("div", { class: "abtns" }, ...buttons) : null);
@@ -2249,8 +2249,8 @@ function renderArticles() {
   if (pub.length > ashown) box.append(el("button", { type: "button", class: "wide", onclick: () => { ashown += 30; renderArticles(); } }, "Afficher la suite (" + (pub.length - ashown) + ")"));
 }
 // ---------- mentions de comptes ----------
-// Dans la zone de texte, un compte s'écrit « @Nom » ; dans la note, « nostr:npub1… » (le bot ajoute le tag qui le prévient).
-let mentions = new Map(); // « @Nom » -> npub
+// Dans la zone de texte, un compte s'écrit « @Nom » ; dans la note, « nostr:npub1… » (le bot ajoute le tag qui le prévient).
+let mentions = new Map(); // « @Nom » -> npub
 let follows = null;       // npub des comptes suivis (null = pas encore demandés)
 const SEARCH_RELAYS = ["wss://search.nos.today", "wss://relay.nostr.band"]; // relais qui cherchent par nom (NIP-50)
 function mentionLabel(npub) {
