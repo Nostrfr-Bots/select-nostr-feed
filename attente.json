@@ -678,8 +678,9 @@
    "categories": [
     "NonClassé"
    ],
-   "statut": "attente",
-   "depuis": 1798670298
+   "statut": "ecarte",
+   "depuis": 1798672778,
+   "motif": "manuel"
   },
   {
    "id": "f93df5a398f56351e9a4",
@@ -697,8 +698,9 @@
    "categories": [
     "NonClassé"
    ],
-   "statut": "attente",
-   "depuis": 1798670298
+   "statut": "ecarte",
+   "depuis": 1798672778,
+   "motif": "manuel"
   },
   {
    "id": "033e521da3031182359b",
@@ -716,8 +718,9 @@
    "categories": [
     "NonClassé"
    ],
-   "statut": "attente",
-   "depuis": 1798670298
+   "statut": "valide",
+   "depuis": 1798672778,
+   "texte": "L’État voulait rendre la rénovation énergétique plus accessible… 🤡\n• Les subventions devaient alléger la facture : elles semblent surtout avoir gonflé les devis.\n• La certification RGE devait garantir la qualité : elle aurait surtout réduit la concurrence.\n\n👉 Rénovation énergétique : les prix ont augmenté jusqu’à 7 fois plus vite que l’inflation\n\nhttps://contrepoints.org/renovation-energetique-les-prix-ont-augmente-jusqua-7-fois-plus-vite-que-linflation/\n#nostrfr"
   },
   {
    "id": "bb2ea362fbfe2a500d63",
@@ -735,8 +738,9 @@
    "categories": [
     "SciencesEtTechnologies"
    ],
-   "statut": "attente",
-   "depuis": 1798670298
+   "statut": "valide",
+   "depuis": 1798672778,
+   "texte": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres 🦆🤡\n\nhttps://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/\n#nostrfr"
   }
  ]
 }
