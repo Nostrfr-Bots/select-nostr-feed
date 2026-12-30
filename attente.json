@@ -597,8 +597,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798654844
+   "statut": "ecarte",
+   "depuis": 1798666535,
+   "motif": "manuel"
   },
   {
    "id": "e17f85052c22b88f6100",
@@ -618,8 +619,9 @@
     "ArticleLong",
     "Banque"
    ],
-   "statut": "attente",
-   "depuis": 1798658281
+   "statut": "ecarte",
+   "depuis": 1798666535,
+   "motif": "manuel"
   },
   {
    "id": "23bda9e87d52b4e0cdc7",
@@ -638,8 +640,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798658281
+   "statut": "ecarte",
+   "depuis": 1798666535,
+   "motif": "manuel"
   },
   {
    "id": "ef5428aeaa0e76853d58",
@@ -655,8 +658,9 @@
    },
    "note": "Alerte Générale avec Didier Maïsto - 2026, l'année où tout a craqué. Et 2027 sera pire ?\n\nhttps://tvl.fr/alerte-generale-avec-didier-maisto-2026-l-annee-ou-tout-a-craque-et-2027-sera-pire\n#nostrfr",
    "categories": [],
-   "statut": "attente",
-   "depuis": 1798661196
+   "statut": "ecarte",
+   "depuis": 1798666535,
+   "motif": "manuel"
   }
  ]
 }

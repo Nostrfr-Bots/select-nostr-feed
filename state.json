@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   20,
-  1498888
+  1498890
  ],
  "_liens": [
   "https://tvl.fr/alerte-generale-avec-didier-maisto-2026-l-annee-ou-tout-a-craque-et-2027-sera-pire",
@@ -334,6 +334,28 @@
    "https://www.ifrap.org/taxe-fonciere-la-valeur-venale-il-y-aurait-des-perdants-et-des-gagnants",
    "https://www.ifrap.org/emploi-et-politiques-sociales/mineurs-etrangers-non-accompagnes-autour-de-2-milliards-de-cout-annuel",
    "https://www.ifrap.org/emploi-et-politiques-sociales/aides-lapprentissage-jusqua-3-milliards-deuros-exposes-chaque-annee-aux-fraudes-et-aux-abus"
+  ],
+  "https://h16free.com/feed": [
+   "https://h16free.com/?p=85854",
+   "https://h16free.com/?p=85831",
+   "https://h16free.com/?p=85819",
+   "https://h16free.com/?p=85808",
+   "https://h16free.com/?p=85785",
+   "https://h16free.com/?p=85797",
+   "https://h16free.com/?p=85776",
+   "https://h16free.com/?p=85742",
+   "https://h16free.com/?p=85771",
+   "https://h16free.com/?p=85756",
+   "https://h16free.com/?p=85735",
+   "https://h16free.com/?p=85716",
+   "https://h16free.com/?p=85703",
+   "https://h16free.com/?p=85690",
+   "https://h16free.com/?p=85686",
+   "https://h16free.com/?p=85681",
+   "https://h16free.com/?p=85635",
+   "https://h16free.com/?p=85669",
+   "https://h16free.com/?p=85645",
+   "https://h16free.com/?p=85586"
   ]
  },
  "_activite": {
@@ -355,7 +377,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -379,7 +401,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -419,7 +441,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -442,7 +464,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -466,7 +488,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -489,7 +511,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -513,7 +535,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -536,7 +558,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -559,7 +581,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -582,7 +604,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -598,7 +620,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -614,7 +636,7 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -630,9 +652,30 @@
     }
    },
    "lancement": {
-    "t": 1798665775,
+    "t": 1798668032,
     "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://h16free.com/feed": {
+   "jours": {
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798668032,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://h16free.com/feed",
+      "articles": 20
+     }
+    ]
    }
   }
  },
