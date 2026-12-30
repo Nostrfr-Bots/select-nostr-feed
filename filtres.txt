@@ -265,8 +265,10 @@ contribuables url: -t-18/
 contribuables url: plateforme-citoyenne-
 contribuables url: dossier-special-gratuit-
 
-
+# --- libertis ---
 libertis inclusion: oui
+# Retenir seulement
 libertis seulement url: /fr/
-libertis url: -vie-amoureuse-
 
+# Exclure
+libertis url: -vie-amoureuse-
