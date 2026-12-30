@@ -126,6 +126,8 @@ culture #culture pause
 ```
 
 - Les hashtags du dossier sont ajoutés aux notes de tous ses flux, avant ceux du flux et sans doublon.
+- Hashtags changés (dossier ou flux) : les articles « À valider » sont mis à jour au passage suivant du bot.
+  Une note que tu as modifiée, validée ou déjà publiée ne change pas.
 - `pause` : les flux du dossier ne sont plus lus. À la reprise, les articles parus pendant la pause ne sont pas proposés.
   Les articles déjà dans la liste y restent, et les notes validées sont publiées normalement.
 

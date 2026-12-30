@@ -796,6 +796,20 @@ def clean_link(url):
     return urlunparse(parts._replace(path=path, query=urlencode(query, safe=":/,"), fragment=fragment))
 
 
+def category_tags(e):
+    """Hashtags tirés des catégories de l'article (fournies par le média)."""
+    tags = [to_hashtag(t.get("term") or t.get("label")) for t in (e.get("tags") or [])[:MAX_CATEGORIES]]
+    return [t for t in tags if t]
+
+
+def hashtag_line(feed, categories):
+    """« #Dossier #Flux #Catégorie », sans doublon ; vide si aucun."""
+    unique = {}
+    for h in feed["hashtags"] + (categories if feed["categories"] else []):
+        unique.setdefault(h.lower(), h)
+    return " ".join("#" + h for h in unique.values())
+
+
 def format_note(e, feed):
     """Texte proposé pour la note (modifiable sur la page avant validation).
 
@@ -806,21 +820,33 @@ def format_note(e, feed):
     """
     title = clean_text(e.get("title"))
     link = clean_link((e.get("link") or "").strip())
-    lines = [f"{feed['emoji']} {title}" if feed["emoji"] else title]
+    text = f"{feed['emoji']} {title}" if feed["emoji"] else title
     if link:
-        lines += ["", link]
-    hashtags = list(feed["hashtags"])
-    if feed["categories"]:  # catégories de l'article fournies par le média
-        hashtags += [to_hashtag(t.get("term") or t.get("label")) for t in (e.get("tags") or [])[:MAX_CATEGORIES]]
-    unique = []
-    for h in hashtags:
-        if h and h.lower() not in [u.lower() for u in unique]:
-            unique.append(h)
-    if unique:
-        if not link:
-            lines.append("")
-        lines.append(" ".join("#" + h for h in unique))  # juste sous le lien, sans ligne vide
-    return "\n".join(lines)
+        text += "\n\n" + link
+    line = hashtag_line(feed, category_tags(e))
+    return text + ("\n" if link else "\n\n") + line if line else text  # hashtags juste sous le lien
+
+
+def refresh_hashtags(articles, groups):
+    """Hashtags d'un dossier ou d'un flux changés sur la page : mis à jour dans les articles à valider.
+    Une note modifiée à la main, validée, écartée ou publiée n'est jamais touchée."""
+    feeds, changed = {f["url"]: f for fs in groups.values() for f in fs}, 0
+    for a in articles:
+        feed, link = feeds.get(a.get("flux")), a.get("lien")
+        if a["statut"] != "attente" or a.get("texte") or not feed or not link:
+            continue
+        if feed["categories"] and "categories" not in a:
+            continue  # article reçu avant cette fonction : ses catégories ne sont pas connues
+        head, found, tail = a["note"].rpartition(link)
+        if not found or (tail and not re.fullmatch(r"\n+#\w+(?: #\w+)*", tail)):
+            continue
+        line = hashtag_line(feed, a.get("categories", []))
+        note = head + link + ("\n" + line if line else "")
+        if note != a["note"]:
+            a["note"] = note
+            changed += 1
+    if changed:
+        print(f"Hashtags mis à jour dans {changed} article(s) à valider")
 
 
 URL_RE = re.compile(r"https?://[^\s<>«»\"]+", re.IGNORECASE)
@@ -1325,7 +1351,7 @@ def read_feeds(groups, filters, state, articles, journal):
                     "id": hashlib.sha256(f"{url}|{entry_id(e)}".encode()).hexdigest()[:20],
                     "nom": name, "dossier": feed["dossier"], "flux": url, "titre": clean_text(e.get("title"))[:300], "lien": link,
                     "date": published_at(e, now), "apercu": link_preview(e, link, budget),
-                    "note": format_note(e, feed), "statut": "attente", "depuis": now})
+                    "note": format_note(e, feed), "categories": category_tags(e), "statut": "attente", "depuis": now})
                 added += 1
             today["retenus"] = today.get("retenus", 0) + added
             today["exclus"] += sum(excluded.values())
@@ -1365,6 +1391,7 @@ def collect(settings, state):
     journal = {}
     prune_removed_feeds(state, groups)
     apply_choices(articles)
+    refresh_hashtags(articles, groups)
     reading = "--sans-lecture" not in sys.argv and ("--planifie" not in sys.argv or is_due(state, settings))
     if reading:
         state["_dernier_creneau"] = [settings["frequence"], current_slot(settings["frequence"])]
