@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1498879
+  1498881
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/point-de-vue-pour-recolter-de-largent-marine-tondelier-oppose-canon-francais-et-banquets-vegetariens/",
+  "https://www.cointribune.com/la-banque-des-brics-passe-a-la-blockchain-et-vise-50-de-prets-hors-dollar/",
   "https://www.bvoltaire.fr/rejeter-le-macronisme-et-reconquete-le-perilleux-grand-ecart-de-david-lisnard/",
   "https://www.cointribune.com/brouillon-autobitcoin-les-hausses-de-2018-et-2022-peuvent-elles-se-repeter-en-2027/",
   "https://www.causeur.fr/bon-sens-ne-saurait-mentir-2-340052",
@@ -56,6 +58,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039466",
    "https://www.cointribune.com/?p=1039444",
    "https://www.cointribune.com/?p=1039401",
    "https://www.cointribune.com/?p=1039427",
@@ -80,6 +83,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941164",
    "https://www.bvoltaire.fr/?p=941150",
    "https://www.bvoltaire.fr/?p=941073",
    "https://www.bvoltaire.fr/?p=941140",
@@ -342,14 +346,14 @@
     },
     "2026-12-30": {
      "notes": 1,
-     "retenus": 8,
+     "retenus": 9,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -366,14 +370,14 @@
     },
     "2026-12-30": {
      "notes": 1,
-     "retenus": 6,
+     "retenus": 7,
      "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -413,7 +417,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -436,7 +440,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -460,7 +464,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -483,7 +487,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -507,7 +511,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -530,7 +534,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -553,7 +557,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -576,7 +580,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -592,7 +596,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -608,7 +612,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -624,7 +628,7 @@
     }
    },
    "lancement": {
-    "t": 1798654844,
+    "t": 1798658281,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

@@ -599,6 +599,47 @@
    ],
    "statut": "attente",
    "depuis": 1798654844
+  },
+  {
+   "id": "e17f85052c22b88f6100",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "La banque des BRICS passe à la blockchain et vise 50 % de prêts hors dollar",
+   "lien": "https://www.cointribune.com/la-banque-des-brics-passe-a-la-blockchain-et-vise-50-de-prets-hors-dollar/",
+   "date": 1798657200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/BRICS-NDB.png",
+    "resume": "La Nouvelle Banque de développement (NDB), créée par les pays fondateurs des BRICS, prépare une transformation de son fonctionnement. Dans sa stratégie pour 2027-2031, l’institution mise sur la…"
+   },
+   "note": "La banque des BRICS passe à la blockchain et vise 50 % de prêts hors dollar\n\nhttps://www.cointribune.com/la-banque-des-brics-passe-a-la-blockchain-et-vise-50-de-prets-hors-dollar/\n#nostrfr",
+   "categories": [
+    "ActuFinance",
+    "ArticleLong",
+    "Banque"
+   ],
+   "statut": "attente",
+   "depuis": 1798658281
+  },
+  {
+   "id": "23bda9e87d52b4e0cdc7",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] Pour récolter de l’argent, Marine Tondelier oppose Canon Français et banquets végétariens",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-pour-recolter-de-largent-marine-tondelier-oppose-canon-francais-et-banquets-vegetariens/",
+   "date": 1798655436,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/08/m-tondelier-f-info-616x299.png",
+    "resume": "Europe Ecologie – Les Verts a besoin de fric, et il faut donc demander aux militants de mettre la main à la poche."
+   },
+   "note": "[POINT DE VUE] Pour récolter de l’argent, Marine Tondelier oppose Canon Français et banquets végétariens\n\nhttps://www.bvoltaire.fr/point-de-vue-pour-recolter-de-largent-marine-tondelier-oppose-canon-francais-et-banquets-vegetariens/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798658281
   }
  ]
 }
