@@ -1,6 +1,14 @@
 {
  "https://tvl.fr/feed": [
   {
+   "t": 1798641657,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Passé-Présent avec Thierry Lentz - Napoléon : du héros à l'Empereur déchu",
+   "lien": "https://tvl.fr/passe-present-avec-thierry-lentz-napoleon-du-heros-a-l-empereur-dechu",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798616177,
    "flux": "https://tvl.fr/feed",
    "titre": "Plus d'un million d'abonnés : imaginez si tout le monde se mobilise !",
@@ -46,6 +54,14 @@
   }
  ],
  "https://www.bvoltaire.fr/feed/": [
+  {
+   "t": 1798641652,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Le foie gras, un trésor national et une tradition plurimillénaire",
+   "lien": "https://www.bvoltaire.fr/le-foie-gras-un-tresor-national-et-une-tradition-plurimillenaire/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Gastronomie et terroir"
+  },
   {
    "t": 1798638998,
    "flux": "https://www.bvoltaire.fr/feed/",

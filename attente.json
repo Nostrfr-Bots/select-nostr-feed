@@ -424,6 +424,27 @@
    "statut": "ecarte",
    "depuis": 1798638247,
    "motif": "manuel"
+  },
+  {
+   "id": "d85aee0b841ac1f14279",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Faut-il croire au rebond du bitcoin ? Un indicateur dit non depuis 27 jours",
+   "lien": "https://www.cointribune.com/faut-il-croire-au-rebond-du-bitcoin-un-indicateur-dit-non-depuis-27-jours/",
+   "date": 1798639200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-Dominance-USDT.png",
+    "resume": "Le marché des cryptos termine l’année 2026 sur un signal préoccupant. Depuis près de quatre semaines, l’USDT conserve une part supérieure à 9 % de la capitalisation totale du secteur. Ce niveau…"
+   },
+   "note": "Faut-il croire au rebond du bitcoin ? Un indicateur dit non depuis 27 jours\n\nhttps://www.cointribune.com/faut-il-croire-au-rebond-du-bitcoin-un-indicateur-dit-non-depuis-27-jours/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798641650
   }
  ]
 }
