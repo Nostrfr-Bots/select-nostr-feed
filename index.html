@@ -335,8 +335,8 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .asrc > div { display: flex; align-items: center; gap: 8px; } .asrc > div + div { padding-left: 16px; margin-top: 2px; }
 .asrc span { min-width: 0; overflow-wrap: anywhere; } .asrc svg { width: 18px; height: 18px; flex: none; }
 .adate { flex: none; font-size: 14px; color: var(--text); text-align: right; white-space: nowrap; }
-.art > :not(.abarre) { margin-left: 12px; margin-right: 12px; } /* note, état et boutons en retrait sous la barre */
-@media (max-width: 350px) { .art > .abtns { margin-left: 0; margin-right: 0; gap: 6px; } }
+.art > :not(.abarre):not(.astate):not(.abtns) { margin-left: 12px; margin-right: 12px; } /* seule la note est en retrait : barre, état et boutons prennent toute la largeur */
+@media (max-width: 350px) { .art > .abtns { gap: 6px; } }
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }

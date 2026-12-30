@@ -802,7 +802,6 @@ def format_note(e, feed):
     🇪🇺 Titre de l'article
 
     https://lien-vers-l-article
-
     #Euronews #actualites #Catégorie
     """
     title = clean_text(e.get("title"))
@@ -818,7 +817,9 @@ def format_note(e, feed):
         if h and h.lower() not in [u.lower() for u in unique]:
             unique.append(h)
     if unique:
-        lines += ["", " ".join("#" + h for h in unique)]
+        if not link:
+            lines.append("")
+        lines.append(" ".join("#" + h for h in unique))  # juste sous le lien, sans ligne vide
     return "\n".join(lines)
 
 
@@ -936,6 +937,9 @@ def load_queue():
     try:
         articles = json.loads(QUEUE_FILE.read_text(encoding="utf-8"))["articles"]
         assert isinstance(articles, list)
+        for a in articles:  # notes préparées avec l'ancien format et pas encore publiées : hashtags juste sous le lien
+            if a.get("statut") != "publie" and a.get("lien") and a.get("note"):
+                a["note"] = a["note"].replace(a["lien"] + "\n\n#", a["lien"] + "\n#")
         return articles
     except Exception as err:  # noqa: BLE001 - ne jamais écraser une liste qu'on n'a pas su lire
         sys.exit(f"attente.json illisible, rien n'a été modifié : {err!r}")
