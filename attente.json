@@ -271,6 +271,27 @@
    ],
    "statut": "attente",
    "depuis": 1798619374
+  },
+  {
+   "id": "4c299a49219e676858c6",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin dépasse le million de transactions par jour",
+   "lien": "https://www.cointribune.com/bitcoin-depasse-le-million-de-transactions-par-jour/",
+   "date": 1798621200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-Million-transactions.jpg",
+    "resume": "Un cap historique vient d’être franchi sur le réseau Bitcoin, avec plus d’un million de transactions validées en 24 heures. Une preuve éclatante de vitalité technique qui relance l’appétit du marché…"
+   },
+   "note": "Bitcoin dépasse le million de transactions par jour\n\nhttps://www.cointribune.com/bitcoin-depasse-le-million-de-transactions-par-jour/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798622355
   }
  ]
 }

@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498849
+  1498851
  ],
  "_liens": [
+  "https://www.cointribune.com/bitcoin-depasse-le-million-de-transactions-par-jour/",
   "https://www.cointribune.com/bitcoin-une-fracture-majeure-pourrait-profiter-aux-altcoins-selon-haseeb-qureshi/",
   "https://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/",
   "https://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017",
@@ -41,6 +42,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039339",
    "https://www.cointribune.com/?p=1039373",
    "https://www.cointribune.com/?p=1039304",
    "https://www.cointribune.com/?p=1039279",
@@ -242,14 +244,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 2,
+     "retenus": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -273,7 +275,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -312,7 +314,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -335,7 +337,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -359,7 +361,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -382,7 +384,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -405,7 +407,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -428,7 +430,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -451,7 +453,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -474,7 +476,7 @@
     }
    },
    "lancement": {
-    "t": 1798619374,
+    "t": 1798622355,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
