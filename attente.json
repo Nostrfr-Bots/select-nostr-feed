@@ -361,6 +361,48 @@
    "statut": "ecarte",
    "depuis": 1798629530,
    "motif": "manuel"
+  },
+  {
+   "id": "4f174644fa057a2e5052",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Les États-Unis empruntent à plus de 5 % : Pourquoi le bitcoin en souffre",
+   "lien": "https://www.cointribune.com/les-etats-unis-empruntent-a-plus-de-5-pourquoi-le-bitcoin-en-souffre/",
+   "date": 1798632000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/image-bitcoin-taux-5pc-cointribune.png",
+    "resume": "Le taux américain à 10 ans atteint 5,07 %, en route pour finir l'année au-dessus de 5 %, une première depuis 2001. Bitcoin chute de 44 % en 2026. L’article Les États-Unis empruntent à plus de 5 %…"
+   },
+   "note": "Les États-Unis empruntent à plus de 5 % : Pourquoi le bitcoin en souffre\n\nhttps://www.cointribune.com/les-etats-unis-empruntent-a-plus-de-5-pourquoi-le-bitcoin-en-souffre/\n#nostrfr",
+   "categories": [
+    "ActuFinance",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798632577
+  },
+  {
+   "id": "c09273214c42e41fda8a",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[SANTÉ] La dérive du CCNE : « piétiner toujours davantage la dignité humaine »",
+   "lien": "https://www.bvoltaire.fr/sante-la-derive-du-ccne-pietiner-toujours-davantage-la-dignite-humaine/",
+   "date": 1798630550,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/entretien-ecrit-rochere-616x346.jpg",
+    "resume": "CCNE, présidence de la République, ministères, Parlement : toujours le même entre-soi idéologique."
+   },
+   "note": "[SANTÉ] La dérive du CCNE : « piétiner toujours davantage la dignité humaine »\n\nhttps://www.bvoltaire.fr/sante-la-derive-du-ccne-pietiner-toujours-davantage-la-dignite-humaine/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "SantéEtPolitique",
+    "EntretiensRéactions"
+   ],
+   "statut": "attente",
+   "depuis": 1798632577
   }
  ]
 }

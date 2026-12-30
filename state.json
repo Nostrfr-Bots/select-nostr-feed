@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1498858
+  1498860
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/sante-la-derive-du-ccne-pietiner-toujours-davantage-la-dignite-humaine/",
+  "https://www.cointribune.com/les-etats-unis-empruntent-a-plus-de-5-pourquoi-le-bitcoin-en-souffre/",
   "https://www.ojim.fr/pertes-persistantes-au-parisien-lvmh-exige-un-redressement-avant-fin-mars-2027/",
   "https://www.bvoltaire.fr/nouvel-an-des-musulmans-appellent-au-boycott-des-fetes-des-kouffars/",
   "https://www.cointribune.com/strategy-achete-2-500-bitcoins-mais-chaque-action-en-contient-5-de-moins/",
@@ -45,6 +47,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039354",
    "https://www.cointribune.com/?p=1039410",
    "https://www.cointribune.com/?p=1039339",
    "https://www.cointribune.com/?p=1039373",
@@ -65,6 +68,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=939134",
    "https://www.bvoltaire.fr/?p=941056",
    "https://www.bvoltaire.fr/?p=941038",
    "https://www.bvoltaire.fr/?p=941016",
@@ -277,6 +281,28 @@
    "https://libertis.net/articles/jt87xa8e/en/spain-turns-right-what-changes-for-taxes-housing-and-immigration",
    "https://libertis.net/articles/jt87xa8e/fr/l-espagne-vire-a-droite-ce-qui-change-pour-les-impots-le-logement-et-l-immigration",
    "https://libertis.net/articles/hbqq325z/en/polish-president-vetoes-online-content-blocking-bill-for-a-second-time"
+  ],
+  "https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml": [
+   "https://www.ifrap.org/budget-et-fiscalite/2027-267-milliards-de-nouveaux-prelevements",
+   "https://www.ifrap.org/retraite/retraites-la-cour-des-comptes-ne-parle-toujours-pas-du-regime-de-la-fonction-publique",
+   "https://www.ifrap.org/fonction-publique-et-administration/creer-une-inspection-generale-unique-de-letat",
+   "https://www.ifrap.org/budget-et-fiscalite/bilan-fiscal-2016-2027-668-milliards-de-baisses-mais-716-de-hausses-de-prelevements",
+   "https://www.ifrap.org/fonction-publique-et-administration/utiliser-les-donnees-de-sante-pour-la-prevention-sinspirer-du-modele-coreen",
+   "https://www.ifrap.org/budget-et-fiscalite/peages-2027-letat-encaissera-environ-45-du-tarif",
+   "https://www.ifrap.org/budget-et-fiscalite/les-chiffres-cles-du-budget-2027",
+   "https://www.ifrap.org/budget-et-fiscalite/non-les-hongrois-nont-pas-adopte-une-taxe-zucman",
+   "https://www.ifrap.org/ppe3-un-moratoire-permettrait-7-milliards-deconomies-par",
+   "https://www.ifrap.org/europe-et-international/frein-durgence-bureaucratique-leurope-de-la-simplification-secrit-sans-la-france",
+   "https://www.ifrap.org/fonction-publique-et-administration/barometre-paul-delouvrier-2026-decrochage-de-limage-de-laction-publique-et-exigence-defficience-sans-hausse",
+   "https://www.ifrap.org/emploi-et-politiques-sociales/arrets-maladie-28-pour-la-france-depuis-2015",
+   "https://www.ifrap.org/budget-et-fiscalite/vatry-victime-collaterale-de-la-taxe-petits-colis-quand-la-fiscalite-moralisatrice-detruit-la-base-quelle-pretend-proteger",
+   "https://www.ifrap.org/milliardaires-et-ultrariches-ou-est-passee-la-rationalite-des-chiffres",
+   "https://www.ifrap.org/budget-et-fiscalite/bulletin-de-paie-qui-paie-quoi-et-pour-quoi",
+   "https://www.ifrap.org/budget-et-fiscalite/budget-de-letat-fin-octobre-2026-la-charge-de-la-dette-pese-pour-46-dans-la-hausse-des-depenses",
+   "https://www.ifrap.org/retraite/comment-introduire-une-part-de-capitalisation-dans-notre-systeme-de-retraite",
+   "https://www.ifrap.org/taxe-fonciere-la-valeur-venale-il-y-aurait-des-perdants-et-des-gagnants",
+   "https://www.ifrap.org/emploi-et-politiques-sociales/mineurs-etrangers-non-accompagnes-autour-de-2-milliards-de-cout-annuel",
+   "https://www.ifrap.org/emploi-et-politiques-sociales/aides-lapprentissage-jusqua-3-milliards-deuros-exposes-chaque-annee-aux-fraudes-et-aux-abus"
   ]
  },
  "_activite": {
@@ -291,14 +317,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 4,
+     "retenus": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -315,14 +341,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -361,7 +387,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -384,7 +410,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -408,7 +434,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -431,7 +457,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -454,7 +480,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -477,7 +503,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -500,13 +526,8 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "erreur : <urlopen error [Errno 110] Connection timed out>"
-     }
-    ],
+    "t": 1798632577,
+    "flux_erreur": [],
     "nouveaux_flux": []
    }
   },
@@ -528,7 +549,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -544,7 +565,7 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -560,12 +581,28 @@
     }
    },
    "lancement": {
-    "t": 1798630072,
+    "t": 1798632577,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
+  },
+  "https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml": {
+   "jours": {
+    "2026-12-30": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798632577,
     "flux_erreur": [],
     "nouveaux_flux": [
      {
-      "url": "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml",
-      "articles": 25
+      "url": "https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml",
+      "articles": 20
      }
     ]
    }
