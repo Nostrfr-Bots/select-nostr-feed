@@ -1,6 +1,14 @@
 {
  "https://tvl.fr/feed": [
   {
+   "t": 1798650407,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Trump VS Cuba : Le spectre des guerres illégales ? - JT du mercredi 30 décembre 2026",
+   "lien": "https://tvl.fr/trump-vs-cuba-le-spectre-des-guerres-illegales-jt-du-mercredi-30-decembre-2026",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798641657,
    "flux": "https://tvl.fr/feed",
    "titre": "Passé-Présent avec Thierry Lentz - Napoléon : du héros à l'Empereur déchu",
@@ -54,6 +62,22 @@
   }
  ],
  "https://www.bvoltaire.fr/feed/": [
+  {
+   "t": 1798650401,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BIENVENUE CHEZ LES WOKE] Grand remplacement",
+   "lien": "https://www.bvoltaire.fr/bienvenue-chez-les-woke-grand-remplacement-2/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /bienvenue-chez-les-woke-"
+  },
+  {
+   "t": 1798650401,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] Alain Jérôme, l’animateur des « Dossiers de l’Écran », est décédé",
+   "lien": "https://www.bvoltaire.fr/breve-alain-jerome-lanimateur-des-dossiers-de-lecran-est-decede/",
+   "motif": "filtre",
+   "regle": "bvoltaire titre: [BRÈVE]"
+  },
   {
    "t": 1798641652,
    "flux": "https://www.bvoltaire.fr/feed/",

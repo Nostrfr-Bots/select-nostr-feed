@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498873
+  1498875
  ],
  "_liens": [
+  "https://www.cointribune.com/brouillon-autobitcoin-les-hausses-de-2018-et-2022-peuvent-elles-se-repeter-en-2027/",
   "https://www.causeur.fr/bon-sens-ne-saurait-mentir-2-340052",
   "https://www.bvoltaire.fr/parrainages-presidentiels-les-maires-pris-au-piege-de-la-transparence/",
   "https://www.bvoltaire.fr/en-2026-vague-inedite-de-cyberattaques-et-fuites-de-donnees-les-votres-avec/",
@@ -54,6 +55,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039444",
    "https://www.cointribune.com/?p=1039401",
    "https://www.cointribune.com/?p=1039427",
    "https://www.cointribune.com/?p=1039354",
@@ -77,6 +79,8 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941073",
+   "https://www.bvoltaire.fr/?p=941140",
    "https://www.bvoltaire.fr/?p=941115",
    "https://www.bvoltaire.fr/?p=941093",
    "https://www.bvoltaire.fr/?p=941102",
@@ -194,6 +198,7 @@
    "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
   ],
   "https://tvl.fr/feed": [
+   "https://tvl.fr/trump-vs-cuba-le-spectre-des-guerres-illegales-jt-du-mercredi-30-decembre-2026",
    "https://tvl.fr/passe-present-avec-thierry-lentz-napoleon-du-heros-a-l-empereur-dechu",
    "https://tvl.fr/plus-d-un-million-d-abonnes-imaginez-si-tout-le-monde-se-mobilise",
    "https://tvl.fr/cuba-l-onu-aboie-la-caravan-trump-passe-jt-du-mardi-29-decembre-2026",
@@ -335,14 +340,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 7,
+     "retenus": 8,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -360,13 +365,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 5,
-     "exclus": 3,
+     "exclus": 5,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -405,7 +410,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -428,7 +433,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -452,7 +457,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -475,7 +480,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -498,7 +503,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -515,13 +520,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 2,
+     "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -544,7 +549,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -567,7 +572,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -583,7 +588,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -599,7 +604,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -615,7 +620,7 @@
     }
    },
    "lancement": {
-    "t": 1798647655,
+    "t": 1798650400,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

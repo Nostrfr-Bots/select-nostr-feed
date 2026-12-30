@@ -547,6 +547,27 @@
    ],
    "statut": "attente",
    "depuis": 1798647655
+  },
+  {
+   "id": "bd17f07ad15368ca8ce4",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : Les hausses de 2018 et 2022 peuvent-elles se répéter en 2027 ?",
+   "lien": "https://www.cointribune.com/brouillon-autobitcoin-les-hausses-de-2018-et-2022-peuvent-elles-se-repeter-en-2027/",
+   "date": 1798650000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-2027-hausse.jpg",
+    "resume": "De 2018 à 2022, le bitcoin a habitué le marché à des retournements capables de faire oublier des mois de doute. Aujourd’hui, les graphiques rallument la mèche et la même question circule déjà dans…"
+   },
+   "note": "Bitcoin : Les hausses de 2018 et 2022 peuvent-elles se répéter en 2027 ?\n\nhttps://www.cointribune.com/brouillon-autobitcoin-les-hausses-de-2018-et-2022-peuvent-elles-se-repeter-en-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798650400
   }
  ]
 }
