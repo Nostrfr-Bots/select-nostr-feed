@@ -661,6 +661,82 @@
    "statut": "ecarte",
    "depuis": 1798666535,
    "motif": "manuel"
+  },
+  {
+   "id": "a08322f8c33e96019b3c",
+   "nom": "contrepoints",
+   "dossier": "medias-de-droite",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "France : l’État perd nos données… et en réclame toujours plus",
+   "lien": "https://contrepoints.org/france-letat-perd-nos-donnees-et-en-reclame-toujours-plus/",
+   "date": 1798668940,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/France-_-lEtat-perd-nos-donnees…et-en-reclame-toujours-plus.jpg",
+    "resume": "Pas un jour ne passe désormais sans que soit révélée une fuite massive de données dans tel ou tel pays occidental (apparemment, les données des résidents des pays du Sud global n’intéressent pas…"
+   },
+   "note": "France : l’État perd nos données… et en réclame toujours plus\n\nhttps://contrepoints.org/france-letat-perd-nos-donnees-et-en-reclame-toujours-plus/\n#nostrfr",
+   "categories": [
+    "NonClassé"
+   ],
+   "statut": "attente",
+   "depuis": 1798670298
+  },
+  {
+   "id": "f93df5a398f56351e9a4",
+   "nom": "contrepoints",
+   "dossier": "medias-de-droite",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Cuba : la misère, c’est le communisme, pas l’embargo",
+   "lien": "https://contrepoints.org/cuba-la-misere-cest-le-communisme-pas-lembargo/",
+   "date": 1798668973,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Cuba-_-la-misere-cest-le-communisme-pas-lembargo.jpg",
+    "resume": "Le raid américain qui a détruit, lundi, quatre entrepôts du régime cubain sans faire de victimes, s’avère ne pas être tant les prémices d’une véritable intervention militaire qu’une sorte…"
+   },
+   "note": "Cuba : la misère, c’est le communisme, pas l’embargo\n\nhttps://contrepoints.org/cuba-la-misere-cest-le-communisme-pas-lembargo/\n#nostrfr",
+   "categories": [
+    "NonClassé"
+   ],
+   "statut": "attente",
+   "depuis": 1798670298
+  },
+  {
+   "id": "033e521da3031182359b",
+   "nom": "contrepoints",
+   "dossier": "medias-de-droite",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Rénovation énergétique : les prix ont augmenté jusqu’à 7 fois plus vite que l’inflation",
+   "lien": "https://contrepoints.org/renovation-energetique-les-prix-ont-augmente-jusqua-7-fois-plus-vite-que-linflation/",
+   "date": 1798669019,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Renovation-energetique.jpg",
+    "resume": "Entre 2019 et 2024, les prix des travaux de rénovation énergétique ont augmenté de 35% à 75% selon le poste, et de 60% pour la rénovation globale, alors que l’inflation s’est élevée à 17% sur la…"
+   },
+   "note": "Rénovation énergétique : les prix ont augmenté jusqu’à 7 fois plus vite que l’inflation\n\nhttps://contrepoints.org/renovation-energetique-les-prix-ont-augmente-jusqua-7-fois-plus-vite-que-linflation/\n#nostrfr",
+   "categories": [
+    "NonClassé"
+   ],
+   "statut": "attente",
+   "depuis": 1798670298
+  },
+  {
+   "id": "bb2ea362fbfe2a500d63",
+   "nom": "contrepoints",
+   "dossier": "medias-de-droite",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres",
+   "lien": "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
+   "date": 1798669108,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Nucleaire-_-le-Canard-enchaine-se-prend-les-pattes-dans-les-chiffres.jpg",
+    "resume": "Si le scepticisme est à la base de la démarche scientifique, il devrait aussi l’être du journalisme, a fortiori de celui qui prétend dénoncer les vérités officielles. Dans un article intitulé « Le…"
+   },
+   "note": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres\n\nhttps://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/\n#nostrfr",
+   "categories": [
+    "SciencesEtTechnologies"
+   ],
+   "statut": "attente",
+   "depuis": 1798670298
   }
  ]
 }

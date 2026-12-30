@@ -20,9 +20,13 @@
  },
  "_dernier_creneau": [
   20,
-  1498890
+  1498891
  ],
  "_liens": [
+  "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
+  "https://contrepoints.org/renovation-energetique-les-prix-ont-augmente-jusqua-7-fois-plus-vite-que-linflation/",
+  "https://contrepoints.org/cuba-la-misere-cest-le-communisme-pas-lembargo/",
+  "https://contrepoints.org/france-letat-perd-nos-donnees-et-en-reclame-toujours-plus/",
   "https://tvl.fr/alerte-generale-avec-didier-maisto-2026-l-annee-ou-tout-a-craque-et-2027-sera-pire",
   "https://www.bvoltaire.fr/point-de-vue-pour-recolter-de-largent-marine-tondelier-oppose-canon-francais-et-banquets-vegetariens/",
   "https://www.cointribune.com/la-banque-des-brics-passe-a-la-blockchain-et-vise-50-de-prets-hors-dollar/",
@@ -137,6 +141,10 @@
    "https://www.ojim.fr/?p=98524"
   ],
   "https://contrepoints.org/feed/": [
+   "https://contrepoints.org/?p=52515",
+   "https://contrepoints.org/?p=52521",
+   "https://contrepoints.org/?p=52525",
+   "https://contrepoints.org/?p=52528",
    "https://contrepoints.org/?p=52495",
    "https://contrepoints.org/?p=52498",
    "https://contrepoints.org/?p=52500",
@@ -377,7 +385,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -401,7 +409,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -441,7 +449,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -457,14 +465,14 @@
     },
     "2026-12-30": {
      "notes": 1,
-     "retenus": 0,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -488,7 +496,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -511,7 +519,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -535,7 +543,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -558,7 +566,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -581,9 +589,15 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798670298,
+    "flux_erreur": [
+     {
+      "url": "https://institutdeslibertes.org/feed/",
+      "raison": "réponse HTTP 415"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://journalducoin.com/feed/": {
@@ -604,7 +618,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -620,9 +634,15 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798670298,
+    "flux_erreur": [
+     {
+      "url": "https://contribuablesassocies.org/feed/",
+      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -636,7 +656,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -652,7 +672,7 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -668,14 +688,9 @@
     }
    },
    "lancement": {
-    "t": 1798668032,
+    "t": 1798670298,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://h16free.com/feed",
-      "articles": 20
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  },
