@@ -640,6 +640,23 @@
    ],
    "statut": "attente",
    "depuis": 1798658281
+  },
+  {
+   "id": "ef5428aeaa0e76853d58",
+   "nom": "tvlibertes",
+   "dossier": "medias-de-droite",
+   "flux": "https://tvl.fr/feed",
+   "titre": "Alerte Générale avec Didier Maïsto - 2026, l'année où tout a craqué. Et 2027 sera pire ?",
+   "lien": "https://tvl.fr/alerte-generale-avec-didier-maisto-2026-l-annee-ou-tout-a-craque-et-2027-sera-pire",
+   "date": 1798660800,
+   "apercu": {
+    "image": "https://tvl.fr/upload/media/program/0001/32/thumb_31337_program_facebook.jpg",
+    "resume": "Dernière émission de l'année ! Budget adopté à coups de 49.3, guerre avec l'Iran, Marine Le Pen condamnée puis candidate le même jour, récession, et un judoka qui se lance pour l'Élysée… 2026 n'a…"
+   },
+   "note": "Alerte Générale avec Didier Maïsto - 2026, l'année où tout a craqué. Et 2027 sera pire ?\n\nhttps://tvl.fr/alerte-generale-avec-didier-maisto-2026-l-annee-ou-tout-a-craque-et-2027-sera-pire\n#nostrfr",
+   "categories": [],
+   "statut": "attente",
+   "depuis": 1798661196
   }
  ]
 }
