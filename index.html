@@ -118,9 +118,10 @@ main { transition: transform .25s; }
 .jrow { padding: 9px 0; border-bottom: 1px solid var(--line); }
 .jrow:last-of-type { border-bottom: none; }
 .jt { display: block; font-size: 14px; color: var(--link); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge.chip.ex { color: var(--danger); } .badge.chip.ex.sel { border-color: var(--danger); background: var(--danger-bg); } .jrow.ex .jt { color: var(--danger); } /* exclus par les filtres : en rouge */
 .jm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 3px; font-size: 12px; color: var(--muted); }
 .mono.why { font-size: 12px; padding: 1px 5px; border-radius: 5px; background: var(--card); color: var(--danger); font-weight: 600; }
-.mono.why.s { color: var(--warn); } .mono.why.d { color: var(--muted); font-weight: 400; }
+.mono.why.d { color: var(--muted); font-weight: 400; }
 button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 @keyframes flash { 0%, 60% { background: rgba(243, 189, 79, .35); } 100% { background: transparent; } }
 .flash { animation: flash 1.6s ease-out; border-radius: 8px; }
@@ -1788,17 +1789,17 @@ function journalSection(acc) {
   const view = journalView[acc] || (journalView[acc] = { motif: "", all: false });
   const box = el("div", {}, el("div", { class: "alab jl" }, el("span", {}, "Exclus automatiquement · 7 jours"), el("span", {}, String(all.length))));
   if (!all.length) { box.append(el("div", { class: "muted small" }, "Aucun article exclu enregistré.")); return box; }
-  const chip = (motif, label, n) => el("button", { type: "button", class: "badge chip" + (view.motif === motif ? " sel" : ""),
+  const chip = (motif, label, n) => el("button", { type: "button", class: "badge chip" + (motif === "doublon" ? "" : " ex") + (view.motif === motif ? " sel" : ""),
     onclick: () => { view.motif = motif; view.all = false; renderActivity(); } }, label + " " + n);
   box.append(el("div", { class: "chips" }, chip("", "Tous", all.length),
     ...Object.entries(MOTIFS).map(([m, l]) => [m, l, all.filter((x) => x.motif === m).length]).filter(([, , n]) => n).map(([m, l, n]) => chip(m, l, n))));
   const list = view.motif ? all.filter((x) => x.motif === view.motif) : all;
   for (const x of view.all ? list : list.slice(0, 4)) {
     const why = x.motif === "doublon" ? el("span", { class: "mono why d" }, "doublon · déjà proposé")
-      : el("span", { class: "mono why" + (x.motif === "selection" ? " s" : "") }, x.regle || "filtre");
+      : el("span", { class: "mono why" }, x.regle || "filtre");
     const go = x.motif === "doublon" ? null
       : el("button", { type: "button", class: "link go", onclick: () => showRule(acc, x) }, "Voir la règle ›");
-    box.append(el("div", { class: "jrow" },
+    box.append(el("div", { class: "jrow" + (x.motif === "doublon" ? "" : " ex") },
       safeUrl(x.lien) ? el("a", { class: "jt", href: x.lien, target: "_blank", rel: "noopener" }, x.titre || x.lien) : el("div", { class: "jt" }, x.titre),
       el("div", { class: "jm" }, el("span", {}, fmtTime(new Date(x.t * 1000).toISOString())), why, go)));
   }
