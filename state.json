@@ -20,9 +20,12 @@
  },
  "_dernier_creneau": [
   20,
-  1498868
+  1498870
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/en-2026-vague-inedite-de-cyberattaques-et-fuites-de-donnees-les-votres-avec/",
+  "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
+  "https://www.cointribune.com/fiscalite-crypto-2027-avant-31-decembre/",
   "https://www.cointribune.com/faut-il-croire-au-rebond-du-bitcoin-un-indicateur-dit-non-depuis-27-jours/",
   "https://www.bvoltaire.fr/la-campagne-britannique-raciste-luniversite-de-leicester-remet-ca/",
   "https://www.bvoltaire.fr/sante-la-derive-du-ccne-pietiner-toujours-davantage-la-dignite-humaine/",
@@ -49,6 +52,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039401",
    "https://www.cointribune.com/?p=1039427",
    "https://www.cointribune.com/?p=1039354",
    "https://www.cointribune.com/?p=1039410",
@@ -71,6 +75,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941093",
    "https://www.bvoltaire.fr/?p=941102",
    "https://www.bvoltaire.fr/?p=941042",
    "https://www.bvoltaire.fr/?p=941052",
@@ -241,6 +246,7 @@
    "https://institutdeslibertes.org/?p=19125"
   ],
   "https://journalducoin.com/feed/": [
+   "https://journalducoin.com/?p=832494",
    "https://journalducoin.com/?p=832488",
    "https://journalducoin.com/?p=832455",
    "https://journalducoin.com/?p=832416",
@@ -325,14 +331,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 6,
+     "retenus": 7,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -349,14 +355,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -395,7 +401,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -418,7 +424,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -442,7 +448,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -465,7 +471,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -488,7 +494,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -511,7 +517,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -534,9 +540,15 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798644576,
+    "flux_erreur": [
+     {
+      "url": "https://institutdeslibertes.org/feed/",
+      "raison": "réponse HTTP 415"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://journalducoin.com/feed/": {
@@ -550,14 +562,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -573,7 +585,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -589,7 +601,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -605,7 +617,7 @@
     }
    },
    "lancement": {
-    "t": 1798641650,
+    "t": 1798644576,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

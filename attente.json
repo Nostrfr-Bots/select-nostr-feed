@@ -445,6 +445,67 @@
    ],
    "statut": "attente",
    "depuis": 1798641650
+  },
+  {
+   "id": "a9f70058a982d703d62f",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Fiscalité crypto 2027 : Que faire avant le 31/12",
+   "lien": "https://www.cointribune.com/fiscalite-crypto-2027-avant-31-decembre/",
+   "date": 1798642800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Fiscalite_crypto_checklist_avant_le_31_12.png",
+    "resume": "Binance ferme des comptes le 31 décembre et DAC8 couvre déjà 2026. Les vérifications fiscales à mener quand on réside en France. L’article Fiscalité crypto 2027 : Que faire avant le 31/12 est apparu…"
+   },
+   "note": "Fiscalité crypto 2027 : Que faire avant le 31/12\n\nhttps://www.cointribune.com/fiscalite-crypto-2027-avant-31-decembre/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "Binance"
+   ],
+   "statut": "attente",
+   "depuis": 1798644576
+  },
+  {
+   "id": "e96ca4cd87dcaa444d3a",
+   "nom": "journalducoin",
+   "dossier": "cryptos",
+   "flux": "https://journalducoin.com/feed/",
+   "titre": "Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum",
+   "lien": "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
+   "date": 1798634400,
+   "apercu": {
+    "image": "https://journalducoin.com/wp-content/uploads/2026/12/initia-ferme-blockchain-portail-chaine-cadenas-951408.jpg",
+    "resume": "Après trois piratages et 6,8 millions de dollars de pertes, Initia arrête sa blockchain. L’INIT migre vers Ethereum au taux de un pour un. L’article Initia ferme sa blockchain après trois piratages…"
+   },
+   "note": "Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum\n\nhttps://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/\n#nostrfr",
+   "categories": [
+    "Cryptomonnaies",
+    "DeFiFinanceDécentralisée",
+    "Hacks"
+   ],
+   "statut": "attente",
+   "depuis": 1798644576
+  },
+  {
+   "id": "7d56cd2ab54a03bd1c8f",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "En 2026, vague inédite de cyberattaques et fuites de données, les vôtres avec",
+   "lien": "https://www.bvoltaire.fr/en-2026-vague-inedite-de-cyberattaques-et-fuites-de-donnees-les-votres-avec/",
+   "date": 1798642084,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/hack-616x347.jpg",
+    "resume": "Le Trésor, la Poste, la DGFIP, la DGCS, les ministères... et aujourd’hui l’Assemblée nationale : tout y passe !"
+   },
+   "note": "En 2026, vague inédite de cyberattaques et fuites de données, les vôtres avec\n\nhttps://www.bvoltaire.fr/en-2026-vague-inedite-de-cyberattaques-et-fuites-de-donnees-les-votres-avec/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
+   "statut": "attente",
+   "depuis": 1798644576
   }
  ]
 }
