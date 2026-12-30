@@ -18,64 +18,64 @@
   --warn: #ff9f0a; --warn-bg: rgba(255, 159, 10, .13); --warn-dot: #ff9f0a;
   --danger: #ff453a; --danger-bg: rgba(255, 69, 58, .13);
   --note: #409cff; /* bleu système d'iOS (mode sombre, contraste élevé) */
-  --radius: 8px; font-size: 16px;
+  font-size: 16px;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text);
   font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", "Segoe UI", system-ui, sans-serif; line-height: 1.45; font-variant-numeric: tabular-nums; }
-main { max-width: 680px; margin: 0 auto; padding: 16px 14px 130px; }
-header { margin-bottom: 14px; }
+main { max-width: 680px; margin: 0 auto; }
+
 /* sous le titre : dépôt à gauche ; dernier lancement et fréquence alignés à droite */
-.hrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2px 8px; margin-top: 4px; }
+.hrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2px 8px; }
 .hrow .sub, .hright .sub { margin-top: 0; }
-#repo-label { color: #fff; font-weight: 600; } /* nom du dépôt : blanc, en gras */
 #freq-label { display: inline-flex; align-items: center; gap: 5px; }
 #freq-label svg { width: 15px; height: 15px; flex-shrink: 0; }
-.hright { display: flex; flex-direction: column; align-items: flex-end; margin-left: auto; text-align: right; }
-h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
+.hright { display: flex; text-align: right; }
+h1 { font-weight: 700; margin: 0; }
 h2 { font-size: 17px; font-weight: 600; margin: 0; }
-.status { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.status { color: var(--muted); white-space: nowrap; }
 .status.ok { color: var(--ok); } .status.bad { color: var(--danger); }
-.sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
-.muted { color: var(--muted); font-size: 14px; }
-.small { font-size: 13px; }
-button { font: inherit; font-size: 15px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
-  color: var(--text); padding: 10px 14px; min-height: 46px; cursor: pointer; }
+.sub { color: var(--muted); margin-top: 2px; }
+.muted { color: var(--muted); }
+button { font: inherit; border: 1px solid var(--line); color: var(--text); padding: 10px 14px; cursor: pointer; }
 button:disabled { opacity: .55; cursor: default; }
 button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
 button.danger { color: var(--danger); }
-button.link { border: none; background: none; color: var(--link); padding: 6px 2px; min-height: 0; }
+button.link { border: none; background: none; color: var(--link); }
 button.wide { width: 100%; }
 button.icon { border: none; background: none; color: var(--muted); font-size: 19px; padding: 4px 8px; min-height: 0; }
-label { display: block; font-size: 14px; color: var(--muted); margin: 12px 0 4px; }
-input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border-radius: 10px;
-  border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+label { display: block; margin: 12px 0 4px; }
+input, select { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
 input[type=checkbox] { accent-color: var(--link); width: 20px !important; height: 20px; }
 label.check { display: flex; align-items: center; gap: 8px; color: var(--text); }
-.intro { margin: 0 0 12px; }   /* bouton ou texte en haut d'un onglet */
 .loading { padding: 10px 0; }
 a.more { color: var(--link); display: inline-block; margin-top: 8px; }
 .mt14 { margin-top: 14px; }
-/* Listes déroulantes : chevrons en bleu système (à la place de ceux du navigateur) */
+/* Listes déroulantes : chevrons gris (à la place de ceux du navigateur) */
 select { -webkit-appearance: none; appearance: none; padding-right: 40px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3b6c0' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 12px center; background-size: 20px 20px; }
 .actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 16px; }
-.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 1px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; white-space: nowrap; vertical-align: 1px; }
 .badge.ok { background: var(--ok-bg); color: var(--ok); }
 .badge.warn { background: var(--warn-bg); color: var(--warn); }
-.badge.neutral { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+.badge.neutral { color: var(--muted); border: 1px solid var(--line); }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
 .error { color: var(--danger); font-size: 14px; margin-top: 6px; }
-.notice { border-radius: 10px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
+.notice { border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; }
 .notice.error { background: var(--danger-bg); color: var(--danger); }
 .notice.ok { background: var(--ok-bg); color: var(--ok); }
+/* messages passagers : bulle au-dessus de la page */
+#notice { position: fixed; z-index: 30; top: calc(env(safe-area-inset-top, 0px) + 10px); left: 12px; right: 12px; display: flex; justify-content: center; pointer-events: none; }
+.bubble { pointer-events: auto; display: flex; align-items: flex-start; gap: 12px; width: 100%; max-width: 520px; min-height: 0; margin: 0 !important; padding: 13px 15px; text-align: left; font-size: 15px; font-weight: 500; line-height: 1.4;
+  background: #26394a; color: var(--ok); border: 1px solid currentColor; border-radius: 14px; box-shadow: 0 8px 28px rgba(0, 0, 0, .5); animation: bubble .22s ease-out; }
+.bubble.warn { color: var(--warn); } .bubble.error { color: #ff6961; } .btxt { flex: 1; min-width: 0; overflow-wrap: anywhere; } .bx { flex: none; font-weight: 700; }
+@keyframes bubble { from { transform: translateY(-14px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .bubble { animation: none; } }
 .notice.warn { background: var(--warn-bg); color: var(--warn); }
 .hidden { display: none !important; }
 .sdot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; background: var(--faint); }
 .avrow { display: flex; align-items: center; gap: 8px; }
-.sdot.avtop { align-self: flex-start; margin-top: 7px; } /* centré sur la ligne avatar + nom (26 px) */
 .sdot.top { align-self: flex-start; margin-top: calc((1.35em - 12px) / 2); } /* centré sur la 1re ligne (nom du flux) */
 .sdot.g { background: var(--ok); } .sdot.o { background: var(--warn-dot); } .sdot.r { background: var(--danger); }
 .item .chev.rot { transform: rotate(90deg); }
@@ -93,7 +93,7 @@ html, body { overscroll-behavior-y: none; }
 main.ptr-move { transition: none !important; }
 main { transition: transform .25s; }
 .adet { padding: 2px 0 12px 18px; border-bottom: 1px solid var(--line); }
-.alab { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin: 10px 0 5px; }
+.alab { color: var(--muted); }
 .bars { display: flex; align-items: flex-end; gap: 6px; height: 92px; }
 .bars .b { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; height: 100%; font-size: 11px; color: var(--muted); }
 .bars .b i { display: block; width: 100%; min-height: 2px; background: #56717f; border-radius: 4px 4px 0 0; }
@@ -102,16 +102,14 @@ main { transition: transform .25s; }
 .bars .b { cursor: pointer; min-width: 0; }
 .bars .b.sel i { outline: 2px solid var(--link); outline-offset: 1px; }
 .bars.many { gap: 3px; } .bars.many .b, .bars.many .b .n { font-size: 10px; }
-.aseg { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--bg); border-radius: 9px; padding: 2px; margin: 10px 0 2px; }
+.aseg { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 9px; padding: 2px; margin: 10px 0 2px; }
 .aseg button { min-height: 0; border: none; background: none; color: var(--muted); font-size: 13px; padding: 6px 0; border-radius: 7px; }
 .aseg button.on { background: var(--line); color: #fff; font-weight: 600; }
 .ainfo { margin-top: 8px; background: var(--head); border-radius: 9px; padding: 8px 10px; font-size: 14px; }
-.ainfo .m { color: var(--muted); font-size: 13px; }
-.agr { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; padding: 5px 0; border-top: 1px solid var(--line); }
-.agr span:last-child { color: var(--muted); font-size: 13px; white-space: nowrap; }
-.alert { font-size: 13px; padding: 7px 10px; border-radius: 8px; margin-top: 5px; overflow-wrap: anywhere; }
+.ainfo .m { color: var(--muted); }
+.alert { padding: 7px 10px; border-radius: 8px; margin-top: 5px; overflow-wrap: anywhere; }
 .alert.r { background: var(--danger-bg); color: var(--danger); } .alert.o { background: var(--warn-bg); color: var(--warn); }
-.okline { font-size: 13px; color: var(--ok); }
+.okline { color: var(--ok); }
 .alab.jl { display: flex; justify-content: space-between; margin-top: 14px; }
 .badge.chip { min-height: 0; padding: 3px 10px; font-size: 12px; border: 1px solid var(--line); background: none; color: var(--muted); border-radius: 999px; }
 .badge.chip.sel { color: var(--link); border-color: var(--link); }
@@ -119,47 +117,38 @@ main { transition: transform .25s; }
 .jrow:last-of-type { border-bottom: none; }
 .jt { display: block; font-size: 14px; color: var(--link); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .badge.chip.ex { color: var(--danger); } .badge.chip.ex.sel { border-color: var(--danger); background: var(--danger-bg); } .jrow.ex .jt { color: var(--danger); } /* exclus par les filtres : en rouge */
-.jm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 3px; font-size: 12px; color: var(--muted); }
+.jm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 3px; color: var(--muted); }
 .mono.why { font-size: 12px; padding: 1px 5px; border-radius: 5px; background: var(--card); color: var(--danger); font-weight: 600; }
 .mono.why.d { color: var(--muted); font-weight: 400; }
 button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 @keyframes flash { 0%, 60% { background: rgba(243, 189, 79, .35); } 100% { background: transparent; } }
 .flash { animation: flash 1.6s ease-out; border-radius: 8px; }
 .badge.bad { background: var(--danger-bg); color: var(--danger); }
-.kv.changed { background: var(--warn-bg); border-radius: 10px; margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
+.kv.changed { background: var(--warn-bg); margin: 2px -8px; padding-left: 8px; padding-right: 8px; border-bottom-color: transparent; }
 
 /* boutons de lancement */
-.launch-title { margin: 0 0 6px; padding-top: 14px; border-top: 1px solid var(--line); } /* séparé de l'en-tête */
 .launch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 22px; } /* espace au-dessus des onglets */
 .launch button { padding: 10px 4px; display: flex; align-items: center; justify-content: center; gap: 7px; }
-.launch .bi { width: 19px; height: 19px; flex-shrink: 0; }
 
 /* onglets */
-.tabs { display: flex; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 14px; position: sticky; top: 0;
-  background: var(--card); z-index: 5; } /* même fond que les boutons */
-.tab { flex: 1; border: none; border-radius: 0; background: none; color: var(--muted); font-size: 15px;
-  padding: 10px 2px; min-height: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.tab.on { color: #ffffff; font-weight: 600; background: var(--link); } /* onglet choisi : fond bleu système */
+.tabs { display: flex; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+.tab { border: none; border-radius: 0; background: none; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .tab { position: relative; white-space: nowrap; }
-.tab .dot { position: absolute; top: 7px; right: 1px; margin: 0; }
+.tab .dot { position: absolute; top: 7px; margin: 0; }
 .tab { line-height: 1.2; min-height: 44px; }
 .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn-dot);
   margin-left: 5px; vertical-align: 2px; }
 
 /* titres de section */
-.sh, .head { margin: -14px -14px 4px; padding: 12px 14px; background: var(--head); border-bottom: 1px solid var(--line);
-  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; }
 .sh { display: flex; align-items: center; gap: 10px; }
 .fcard .sh { cursor: pointer; } .fcard .sh .chev { margin-left: auto; } .fcard .sh .chev.rot { transform: rotate(90deg); }
-.fcard.dedans { margin: 10px -14px -14px; border: none; border-top: 1px solid var(--line); border-radius: 0 0 13px 13px; }
-.fcard.dedans .sh { border-radius: 0; background: none; }
-.fcard.folded { padding-bottom: 0; overflow: hidden; }
-.fcard.folded > #activity, .fcard.folded > #nostr-activity, .fcard.folded > .plie { display: none; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
+.fcard.folded { overflow: hidden; }
+.fcard.folded > #activity, .fcard.folded > #nostr-activity { display: none; } .fcard.folded .sh { margin-bottom: 0; border-bottom: none; }
 .si svg { width: 26px; height: 26px; }
-.si { width: 34px; height: 34px; border-radius: 10px; background: none; color: var(--muted); display: flex; /* icônes de section : gris clair, sans fond */
+.si { width: 34px; height: 34px; border-radius: 10px; background: none; color: var(--muted); display: flex;
   align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; }
-.st { font-size: 17px; font-weight: 600; line-height: 1.2; }
-.sd { font-size: 13px; color: var(--muted); }
+.st { font-weight: 600; line-height: 1.2; }
+.sd { color: var(--muted); }
 
 /* cartes de compte */
 .head { display: flex; align-items: flex-start; gap: 10px; }
@@ -168,32 +157,23 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 /* Ligne « Publié sur » : tout s'aligne sur la première ligne quand le nom passe sur plusieurs lignes */
 .mini { width: 26px; height: 26px; border-radius: 50%; background: #37505f; color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
 .mini svg { width: 17px; height: 17px; } .mini img { width: 100%; height: 100%; object-fit: cover; }
-.gchips { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 0 2px; } /* un badge par ligne */
-.krow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.krow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--muted); }
 .krow .kv2 { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 15px; min-width: 0; text-align: right; overflow-wrap: anywhere; }
 .krow .kv2.none { color: var(--faint); }
 .krow > span:first-child { white-space: nowrap; flex-shrink: 0; } /* l'étiquette ne se coupe pas */
 /* « Publié sur » : nom sur une ligne, coupé par « … » s'il est trop long ; l'avatar reste collé au nom */
-.krow.pubrow .kv2 { flex: 0 1 auto; min-width: 0; justify-content: flex-end; }
-.krow.pubrow .kv2 b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-.krow.pubrow .mini, .krow.pubrow .key, .krow.pubrow .badge { flex-shrink: 0; }
 .krow .secret { color: var(--link); background: none; border: none; padding: 0; min-height: 0; cursor: pointer; font-size: 13.5px; }
-.gbadge { font-size: 15px; padding: 5px 12px; border-radius: 999px; color: #fff; background: var(--line); border: 1px solid #37505f; }
-.topbtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-.topbtns.one { grid-template-columns: 1fr; }
-.card.compact { padding-bottom: 0; }
-.card.compact .head { margin-bottom: 0; border-bottom: none; border-radius: calc(var(--radius) - 1px); align-items: center; }
 .move { width: 40px; height: 40px; min-height: 0; padding: 0; border: none; background: none; color: var(--link);
   display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .move svg { width: 26px; height: 26px; stroke-width: 2.4; }
 .move:disabled { color: var(--faint); opacity: .4; }
 .av img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-.av { width: 42px; height: 42px; border-radius: 50%; background: #37505f; border: none; color: var(--accent); /* robot : cyan sur gris */
+.av { width: 42px; height: 42px; border-radius: 50%; background: #37505f; border: none; color: var(--accent);
   display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
 .grow { flex: 1; min-width: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
 .key { width: 19px; height: 19px; flex-shrink: 0; }
-.key.ok { color: var(--ok); } .key.bad { color: var(--danger); } .key.unknown { color: var(--faint); }
+.key.ok { color: var(--ok); } .key.bad { color: var(--danger); }
 .npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--link);
   background: none; border: none; padding: 0; min-height: 0; margin-top: 2px; text-align: left; cursor: pointer; }
 .npub.none { cursor: default; font-family: inherit; font-style: italic; color: var(--muted); }
@@ -203,10 +183,10 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .head.mid { align-items: center; } .head.mid .edit { margin-top: 0; align-self: center; }
 .head.mid .name { line-height: 1.2; }
 .feeds { margin-top: 0; }
-.item { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+.item { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); cursor: pointer; }
 .item:last-child { border-bottom: none; }
 .item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-.item.changed { background: var(--warn-bg); border-radius: 10px; padding-left: 8px; padding-right: 8px; margin: 2px -8px; border-bottom-color: transparent; }
+.item.changed { background: var(--warn-bg); padding-left: 8px; padding-right: 8px; margin: 2px -8px; border-bottom-color: transparent; }
 .ricon { width: 26px; flex-shrink: 0; display: flex; justify-content: center; }
 .ricon svg { width: 22px; height: 22px; stroke-width: 2.2; }
 .ricon.ok { color: var(--ok); } .ricon.bad { color: var(--danger); } .ricon.off { color: var(--muted); }
@@ -226,18 +206,18 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .link.add.adroite { display: block; width: fit-content; margin-left: auto; text-align: right; } /* boutons de l'onglet Flux, à droite */
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
-.chev { color: var(--link); display: flex; align-items: center; flex-shrink: 0; }
-.chev svg { width: 22px; height: 22px; stroke-width: 2.4; }
+.chev { display: flex; align-items: center; flex-shrink: 0; }
+.chev svg { stroke-width: 2.4; }
 #runs .item { font-variant-numeric: tabular-nums; }
 .add { margin-top: 6px; }
 
 /* listes simples (filtres, relais, lancements) */
-.line { font-size: 15px; overflow-wrap: anywhere; }
+.line { overflow-wrap: anywhere; }
 .line .mono { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 5px; }
 .line .mono.filtre { color: var(--danger); background: var(--card); font-weight: 600; }
 details.common { padding: 2px 0 8px; border-bottom: 1px solid var(--line); }
-details.common summary { cursor: pointer; font-size: 14px; color: var(--link); padding: 4px 0; }
-.fgrp { font-size: 14px; font-weight: 600; margin-top: 12px; }
+details.common summary { cursor: pointer; font-size: 14px; color: var(--link); padding: 8px 0; } .add + details.common { margin-top: 10px; }
+.fgrp { font-weight: 600; margin-top: 12px; }
 .fgrp.in { color: var(--ok); } .fgrp.out { color: var(--danger); } .fgrp.paused { color: var(--muted); }
 .line .mono.filtre.in { color: var(--ok); }
 .line .mono.filtre.off { color: var(--faint); background: var(--card); font-weight: 400; text-decoration: line-through; }
@@ -254,9 +234,7 @@ details.common summary { cursor: pointer; font-size: 14px; color: var(--link); p
 .kv .v { color: var(--muted); text-align: right; overflow-wrap: anywhere; }
 
 /* barre d'enregistrement */
-.savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--card);
-  border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,.4);
-  padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
+.savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--card); border-top: 1px solid var(--line); padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
 .savebar .in { max-width: 652px; margin: 0 auto; display: flex; align-items: center; gap: 8px; }
 .savebar .grow { font-size: 14px; }
 
@@ -271,34 +249,24 @@ ol.help li { margin-bottom: 4px; }
 code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 5px; }
 
 /* Publications | Administration */
-.vswitch { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 11px; padding: 2px; margin-top: 12px; }
-.vswitch button { border: none; background: none; color: var(--muted); min-height: 44px; border-radius: 9px; padding: 6px; }
-.vswitch button.on { background: var(--line); color: #fff; font-weight: 600; }
-.atabs { margin: 0 -14px 12px; }
+.vswitch button { background: none; }
 .atabs .tab { min-height: 44px; font-size: 15px; }
-.abar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.abar select { width: auto; max-width: 60%; font-size: 15px; background-color: var(--card); }
-.art { padding: 12px 14px; }
-.anote { background: var(--bg); border-radius: 10px; padding: 11px 12px; margin: 10px 0; }
-.anote .txt { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.45; }
+.abar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.abar select { width: auto; max-width: 60%; }
+.anote .txt { white-space: pre-wrap; overflow-wrap: anywhere; }
 .anote .txt a, .anote .txt .h { color: var(--note); text-decoration: none; } /* liens, hashtags et mentions d'une note : en bleu */
 .art.out .anote .txt { color: var(--muted); } .art.out .lcard img { opacity: .55; }
-.lcard { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 8px 0 2px; white-space: normal; text-decoration: none; background: var(--card); }
-.lcard img { display: block; width: 100%; aspect-ratio: 1.91; object-fit: cover; background: var(--head); }
-.lcard .in { padding: 9px 11px; } .lcard .site { font-size: 12px; color: var(--muted); }
-.lcard .lt { font-size: 15px; font-weight: 600; line-height: 1.3; color: var(--text); margin-top: 2px; overflow-wrap: anywhere; }
-.lcard .ld { font-size: 13px; line-height: 1.35; color: var(--muted); margin-top: 3px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.lcard { display: block; overflow: hidden; white-space: normal; text-decoration: none; }
+.lcard img { display: block; width: 100%; object-fit: cover; background: var(--head); }
+.lcard .site { color: var(--muted); }
+.lcard .lt { line-height: 1.3; color: var(--text); margin-top: 2px; overflow-wrap: anywhere; }
+.lcard .ld { color: var(--muted); margin-top: 3px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .person { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: none; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 9px 2px; }
 .person .mini { width: 34px; height: 34px; } .person .grow { overflow-wrap: anywhere; line-height: 1.3; }
 #mention { border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px 10px; margin-top: 6px; }
 .alink { font-size: 14px; color: var(--note); text-decoration: none; display: inline-block; padding: 4px 0; overflow-wrap: anywhere; }
-.astate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-.abtns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
-.abtns.one { grid-template-columns: 1fr; }
-.abtns button { padding: 8px 4px; background: var(--head); } 
-.t-ok { color: var(--ok); } .t-warn { color: var(--warn); } .t-bad { color: var(--danger); }
-textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.45; padding: 12px; border-radius: 10px; border: 1px solid var(--line);
-  background: var(--bg); color: var(--text); min-height: 230px; resize: vertical; }
+.astate { display: flex; flex-wrap: wrap; }
+textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.45; padding: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); min-height: 230px; resize: vertical; }
 .wide2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .fbody { padding: 2px 0 12px; border-bottom: 1px solid var(--line); }
 .item.open { border-bottom: none; }
@@ -319,16 +287,15 @@ input, select, textarea { border-radius: 8px; }
 .vswitch { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background: none; border: none; border-radius: 0; padding: 0; margin: 0; }
 .vswitch button { min-height: 46px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-weight: 600; }
 .vswitch button.on { background: var(--line); color: #fff; font-weight: 700; }
-.card { background: none; border: none; border-top: 1px solid var(--line); border-radius: 0; padding: 14px 0; margin: 0; }
+.card { background: none; border: none; border-top: 1px solid var(--line); border-radius: 0; margin: 0; }
 section.card, #articles > .card:first-child, .pane > .card:first-child, #accounts > .card:first-child { border-top: none; }
 .pane > *:last-child { margin-bottom: 0; }
 .tabs, .atabs { background: var(--bg); border-top: none; gap: 24px; margin: 4px 0 0; }
 .tab { flex: 0 0 auto; font-size: 16px; font-weight: 500; padding: 6px 0; border-bottom-width: 3px; }
 .tab.on { background: none; color: var(--text); font-weight: 700; border-bottom-color: var(--accent); }
 .tab .dot { right: -11px; }
-.sh, .head, .card.compact .head, .fcard.dedans .sh { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
-.fcard .sh { min-height: 44px; } .fcard.folded { padding: 14px 0; } .fcard.folded .sh { padding: 0; }
-.sh > .si { display: none; }
+.sh, .head { background: none; border: none; border-radius: 0; margin: 0; padding: 0 0 6px; }
+.fcard .sh { min-height: 44px; } .fcard.folded .sh { padding: 0; }
 #communs:not(:empty) { border-bottom: 1px solid var(--line); } /* séparation avec les dossiers */
 /* Barre en haut d'un article : dossier, puis flux en léger retrait ; date et heure à droite, centrées */
 .abarre { display: flex; align-items: center; gap: 10px; padding: 9px 12px; margin-bottom: 12px; border-radius: 8px; background: var(--line); }
@@ -338,6 +305,7 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .adate { flex: none; font-size: 14px; color: var(--text); text-align: right; white-space: nowrap; }
 .art > :not(.abarre):not(.astate):not(.abtns) { margin-left: 12px; margin-right: 12px; } /* seule la note est en retrait : barre, état et boutons prennent toute la largeur */
 @media (max-width: 350px) { .art > .abtns { gap: 6px; } }
+.fname { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 8px; } .fname .line { min-width: 0; } .fname .badge { flex: none; margin: 0; } /* nom du flux, et son état sur la même ligne */
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
@@ -359,12 +327,12 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 #btn-reorder:not(.primary) { color: var(--accent); }
 .aseg { background: var(--card); } .savebar { box-shadow: none; }
 .sheet { border: 1px solid var(--line); border-bottom: none; } .sheet h2 { font-size: 22px; font-weight: 700; }
-.hrow { margin-top: 0; } #repo-label { display: none; } /* le dépôt est affiché dans Réglages, Avancé */
+.hrow { margin-top: 0; }
 .hright { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px 16px; margin: 0; }
 .person .small { font-weight: 400; }
 /* une note : provenance en petit, puis le texte tel qu'il sera publié ; l'aperçu du lien est posé sur un fond */
 .abar { margin: 8px 0 0; } .abar select { font-size: 16px; background-color: transparent; border-color: transparent; padding-right: 30px; background-position: right 2px center; font-weight: 600; }
-.art { padding: 16px 0 18px; } .art + .art { border-top: 1px solid var(--line); }
+.art + .art { border-top: 1px solid var(--line); }
 .anote { background: none; border-radius: 0; padding: 0; margin: 10px 0 0; }
 .anote .txt { font-size: 17px; line-height: 1.5; }
 .lcard { border: none; border-radius: 8px; background: var(--card); margin: 8px 0 4px; }
@@ -399,13 +367,12 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <button type="button" id="btn-run-complet" class="hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
     </div>
     <div class="hrow">
-      <span class="sub" id="repo-label"></span>
       <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
     </div>
   </header>
 
   <div id="token-banner"></div>
-  <div id="notice"></div>
+  <div id="notice" aria-live="polite"></div>
 
   <!-- Connexion -->
   <section id="view-connect" class="card hidden">
@@ -469,7 +436,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <div class="card" id="compte"></div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="frequence"></div><div><div class="st">Lecture des flux</div><div class="sd">Intervalle entre deux recherches de nouveaux articles</div></div></div>
+        <div class="sh"><div><div class="st">Lecture des flux</div><div class="sd">Intervalle entre deux recherches de nouveaux articles</div></div></div>
         <select id="s-freq" aria-label="Lecture des flux" style="margin-top:12px">
           <option value="10">Toutes les 10 minutes</option>
           <option value="20">Toutes les 20 minutes</option>
@@ -485,23 +452,23 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="envoi"></div><div><div class="st">Publication des notes validées</div><div class="sd">Intervalle minimum entre deux notes</div></div></div>
+        <div class="sh"><div><div class="st">Publication des notes validées</div><div class="sd">Intervalle minimum entre deux notes</div></div></div>
         <select id="s-inter" aria-label="Intervalle entre deux notes" style="margin-top:12px"></select>
         <div class="muted small" style="margin-top:8px">La première note part dès l'envoi de tes choix, si ce délai est passé. Les suivantes partent une par une. GitHub peut ajouter quelques minutes de retard.</div>
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="expire"></div><div><div class="st">Articles sans réponse</div><div class="sd">Durée de garde dans la liste à valider</div></div></div>
+        <div class="sh"><div><div class="st">Articles sans réponse</div><div class="sd">Durée de garde dans la liste à valider</div></div></div>
         <select id="s-expi" aria-label="Durée de garde" style="margin-top:12px"></select>
         <div class="muted small" style="margin-top:8px">Passé ce délai, l'article est écarté. Il reste 7 jours dans « Écartées », où tu peux le remettre à valider.</div>
       </div>
 
       <div class="card fcard folded" data-fold="avance">
-        <div class="sh"><div class="si" data-icon="connexion"></div><div><div class="st">Avancé</div><div class="sd">Relais de recherche et connexion à GitHub</div></div></div>
+        <div class="sh"><div><div class="st">Avancé</div><div class="sd">Relais de recherche et connexion à GitHub</div></div></div>
       </div>
       <div id="avance" class="hidden">
       <div class="card">
-        <div class="sh"><div class="si" data-icon="relais"></div><div><div class="st">Relais de recherche</div><div class="sd">Où trouver la liste de relais de ton compte</div></div></div>
+        <div class="sh"><div><div class="st">Relais de recherche</div><div class="sd">Où trouver la liste de relais de ton compte</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
         <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
@@ -509,7 +476,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       </div>
 
       <div class="card">
-        <div class="sh"><div class="si" data-icon="connexion"></div><div><div class="st">Connexion</div><div class="sd">Dépôt et jeton GitHub</div></div></div>
+        <div class="sh"><div><div class="st">Connexion</div><div class="sd">Dépôt et jeton GitHub</div></div></div>
         <div class="kv"><span>Dépôt</span><span class="v" id="conn-repo"></span></div>
         <div class="kv"><span>Jeton</span><span class="v">accepté par GitHub</span></div>
         <div class="kv" id="exp-row"><span>Expiration</span><span class="v" id="exp-val"></span></div>
@@ -525,17 +492,17 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     <!-- Suivi -->
     <div class="pane" id="tab-suivi">
       <div class="card">
-        <div class="sh"><div class="si" data-icon="lancements"></div><div class="grow"><div class="st">Derniers lancements</div><div class="sd">Lancements automatiques et manuels</div></div>
+        <div class="sh"><div class="grow"><div class="st">Derniers lancements</div><div class="sd">Lancements automatiques et manuels</div></div>
           <button type="button" class="icon" id="btn-refresh" aria-label="Actualiser">↻</button></div>
         <div id="runs"><div class="muted small loading">Chargement…</div></div>
         <a id="runs-link" class="small more" target="_blank" rel="noopener">Tous les lancements sur GitHub ›</a>
       </div>
       <div class="card fcard folded" data-fold="activity">
-        <div class="sh"><div class="si" data-icon="dossier"></div><div><div class="st">Activité des flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
+        <div class="sh"><div><div class="st">Activité des flux</div><div class="sd">Par jour, semaine et mois</div></div></div>
         <div id="activity"><div class="muted small loading">Chargement…</div></div>
       </div>
       <div class="card fcard folded" data-fold="nostr-activity">
-        <div class="sh"><div class="si" data-icon="compte"></div><div><div class="st">Activité du compte Nostr</div><div class="sd">Total de tous les flux</div></div></div>
+        <div class="sh"><div><div class="st">Activité du compte Nostr</div><div class="sd">Total de tous les flux</div></div></div>
         <div id="nostr-activity"><div class="muted small loading">Chargement…</div></div>
       </div>
     </div>
@@ -729,10 +696,15 @@ function el(tag, attrs, ...children) {
   for (const c of children) if (c != null) n.append(c instanceof Node ? c : document.createTextNode(String(c)));
   return n;
 }
+// Bulle flottante en haut de l'écran : la page ne bouge pas. Verte : 5 secondes ; orange ou rouge : jusqu'à ce qu'on la touche
+let noticeTimer = 0;
 function notify(text, kind) {
-  const box = $("notice"); box.replaceChildren();
-  if (text) box.append(el("div", { class: "notice " + (kind || "ok") }, text));
-  if (kind === "ok") setTimeout(() => { if (box.textContent === text) box.replaceChildren(); }, 5000);
+  const box = $("notice"); clearTimeout(noticeTimer); box.replaceChildren();
+  if (!text) return;
+  const k = kind || "ok";
+  box.append(el("button", { type: "button", class: "bubble " + k, onclick: () => notify("") }, el("span", { class: "btxt" }, text.replace(/ ([:;!?»])/g, "\u00a0$1")),
+    k === "ok" ? null : el("span", { class: "bx", "aria-label": "Fermer" }, "✕")));
+  if (k === "ok") noticeTimer = setTimeout(() => notify(""), 5000);
 }
 function decodeB64(b64) {
   const bin = atob(b64.replace(/\n/g, ""));
@@ -751,14 +723,8 @@ const BUNKER_SECRET = "BUNKER_URL"; // secret GitHub : adresse bunker:// donnée
 // Icônes des barres de titre (SVG, trait), en gris clair sans fond
 const SECTION_ICONS = {
   frequence: ["M12 13m-8 0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "M12 9v4l2.5 2.5", "M10 2h4", "M12 2v3"],
-  relais: ["M12 12v9", "M8.5 8.5a5 5 0 0 1 7 0", "M5.6 5.6a9 9 0 0 1 12.8 0", "M12 12m-1.5 0a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"],
-  connexion: ["M7 11h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2z", "M8 11v-4a4 4 0 1 1 8 0v4", "M12 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"],
-  lancements: ["M7 4v16l13-8z"],
-  envoi: ["M10 14l11 -11", "M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"],
-  expire: ["M6.5 7h11", "M6.5 17h11", "M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1z", "M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1z"],
   dossier: ["M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2"], // dossier
   rss: ["M5 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "M4 4a16 16 0 0 1 16 16", "M4 11a9 9 0 0 1 9 9"], // symbole RSS
-  tous: ["M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "M3.6 9h16.8", "M3.6 15h16.8", "M12 3a14 14 0 0 1 0 18", "M12 3a14 14 0 0 0 0 18"],
   compte: ["M8 8h8a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-5a3 3 0 0 1 3 -3z", "M12 5v3", "M12 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
            "M9 13h.01", "M15 13h.01", "M9.5 16.5h5", "M3 12v3", "M21 12v3"],
 };
@@ -767,8 +733,8 @@ function withPencil(text) { return [svgIcon(["M4 20h4l10.5 -10.5a2.8 2.8 0 0 0 -
 // Chevron › dessiné en SVG : centré verticalement, quelle que soit la police
 function chevron(open) { return el("span", { class: "chev" + (open ? " rot" : "") }, svgIcon(["M9 6l6 6l-6 6"])); }
 function sectionIcon(key) { return svgIcon(SECTION_ICONS[key] || []); }
-function sectionHead(icon, title, desc) {
-  return el("div", { class: "sh" }, el("div", { class: "si" }, sectionIcon(icon)),
+function sectionHead(title, desc) {
+  return el("div", { class: "sh" },
     el("div", {}, el("div", { class: "st" }, title), desc ? el("div", { class: "sd" }, desc) : null));
 }
 // Nombre d'éléments différents entre deux listes de lignes (ajout, suppression ou changement = 1)
@@ -1172,7 +1138,7 @@ async function launch(kind) {
       { method: "POST", body: JSON.stringify({ ref: branch, inputs: LAUNCHES[kind].inputs }) });
     rememberLaunch(kind); actionsOk = true; renderToken();
     notify(LAUNCHES[kind].label + { complet: " lancée. Les nouveaux articles arrivent dans une à deux minutes.", analyse: " lancé. Le résultat sera dans l'onglet Suivi d'ici une minute.",
-      connexion: " lancée. Garde ton iPhone connecté : Clave peut te demander d'autoriser le bot." }[kind], "ok"); window.scrollTo(0, 0);
+      connexion: " lancée. Garde ton iPhone connecté : Clave peut te demander d'autoriser le bot." }[kind], "ok");
     for (const s of [45, 90, 150]) setTimeout(() => { loadEtat(); if (!sending) loadQueue(); }, s * 1000);
     for (const s of [5, 15, 30, 60]) setTimeout(loadRuns, s * 1000);
   } catch (e) {
@@ -1297,8 +1263,6 @@ function svgIcon(paths, cls, title) {
   for (const d of paths) { const p = document.createElementNS(ns, "path"); p.setAttribute("d", d); svg.append(p); }
   return svg;
 }
-const KEY_PATHS = ["M16.555 3.843l3.602 3.602a2.877 2.877 0 0 1 0 4.069l-2.643 2.643a2.877 2.877 0 0 1 -4.069 0l-.301 -.301l-6.558 6.558a2 2 0 0 1 -1.239 .578l-.175 .008h-1.172a1 1 0 0 1 -.993 -.883l-.007 -.117v-1.172a2 2 0 0 1 .467 -1.284l.119 -.13l.414 -.414h2v-2h2v-2l2.144 -2.144l-.301 -.301a2.877 2.877 0 0 1 0 -4.069l2.643 -2.643a2.877 2.877 0 0 1 4.069 0z", "M15 9h.01"];
-const PEN_PATHS = ["M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z", "M13.5 6.5l4 4"];
 // ---------- profils Nostr (nom et photo des comptes, lus sur les relais) ----------
 const PROFILE_RELAYS = ["wss://purplepag.es"]; // annuaire de profils, en plus des relais de relays.txt
 let profiles = {};          // npub -> {nom, alias, nip05, photo}
@@ -1368,8 +1332,7 @@ function loadProfiles() {
   if (list.length) fetchProfiles(list);
 }
 function nostrNpub() { return npubs.compte || null; }
-const GROUP_PATHS = SECTION_ICONS.dossier;
-function groupIcon() { return el("div", { class: "si" }, svgIcon(GROUP_PATHS)); } // même icône que les barres de titre des autres onglets
+function groupIcon() { return el("div", { class: "si" }, sectionIcon("dossier")); }
 function avatar(account, cls) {
   const p = profiles[account.startsWith("npub1") ? account : nostrNpub()];
   const box = el("div", { class: cls || "av" });
@@ -1436,7 +1399,7 @@ function npubLine(account) {
 function secretButton(secret) {
   const b = el("button", { type: "button", class: "mono secret", title: "Copier le nom du secret" }, secret);
   b.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(secret); notify("Nom du secret " + secret + " copié.", "ok"); window.scrollTo(0, 0); }
+    try { await navigator.clipboard.writeText(secret); notify("Nom du secret " + secret + " copié.", "ok"); }
     catch (e) { prompt("Nom du secret :", secret); }
   });
   return b;
@@ -1461,7 +1424,6 @@ function renderAccounts() {
     : [svgIcon(["M3 9l4 -4l4 4m-4 -4v14", "M21 15l-4 4l-4 -4m4 4v-14"], "pen"), "Réorganiser les dossiers"])); // flèches ↑↓
   $("btn-reorder").classList.toggle("primary", reorderMode);
   titleButtons();
-  $("btn-reorder").parentElement.classList.toggle("one", reorderMode || feeds.length + groups.length < 2);
   const arrow = (up, what, off, go) => el("button", { type: "button", class: "move", "aria-label": (up ? "Monter " : "Descendre ") + what, ...(off ? { disabled: "" } : {}), onclick: go },
     svgIcon([up ? "M6 15l6-6 6 6" : "M6 9l6 6 6-6"]));
   const cards = groups.map((g, k) => ({ g, k })); if (feeds.some((f) => !f.group)) cards.push({ g: null });
@@ -1498,19 +1460,22 @@ function renderAccounts() {
   }
 }
 
-// Mode « Réorganiser » des comptes Nostr : l'ordre est celui des lignes « compte » de nostr.txt
-// (utilisé par la page seulement : select-nostr-feed ne dépend pas de cet ordre)
+// Filtres propres à un flux : [« 2 inclusions », « Aucune exclusion »]
+function filterCounts(acc) {
+  const count = (type, what) => { const n = filters.filter((x) => x.compte === acc && x.type === type).length; return [n, (n || "Aucune") + " " + what + (n > 1 ? "s" : "")]; };
+  const [n, incl] = count("seulement", "inclusion");
+  return [incl + (n && !inclusionOn.includes(acc) ? " en pause" : ""), count("exclure", "exclusion")[1]];
+}
 // Un flux dans la carte de son dossier : une ligne ; touchée, elle montre ses réglages et ses filtres
 function feedRow(f, saved, last) {
-  const acc = f.account, i = feeds.indexOf(f), open = openFilterCards.has(acc), a = actOf(acc), bad = a && a.lancement && (a.lancement.flux_erreur || []).length;
-  // « 2 inclusions · Aucune exclusion »
-  const nIn = filters.filter((x) => x.compte === acc && x.type === "seulement").length, nEx = filters.filter((x) => x.compte === acc && x.type === "exclure").length;
-  const count = (n, what) => (n || "Aucune") + " " + what + (n > 1 ? "s" : "");
+  const acc = f.account, i = feeds.indexOf(f), open = openFilterCards.has(acc), fails = isPaused(acc) ? 0 : readFails(actOf(acc));
+  const [nIn, nEx] = filterCounts(acc);
   const row = clickable(el("div", { class: "item" + (open ? " open" : last ? " last" : "") + (saved.includes(feedLine(f)) ? "" : " changed"), "aria-expanded": String(open), "data-feed": acc },
     el("div", { class: "em ficon" }, sectionIcon("rss")),
-    el("div", { class: "grow" }, el("div", { class: "line", style: "font-weight:600" }, acc),
-      el("div", { class: "muted small" }, el("span", { class: "nw" }, count(nIn, "inclusion") + (nIn && !inclusionOn.includes(acc) ? " (en pause)" : "") + " ·"), " ", el("span", { class: "nw" }, count(nEx, "exclusion")))),
-    bad && !isPaused(acc) ? el("span", { class: "badge bad" }, "en erreur") : null, chevron(open)),
+    el("div", { class: "grow" }, el("div", { class: "fname" }, el("span", { class: "line", style: "font-weight:600" }, acc),
+      fails ? el("span", { class: "badge " + (fails >= FAILS_RED ? "bad" : "warn") }, (fails >= FAILS_RED ? "en erreur " : "non lu ") + fails + "×") : null),
+      el("div", { class: "muted small" }, el("span", { class: "nw" }, nIn + " ·"), " ", el("span", { class: "nw" }, nEx))),
+    chevron(open)),
     () => { open ? openFilterCards.delete(acc) : openFilterCards.add(acc); renderAccounts(); });
   if (!open) return [row];
   const tags = f.tags.split(/\s+/).filter(Boolean);
@@ -1542,16 +1507,6 @@ function filterRules(g) {
       out.push(...(indexed.length ? rows(indexed) : [note("Aucun filtre commun.")]));
     } else {
       const incl = indexed.filter((x) => x.f.type === "seulement"), excl = indexed.filter((x) => x.f.type === "exclure");
-      const on = inclusionOn.includes(g);
-      if (on || incl.length) {
-        // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le flux)
-        out.push(el("div", { class: "fgrp " + (on ? "in" : "paused") }, on ? "✓ Retenir seulement si…" : "Retenir seulement si… (en pause)"));
-        if (on && !incl.length) out.push(note("Aucune règle d'inclusion : le flux retient tous les articles non exclus.", "warn-text"));
-        else out.push(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du flux est décochée."));
-        out.push(...rows(incl, on ? "in" : "off"));
-      }
-      out.push(el("div", { class: "fgrp out" }, "✕ Exclure si…")); // toujours affichée, avec ou sans inclusion
-      out.push(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce flux.")]));
       if (commons.length) {
         // Filtres communs : un interrupteur par règle pour l'appliquer ou non à ce flux
         const active = commons.filter((c) => !isIgnored(g, c)).length;
@@ -1571,6 +1526,20 @@ function filterRules(g) {
         det.addEventListener("toggle", () => { det.open ? openCommons.add(g) : openCommons.delete(g); });
         out.push(det);
       }
+      // Filtres propres : ouverts d'eux-mêmes après un ajout, une modification ou « Voir la règle »
+      const on = inclusionOn.includes(g), own = el("details", { class: "common propres" }, el("summary", {}, `Filtres propres (${filterCounts(g).join(" · ")})`));
+      if (on || incl.length) {
+        // Filtres d'inclusion : actifs (vert) ou en pause (gris, case décochée dans le flux)
+        own.append(el("div", { class: "fgrp " + (on ? "in" : "paused") }, on ? "✓ Retenir seulement si…" : "Retenir seulement si… (en pause)"));
+        if (on && !incl.length) own.append(note("Aucune règle d'inclusion : le flux retient tous les articles non exclus.", "warn-text"));
+        else own.append(note(on ? "Au moins une de ces règles doit correspondre." : "La case « Filtres d'inclusion » du flux est décochée."));
+        own.append(...rows(incl, on ? "in" : "off"));
+      }
+      own.append(el("div", { class: "fgrp out" }, "✕ Exclure si…")); // toujours affichée, avec ou sans inclusion
+      own.append(...(excl.length ? rows(excl) : [note("Aucun filtre propre à ce flux.")]));
+      own.open = openOwn.has(g) || !accountsInOrder().includes(g); // flux absent de la liste : toujours ouverts
+      own.addEventListener("toggle", () => { own.open ? openOwn.add(g) : openOwn.delete(g); });
+      out.push(own);
     }
     out.push(el("button", { type: "button", class: "link add adroite", onclick: () => openForm({ mode: "filter-new", compte: g }) },
       g ? "+ Ajouter un filtre pour ce flux" : "+ Ajouter un filtre commun"));
@@ -1578,14 +1547,14 @@ function filterRules(g) {
 }
 function filterCard(g) {
   const own = filters.filter((f) => f.compte === g && f.type !== "ignorer").length, isOpen = openFilterCards.has(g);
-  const head = g ? sectionHead("dossier", g, "Filtres d'un flux absent de la liste") : sectionHead("tous", "Filtres communs", own ? plural(own, "règle", "règles") + ", pour tous les flux" : "Pour tous les flux");
+  const head = g ? sectionHead(g, "Filtres d'un flux absent de la liste") : sectionHead("Filtres communs", own ? plural(own, "règle", "règles") + ", pour tous les flux" : "Pour tous les flux");
   head.append(chevron(isOpen)); head.setAttribute("aria-expanded", String(isOpen));
   clickable(head, () => { isOpen ? openFilterCards.delete(g) : openFilterCards.add(g); renderAccounts(); });
   const card = el("div", { class: "card fcard" + (isOpen ? "" : " folded"), "data-group": g }, head);
   if (isOpen) card.append(...filterRules(g));
   return card;
 }
-const openCommons = new Set(); // cartes dont le dépliant des filtres communs est ouvert
+const openCommons = new Set(), openOwn = new Set(); // flux dont les filtres communs, ou les filtres propres, sont dépliés
 // Cartes de filtres ouvertes ("" = Filtres communs). Toutes repliées à l'arrivée sur l'onglet ;
 // une carte touchée par un ajout, une modification ou une suppression s'ouvre (ou reste ouverte).
 const openFilterCards = new Set();
@@ -1614,14 +1583,16 @@ function parisDay(d) { // AAAA-MM-JJ à l'heure de Paris, comme select-nostr-fee
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 }
 function plural(n, one, many) { return n + " " + (n > 1 ? many : one); }
+// Lectures ratées à la suite : orange au début (souvent passager), rouge à partir de FAILS_RED
+const FAILS_RED = 5;
+function readFails(a) { const l = a && a.lancement; return l && (l.flux_erreur || []).length ? l.echecs || 1 : 0; }
 function activityStatus(acc, a) {
   if (isPaused(acc)) return "";
   if (!a || !a.lancement) return "";
-  if ((a.lancement.flux_erreur || []).length) return "r";
+  if (readFails(a)) return readFails(a) >= FAILS_RED ? "r" : "o";
   return (a.lancement.nouveaux_flux || []).length ? "o" : "g";
 }
 // « Dernière publication à 17:30 » (aujourd'hui) ou « le 26/12 à 17:30 » (un autre jour)
-const CLOCK_PATHS = SECTION_ICONS.frequence; // même chronomètre que la carte Fréquence de lancement
 function lastPublication(t) {
   if (!t) return "Aucune publication";
   const d = new Date(t * 1000), now = new Date();
@@ -1671,7 +1642,9 @@ function activityDetail(acc, a, today) {
   det.append(el("div", { class: "alab" }, "Dernier lancement · " + fmtTime(new Date(lanc.t * 1000).toISOString())));
   let problems = 0;
   for (const f of lanc.flux_erreur || []) { problems++;
-    det.append(el("div", { class: "alert r" }, "Flux en erreur : " + f.url.replace(/^https?:\/\/(www\.)?/, "") + " (" + f.raison + ")")); }
+    const n = readFails(a), red = n >= FAILS_RED, src = f.url.replace(/^https?:\/\/(www\.)?/, "") + " (" + f.raison + ")";
+    det.append(el("div", { class: "alert " + (red ? "r" : "o") }, red ? "Flux en erreur, " + n + " lectures ratées de suite : " + src
+      : "Flux non lu cette fois : " + src + ". Nouvel essai au prochain passage.")); }
   for (const f of lanc.nouveaux_flux || []) { problems++;
     det.append(el("div", { class: "alert o" }, "Nouveau flux : " + f.url.replace(/^https?:\/\/(www\.)?/, "") + " — " + plural(f.articles, "article mémorisé", "articles mémorisés") + " sans être proposés. Les suivants arriveront dans la liste à valider.")); }
   if (!problems) det.append(el("div", { class: "okline" }, "✓ Le flux a été lu sans problème"));
@@ -1814,7 +1787,7 @@ function showRule(acc, x) {
   // La carte concernée est ouverte d'abord (les cartes de filtres sont repliées par défaut)
   const f0 = x.motif === "selection" ? null : parseRule(x.regle || "");
   const card = x.motif === "selection" ? acc : f0 && f0.compte;
-  if (card !== null && card !== undefined && !openFilterCards.has(card)) { openFilterCards.add(card); renderAccounts(); }
+  if (card !== null && card !== undefined) { openFilterCards.add(card); openOwn.add(card); renderAccounts(); }
   let target = null;
   if (x.motif === "selection") {
     target = document.querySelector(`.fcard[data-group="${CSS.escape(acc)}"] .fgrp.in`);
@@ -1859,9 +1832,9 @@ function renderToken() {
 }
 
 function render() {
-  $("repo-label").textContent = cfg.repo;
+
   const fl = freqLabel(freqSaved);
-  $("freq-label").replaceChildren(svgIcon(CLOCK_PATHS), fl.charAt(0).toUpperCase() + fl.slice(1)); // horloge + fréquence
+  $("freq-label").replaceChildren(sectionIcon("frequence"), fl.charAt(0).toUpperCase() + fl.slice(1)); // horloge + fréquence
   $("conn-repo").textContent = cfg.repo;
   sortFilters();
   renderAccounts();
@@ -1876,7 +1849,7 @@ function render() {
 function showTab(name) {
   if (!["flux", "reglages", "suivi"].includes(name)) name = "flux";
   // Quitter l'onglet Flux replie les filtres (une carte modifiée depuis un autre onglet s'ouvrira à l'arrivée)
-  if (currentTab === "flux" && name !== "flux") { openFilterCards.clear(); openCommons.clear(); renderAccounts(); }
+  if (currentTab === "flux" && name !== "flux") { openFilterCards.clear(); openCommons.clear(); openOwn.clear(); renderAccounts(); }
   // Quitter le Suivi replie aussi ses deux cartes d'activité
   if (currentTab === "suivi" && name !== "suivi") for (const c of document.querySelectorAll("[data-fold]")) setFold(c, false);
   currentTab = name;
@@ -1996,7 +1969,7 @@ function submitForm() {
       if (item.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, item)));
     }
     if (m === "filter-edit") filters[editing.index] = item; else filters.push(item);
-    openFilterCards.add(item.compte); if (before) openFilterCards.add(before.compte);
+    for (const f of [item, before]) if (f) { openFilterCards.add(f.compte); openOwn.add(f.compte); }
     let msg = "";
     if (item.type === "seulement" && !inclusionOn.includes(item.compte)) {
       inclusionOn.push(item.compte); msg = "Filtres d'inclusion activés pour le flux " + item.compte + ".";
@@ -2025,11 +1998,11 @@ function submitForm() {
   if (max && !/^[1-9]\d*$/.test(max)) return err("Articles maximum : un nombre à partir de 1, ou vide pour tous.");
   if (old && old !== account) { // les filtres suivent le nom ; la mémoire est liée à l'adresse
     for (const f of filters) if (f.compte === old) f.compte = account;
-    if (openFilterCards.delete(old)) openFilterCards.add(account);
+    for (const open of [openFilterCards, openCommons, openOwn]) if (open.delete(old)) open.add(account);
   }
   const before = inclusionOn.includes(old), wanted = $("f-acc-incl").checked;
   inclusionOn = inclusionOn.filter((a) => a !== old && a !== account); if (wanted) inclusionOn.push(account);
-  if (before !== wanted) openFilterCards.add(account);
+  if (before !== wanted) { openFilterCards.add(account); openOwn.add(account); }
   const item = { account, emoji, url, tags, max, cat: $("f-cat").checked, group: $("f-group").value };
   if (m === "feed-edit") feeds[editing.index] = item; else feeds.push(item);
   closeForm(); render();
@@ -2046,7 +2019,7 @@ function deleteFromForm() {
   if (editing.mode === "filter-edit") {
     if (!confirm("Supprimer ce filtre ?")) return;
     const [gone] = filters.splice(editing.index, 1);
-    openFilterCards.add(gone.compte);
+    openFilterCards.add(gone.compte); openOwn.add(gone.compte);
     // Règle commune supprimée : les lignes « ignorer » qui la visaient n'ont plus d'objet
     if (!gone.compte) filters = filters.filter((f) => !(f.type === "ignorer" && sameRule(f, gone)));
     // Dernière règle d'inclusion d'un flux : proposer de désactiver aussi le réglage
@@ -2171,10 +2144,10 @@ async function sendChoices() {
         for (const s of [60, 120, 180]) setTimeout(() => { loadEtat(); if (!sending) loadQueue(); }, s * 1000);
       } catch (e) { msg += " Les notes validées partiront au prochain lancement automatique."; }
     }
-    notify(msg, "ok"); window.scrollTo(0, 0);
+    notify(msg, "ok");
   } catch (e) {
     const conflict = e.status === 409 || e.status === 422;
-    notify("Choix non envoyés, ils sont gardés ici. " + (conflict ? "GitHub était occupé : réessaie dans un instant." : explain(e)), "error"); window.scrollTo(0, 0);
+    notify("Choix non envoyés, ils sont gardés ici. " + (conflict ? "GitHub était occupé : réessaie dans un instant." : explain(e)), "error");
   } finally {
     sending = false; $("btn-send").disabled = false; $("btn-send").textContent = "Envoyer mes choix";
     renderArticles(); updateChoiceBar();
@@ -2233,7 +2206,7 @@ function articleCard(a) {
     el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
     link && !text.includes(a.lien) ? el("div", {}, el("a", { class: "alink", href: link, target: "_blank", rel: "noopener noreferrer" }, "Lire l'article sur " + (siteOf(link) || "le site"))) : null,
     state || text !== a.note ? el("div", { class: "astate" }, state ? el("span", { class: "badge " + state[0] }, state[1]) : null, text !== a.note ? el("span", { class: "badge neutral" }, "texte modifié") : null) : null,
-    buttons.length ? el("div", { class: "abtns" + (buttons.length === 1 ? " one" : "") }, ...buttons) : null);
+    buttons.length ? el("div", { class: "abtns" }, ...buttons) : null);
 }
 function renderArticles() {
   const box = $("articles");
@@ -2500,14 +2473,13 @@ $("s-expi").addEventListener("change", () => { expi = $("s-expi").value; updateS
 $("btn-discard").addEventListener("click", () => { if (confirm("Annuler toutes les modifications non enregistrées ?")) { parseFeeds(savedText); parseGroups(groupsSaved); parseRelays(relaysSaved); parseFilters(filtersSaved); parseSettings(settingsSaved); renderSettingsInputs(); render(); } });
 window.addEventListener("beforeunload", (e) => { if (isDirty() || Object.keys(choices).length) { e.preventDefault(); e.returnValue = ""; } });
 
-for (const n of document.querySelectorAll(".si[data-icon]")) n.append(sectionIcon(n.dataset.icon));
 loadCfg();
 const startHash = (location.hash || "").replace("#", "");
 const startView = startHash && startHash !== "articles" ? "main" : "articles"; // la page s'ouvre sur les articles
 currentTab = startHash;
 showTab(currentTab);
 if (cfg.repo && cfg.token) {
-  showView(startView); renderArticles(); $("repo-label").textContent = cfg.repo; $("freq-label").textContent = "Chargement…";
+  showView(startView); renderArticles(); $("freq-label").textContent = "Chargement…";
   loadAll().then(render).catch((e) => { openSettings(); $("connect-error").textContent = explain(e); });
 } else {
   openSettings();

@@ -1304,6 +1304,8 @@ def read_feeds(groups, filters, state, articles, journal):
                 continue
             act = activity_for(state, url, day)
             today = act["jours"][day]
+            before = act.get("lancement", {})
+            failures = before.get("echecs", 1) if before.get("flux_erreur") else 0  # échecs de lecture à la suite
             run = act["lancement"] = {"t": now, "flux_erreur": [], "nouveaux_flux": []}
             parsed = fetch_feed(url)
             entries = parsed.entries
@@ -1316,6 +1318,7 @@ def read_feeds(groups, filters, state, articles, journal):
                 why = ", ".join(why) or "flux vide"
                 print(color(f"  {url} : aucun article ({why})", RED))
                 run["flux_erreur"].append({"url": url, "raison": why})
+                run["echecs"] = failures + 1  # la page affiche « en erreur » à partir de 5
                 continue
             if url not in vus:
                 # Premier lancement : on mémorise sans mettre en liste, pour ne pas inonder.

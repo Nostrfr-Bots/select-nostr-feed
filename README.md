@@ -26,6 +26,9 @@ Les notes validées sont signées par **Clave** (iPhone), puis publiées automat
    Dans Clave, autorise ce bot à signer les notes (kind 1), et rien d'autre.
 10. **Flux** : crée un dossier, ajoute ses flux, enregistre, puis touche **Chercher** dans Publications.
 
+Flux que le site n'a pas laissé lire : « non lu 2× » (orange) : 2 lectures ratées de suite. À partir de 5 : « en erreur » (rouge).
+Le bot réessaie à chaque passage. La raison s'affiche dans Suivi.
+
 La première lecture d'un flux mémorise les articles déjà parus sans les proposer. Seuls les suivants arrivent dans la liste.
 
 ## Utilisation
