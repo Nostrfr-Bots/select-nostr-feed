@@ -2,10 +2,10 @@
 
 Bot qui prépare une sélection d'articles pour **un compte Nostr**. Il lit des flux RSS, applique tes filtres et
 range les articles retenus dans une liste. Sur la page web, tu valides, modifies ou écartes chaque article.
-Les notes validées sont signées par **Clave** (iPhone), puis publiées automatiquement.
+Les notes validées sont signées par un **signer distant** (application sur ton iPhone), puis publiées automatiquement.
 
 - **Rien n'est publié sans validation.**
-- **Ta clé nsec n'est jamais sur GitHub** : elle reste dans Clave. Le bot n'a qu'une adresse de connexion, que tu peux révoquer.
+- **Ta clé nsec n'est jamais sur GitHub** : elle reste dans ton signer distant. Le bot n'a qu'une adresse de connexion, que tu peux révoquer.
 - **Le dépôt est public** : la liste d'attente et tes textes personnalisés sont visibles par tous, même avant publication.
 
 ## Mise en route
@@ -17,13 +17,13 @@ Les notes validées sont signées par **Clave** (iPhone), puis publiées automat
 4. **Page** : Settings → Pages → Deploy from a branch → `main` / `(root)`.
    Adresse : `https://ton-compte.github.io/select-nostr-feed/`.
 5. **Workflow** : Add file → Create new file, nom exact `.github/workflows/select-nostr-feed.yml`, puis colle son contenu.
-6. **Clave** : crée une adresse `bunker://…` pour ce bot. Elle ne sert qu'à lui.
+6. **Signer distant** : crée une adresse `bunker://…` pour ce bot. Elle ne sert qu'à lui.
 7. **Secret** : Settings → Secrets and variables → Actions → New repository secret. Nom : `BUNKER_URL`. Valeur : l'adresse `bunker://…`.
    Ne la colle nulle part ailleurs.
 8. **Jeton de la page** : Settings (profil) → Developer settings → Fine-grained tokens, uniquement pour ce dépôt.
    Contents = Read and write ; Secrets = Read-only ; Actions = Read and write.
 9. **Sur la page** : Administration → Réglages → **Vérifier la liaison**, avec l'iPhone connecté.
-   Dans Clave, autorise ce bot à signer les notes (kind 1), et rien d'autre.
+   Dans ton signer distant, autorise ce bot à signer les notes (kind 1), et rien d'autre.
 10. **Flux** : crée un dossier, ajoute ses flux, enregistre, puis touche **Chercher** dans Publications.
 
 Flux que le site n'a pas laissé lire : « non lu 2× » (orange) : 2 lectures ratées de suite. À partir de 5 : « en erreur » (rouge).
@@ -46,18 +46,18 @@ La première lecture d'un flux mémorise les articles déjà parus sans les prop
 **Administration**
 
 - **Flux** : une carte par dossier (politique, tech, culture…). Touche un flux pour voir ses réglages et ses filtres. Les filtres communs sont tout en haut.
-- **Réglages** : le compte et la liaison avec Clave, les délais, puis « Avancé ».
+- **Réglages** : le compte et la liaison avec le signer distant, les délais, puis « Avancé ».
 - **Suivi** : les derniers lancements et l'activité.
 
-## Signature par Clave
+## Signature à distance
 
-Clave garde ta clé et signe à distance (NIP-46). À chaque note prête, le bot lui envoie le texte par un relais, en message chiffré.
+Le signer distant garde ta clé et signe à distance (NIP-46). À chaque note prête, le bot lui envoie le texte par un relais, en message chiffré.
 Il vérifie ensuite que la note signée est exactement celle que tu as validée, puis la publie.
 
 - **iPhone éteint ou sans réseau** : la note reste en file, nouvel essai au lancement suivant.
-- **Refus** : la note reste en file. Le bot ne resollicite pas Clave avant une heure, sauf si tu envoies de nouveaux choix.
-- **Couper l'accès** : supprime la liaison dans Clave. Pour la rétablir, crée une nouvelle adresse et remplace le secret `BUNKER_URL`.
-- **En cas de vol de l'adresse** : quelqu'un pourrait faire signer ce que tu as autorisé dans Clave. Supprime alors la liaison.
+- **Refus** : la note reste en file. Le bot ne resollicite pas le signer distant avant une heure, sauf si tu envoies de nouveaux choix.
+- **Couper l'accès** : supprime la liaison dans ton signer distant. Pour la rétablir, crée une nouvelle adresse et remplace le secret `BUNKER_URL`.
+- **En cas de vol de l'adresse** : quelqu'un pourrait faire signer ce que tu as autorisé dans ton signer distant. Supprime alors la liaison.
 
 ## Relais
 

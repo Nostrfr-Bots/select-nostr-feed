@@ -162,7 +162,9 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .krow .kv2.none { color: var(--faint); }
 .krow > span:first-child { white-space: nowrap; flex-shrink: 0; } /* l'étiquette ne se coupe pas */
 /* « Publié sur » : nom sur une ligne, coupé par « … » s'il est trop long ; l'avatar reste collé au nom */
-.krow .secret { color: var(--link); background: none; border: none; padding: 0; min-height: 0; cursor: pointer; font-size: 13.5px; }
+.p-ok { color: var(--ok); } .p-warn { color: var(--warn); } .p-bad { color: var(--danger); } /* permissions du jeton */
+.krow.nb { border-bottom: none; padding-bottom: 2px; } .rlist { padding: 0 0 10px; border-bottom: 1px solid var(--line); color: var(--text); font-size: 15px; text-align: right; overflow-wrap: anywhere; } /* relais du compte */
+.krow .secret { color: var(--text); background: none; border: none; padding: 0; min-height: 0; cursor: pointer; font-size: 13.5px; }
 .move { width: 40px; height: 40px; min-height: 0; padding: 0; border: none; background: none; color: var(--link);
   display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .move svg { width: 26px; height: 26px; stroke-width: 2.4; }
@@ -174,7 +176,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .name { font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
 .key { width: 19px; height: 19px; flex-shrink: 0; }
 .key.ok { color: var(--ok); } .key.bad { color: var(--danger); }
-.npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--link);
+.npub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted);
   background: none; border: none; padding: 0; min-height: 0; margin-top: 2px; text-align: left; cursor: pointer; }
 .npub.none { cursor: default; font-family: inherit; font-style: italic; color: var(--muted); }
 .edit { width: 40px; height: 40px; min-height: 0; padding: 0; margin-top: -8px; margin-right: -8px; border-radius: 50%; border: none; flex-shrink: 0;
@@ -231,7 +233,7 @@ details.common summary { cursor: pointer; font-size: 14px; color: var(--link); p
 .off { color: var(--muted); text-decoration: line-through; }
 .kv { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
 .kv:last-child { border-bottom: none; }
-.kv .v { color: var(--muted); text-align: right; overflow-wrap: anywhere; }
+.kv > span:first-child { color: var(--muted); } .kv .v { text-align: right; overflow-wrap: anywhere; }
 
 /* barre d'enregistrement */
 .savebar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--card); border-top: 1px solid var(--line); padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
@@ -265,7 +267,7 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 .person .mini { width: 34px; height: 34px; } .person .grow { overflow-wrap: anywhere; line-height: 1.3; }
 #mention { border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px 10px; margin-top: 6px; }
 .alink { font-size: 14px; color: var(--note); text-decoration: none; display: inline-block; padding: 4px 0; overflow-wrap: anywhere; }
-.astate { display: flex; flex-wrap: wrap; }
+.astate { display: flex; flex-wrap: wrap; justify-content: flex-end; text-align: right; }
 textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.45; padding: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); min-height: 230px; resize: vertical; }
 .wide2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .fbody { padding: 2px 0 12px; border-bottom: 1px solid var(--line); }
@@ -313,7 +315,7 @@ svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-r
 .card > .head.mid { padding-bottom: 0; }
 .head > .si { width: 28px; height: 28px; margin-right: -4px; border-radius: 0; color: var(--accent); } /* icône devant le nom d'un dossier */
 .st { font-size: 18px; } .sd { font-size: 14px; }
-.head .name { font-size: 20px; font-weight: 700; color: var(--accent); }
+.head .name { font-size: 20px; font-weight: 700; color: var(--accent); } #compte .name { color: var(--text); }
 .item { padding: 11px 0; border-bottom-color: #2a3f4c; } .line { font-size: 17px; }
 .item.changed, .kv.changed { border-radius: 8px; }
 .muted, .krow, .notice, .fgrp { font-size: 15px; } .small, .status, .sub, .alert, .okline, .jm, .ainfo .m { font-size: 14px; }
@@ -339,7 +341,7 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 .lcard img { aspect-ratio: 1.91; } .lcard .in { padding: 10px 12px 11px; } .lcard .site { font-size: 14px; }
 .lcard .lt { font-size: 16px; font-weight: 500; } .lcard .ld { font-size: 15px; line-height: 1.4; }
 .astate { margin-top: 10px; gap: 4px 14px; } .astate .badge { background: none; border: none; padding: 0; font-size: 15px; font-weight: 600; white-space: normal; }
-.abtns { display: flex; gap: 10px; margin-top: 12px; } .abtns button { background: none; min-height: 46px; padding: 8px 15px; }
+.abtns { display: flex; justify-content: flex-end; gap: 10px; margin-top: 12px; } .abtns button { background: none; min-height: 46px; padding: 8px 15px; }
 .abtns button.primary { flex: 1; background: var(--accent); } .abtns button.danger { border-color: transparent; padding: 8px 6px; }
 #articles > .wide { margin-top: 6px; }
 /* respiration autour des lignes qui séparent les sections */
@@ -392,7 +394,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <ol class="help">
         <li>Sur GitHub : photo de profil → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
         <li><b>Repository access</b> : « Only select repositories » → choisis uniquement le dépôt select-nostr-feed.</li>
-        <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire) ; <b>Secrets</b> = Read-only (facultatif : vérifie que l'adresse de Clave est en place) ; <b>Actions</b> = Read and write (facultatif : publication dès l'envoi de tes choix, recherche et test à la demande).</li>
+        <li><b>Permissions</b> : <b>Contents</b> = Read and write (obligatoire) ; <b>Secrets</b> = Read-only (facultatif : vérifie que l'adresse du signer distant est en place) ; <b>Actions</b> = Read and write (facultatif : publication dès l'envoi de tes choix, recherche et test à la demande).</li>
         <li>Choisis une date d'expiration, génère le jeton et colle-le ici.</li>
       </ol>
     </details>
@@ -660,7 +662,6 @@ let inter = "10", interSaved = "10";   // minutes entre deux notes d'un compte (
 let client = "", clientSaved = "";     // mention « via … » jointe aux notes
 let expi = "7", expiSaved = "7";       // jours de garde d'un article sans réponse (0 = sans limite)
 let tokenExp = "", tokenExpSaved = ""; // « jeton_expire: AAAA-MM-JJ » dans settings.txt
-let actionsOk = null;                  // permission Actions du jeton : null = inconnue
 let relaysSha = null, relaysSaved = "";
 let relaysHeader = [], relays = [], relaysOther = []; // relays : [{url, on}]
 let savedText = "";
@@ -669,7 +670,7 @@ let editing = null;     // {mode: "feed-new"|"feed-edit"|"account-new"|"account-
 let currentTab = "flux";
 let runs = null;        // derniers lancements du workflow (null = pas encore chargés)
 let accountRelays = null; // liste de relais du compte, lue par le bot (state.json)
-let bunker = null;        // liaison avec Clave, notée par le bot (state.json)
+let bunker = null;        // liaison avec le signer distant, notée par le bot (state.json)
 let lastSend = null;      // relais du dernier envoi
 let npubs = {};         // compte -> npub, lu dans state.json (branche « etat »)
 let activity = null;    // compte -> activité, lue dans state.json (null = pas encore chargée)
@@ -679,11 +680,13 @@ const openActivity = new Set(); // comptes dépliés dans l'onglet Suivi
 
 // ---------- stockage local ----------
 function loadCfg() {
-  try { const v = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); cfg = { repo: v.repo || "", token: v.token || "" }; }
+  try { const v = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); cfg = { repo: v.repo || "", token: v.token || "", actions: typeof v.actions === "boolean" ? v.actions : null }; }
   catch (e) { cfg = { repo: "", token: "" }; }
 }
 function saveCfg() { try { localStorage.setItem(STORE_KEY, JSON.stringify(cfg)); } catch (e) {} }
-function forgetToken() { cfg.token = ""; saveCfg(); }
+function forgetToken() { cfg.token = ""; cfg.actions = null; saveCfg(); }
+// Permission Actions du jeton, connue seulement après un lancement : null = pas encore vérifiée. Retenue tant que le jeton ne change pas
+function setActions(ok) { cfg.actions = ok; saveCfg(); renderToken(); }
 
 // ---------- utilitaires ----------
 function el(tag, attrs, ...children) {
@@ -719,7 +722,7 @@ function clickable(node, action) {
   node.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); action(); } });
   return node;
 }
-const BUNKER_SECRET = "BUNKER_URL"; // secret GitHub : adresse bunker:// donnée par Clave
+const BUNKER_SECRET = "BUNKER_URL"; // secret GitHub : adresse bunker:// donnée par le signer distant
 // Icônes des barres de titre (SVG, trait), en gris clair sans fond
 const SECTION_ICONS = {
   frequence: ["M12 13m-8 0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0", "M12 9v4l2.5 2.5", "M10 2h4", "M12 2v3"],
@@ -1113,7 +1116,7 @@ const LAUNCHES = {
   analyse: { label: "Test des flux et des filtres", inputs: { mode: "analyse" } },
   complet: { label: "Recherche d'articles", inputs: { mode: "complet" } },
   publication: { label: "Envoi des choix", inputs: { mode: "publication" } },
-  connexion: { label: "Vérification de Clave", inputs: { mode: "connexion" } },
+  connexion: { label: "Vérification du signer distant", inputs: { mode: "connexion" } },
 };
 function rememberLaunch(kind) {
   try {
@@ -1136,16 +1139,16 @@ async function launch(kind) {
   try {
     await gh(`/repos/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}/dispatches`,
       { method: "POST", body: JSON.stringify({ ref: branch, inputs: LAUNCHES[kind].inputs }) });
-    rememberLaunch(kind); actionsOk = true; renderToken();
+    rememberLaunch(kind); setActions(true);
     notify(LAUNCHES[kind].label + { complet: " lancée. Les nouveaux articles arrivent dans une à deux minutes.", analyse: " lancé. Le résultat sera dans l'onglet Suivi d'ici une minute.",
-      connexion: " lancée. Garde ton iPhone connecté : Clave peut te demander d'autoriser le bot." }[kind], "ok");
+      connexion: " lancée. Garde ton iPhone connecté : le signer distant peut te demander d'autoriser le bot." }[kind], "ok");
     for (const s of [45, 90, 150]) setTimeout(() => { loadEtat(); if (!sending) loadQueue(); }, s * 1000);
     for (const s of [5, 15, 30, 60]) setTimeout(loadRuns, s * 1000);
   } catch (e) {
-    if (e.status === 403 || e.status === 404) { actionsOk = false; renderToken(); }
-    if (e.status === 403 || e.status === 404)
+    if (e.status === 403 || e.status === 404) {
+      setActions(false);
       notify("Pour lancer select-nostr-feed depuis la page, ajoute au jeton la permission « Actions : Read and write » (GitHub → Settings → Developer settings → Fine-grained tokens).", "warn");
-    else notify(explain(e), "error");
+    } else notify(explain(e), "error");
   } finally {
     btns.forEach((b) => (b.disabled = false));
   }
@@ -1344,23 +1347,23 @@ function avatar(account, cls) {
   return box;
 }
 function profileName() { const p = profiles[nostrNpub()]; return p && p.nom ? p.nom : ""; }
-// Liaison avec Clave : [classe du badge, texte court, explication]
+// Liaison avec le signer distant : [classe du badge, texte court, explication]
 function bunkerStatus() {
   const has = secretNames === null ? null : secretNames.has(BUNKER_SECRET), b = bunker || {};
-  if (has === false) return ["bad", "Adresse absente", "Dans Clave, crée une adresse bunker://. Dans GitHub, ajoute-la dans un secret nommé " + BUNKER_SECRET + ", puis touche « Vérifier la liaison »."];
+  if (has === false) return ["bad", "Adresse absente", "Dans ton signer distant, crée une adresse bunker://. Dans GitHub, ajoute-la dans un secret nommé " + BUNKER_SECRET + ", puis touche « Vérifier la liaison »."];
   if (!b.etat || (b.etat === "manquant" && has)) return ["neutral", "Pas encore vérifiée", "Touche « Vérifier la liaison », avec ton iPhone connecté à Internet."];
-  return { ok: ["ok", "Clave répond", ""], manquant: ["bad", "Adresse absente", "Ajoute l'adresse bunker:// de Clave dans le secret GitHub " + BUNKER_SECRET + "."],
-    adresse: ["bad", "Adresse invalide", "L'adresse bunker:// du secret " + BUNKER_SECRET + " est incomplète. Copie-la de nouveau depuis Clave."],
-    injoignable: ["warn", "Relais injoignable", "Le relais utilisé par Clave n'a pas répondu. Nouvel essai au prochain lancement."],
-    silence: ["warn", "Clave ne répond pas", "Vérifie que ton iPhone est allumé et connecté, et que les notifications de Clave sont activées. Nouvel essai au prochain lancement."],
-    refus: ["bad", "Refusé par Clave", "Dans Clave, autorise ce bot à signer les notes (kind 1). Si la liaison a été supprimée, crée une nouvelle adresse et remplace le secret."] }[b.etat]
+  return { ok: ["ok", "Le signer répond", ""], manquant: ["bad", "Adresse absente", "Ajoute l'adresse bunker:// de ton signer distant dans le secret GitHub " + BUNKER_SECRET + "."],
+    adresse: ["bad", "Adresse invalide", "L'adresse bunker:// du secret " + BUNKER_SECRET + " est incomplète. Copie-la de nouveau depuis ton signer distant."],
+    injoignable: ["warn", "Relais injoignable", "Le relais utilisé par le signer distant n'a pas répondu. Nouvel essai au prochain lancement."],
+    silence: ["warn", "Le signer ne répond pas", "Vérifie que ton iPhone est allumé et connecté, et que les notifications du signer distant sont activées. Nouvel essai au prochain lancement."],
+    refus: ["bad", "Refusé par le signer", "Dans ton signer distant, autorise ce bot à signer les notes (kind 1). Si la liaison a été supprimée, crée une nouvelle adresse et remplace le secret."] }[b.etat]
     || ["neutral", b.etat, ""];
 }
 function bunkerProblem() { const [c, t] = bunkerStatus(); return c === "ok" || c === "neutral" ? "" : t; }
 function relayProblem() {
   return accountRelays ? { absente: "Aucune liste de relais", vide: "Aucun relais d'écriture", injoignable: "Liste de relais injoignable" }[accountRelays.etat] || "" : "";
 }
-// Carte « Compte Nostr » des Réglages : profil, liaison avec Clave, relais, mention client
+// Carte « Compte Nostr » des Réglages : profil, liaison avec le signer distant, relais, mention client
 function renderCompte() {
   const box = $("compte"); if (box.contains(document.activeElement) && document.activeElement.id === "s-client") return; // saisie en cours
   const [cls, txt, help] = bunkerStatus(), pb = relayProblem(), r = accountRelays;
@@ -1370,22 +1373,22 @@ function renderCompte() {
   if (help) box.append(el("div", { class: cls === "neutral" ? "muted small" : "notice warn", style: "margin:8px 0" }, help,
     bunker && bunker.message && (cls === "bad" || cls === "warn") ? el("div", { class: "small", style: "margin-top:4px" }, "Détail : " + bunker.message) : null));
   box.append(el("div", { class: "krow" }, el("span", {}, "Secret GitHub"), el("span", { class: "kv2" }, secretButton(BUNKER_SECRET))));
-  box.append(el("div", { class: "krow" }, el("span", {}, "Relais"), el("span", { class: "kv2" + (r ? "" : " none") },
+  box.append(el("div", { class: "krow" + (r && !pb ? " nb" : "") }, el("span", {}, "Relais"), el("span", { class: "kv2" + (r ? "" : " none") },
     !r ? "pas encore lus" : pb ? el("span", { class: "badge bad" }, pb) : String(r.relais.length))));
   if (pb) box.append(el("div", { class: "notice warn", style: "margin:8px 0" }, r.etat === "injoignable"
     ? "Les relais de recherche n'ont pas répondu. Nouvel essai au prochain lancement ; les notes validées restent en file."
     : "Rien n'est publié pour l'instant. Règle les relais d'écriture de ton compte dans ton appli Nostr (liste NIP-65) : le bot les trouvera au lancement suivant."));
-  else if (r) box.append(el("div", { class: "mono muted", style: "padding:8px 0;overflow-wrap:anywhere;border-bottom:1px solid var(--line)" }, ...r.relais.map((u) => el("div", {}, u.replace("wss://", "")))));
+  else if (r) box.append(el("div", { class: "mono rlist" }, ...r.relais.map((u) => el("div", {}, u.replace("wss://", "")))));
   const inp = el("input", { id: "s-client", maxlength: "50", placeholder: "ex. Ma sélection", autocomplete: "off", spellcheck: "false" }); inp.value = client;
   inp.addEventListener("input", () => { client = inp.value; updateSavebar(); });
   box.append(el("label", { for: "s-client" }, "Mention client (facultatif)"), inp,
     el("div", { class: "muted small", style: "margin:4px 0 12px" }, "Certaines applis Nostr affichent « via … » sous la note."),
-    el("button", { type: "button", class: "wide", id: "btn-run-connexion", onclick: () => launch("connexion") }, "Vérifier la liaison"));
+    el("button", { type: "button", class: "wide primary", id: "btn-run-connexion", onclick: () => launch("connexion") }, "Vérifier la liaison"));
   updateSavebar();
 }
 function npubLine(account) {
   const npub = nostrNpub(account);
-  if (!npub) return el("div", { class: "npub none" }, "npub affichée une fois Clave relié");
+  if (!npub) return el("div", { class: "npub none" }, "npub affichée une fois le signer distant relié");
   // Le nom du profil est le titre de la carte : ici, la npub raccourcie (touchée : copiée en entier)
   const b = el("button", { type: "button", class: "npub", title: "Copier la npub" }, npub.slice(0, 12) + "…" + npub.slice(-6));
   b.addEventListener("click", async () => {
@@ -1818,8 +1821,8 @@ function renderToken() {
   $("exp-val").replaceChildren(expBadge(tokenExp), " ",
     el("button", { type: "button", class: "link", onclick: () => openForm({ mode: "token-exp" }) }, ...(tokenExp ? withPencil("Modifier") : ["Ajouter"])));
   $("exp-row").classList.toggle("changed", tokenExp !== tokenExpSaved);
-  const mark = (ok) => (ok === null ? "?" : ok ? "✓" : "✗");
-  $("perm-val").textContent = "Fichiers ✓ · Secrets " + mark(secretNames !== null) + " · Actions " + mark(actionsOk);
+  const mark = (ok) => el("b", { class: ok == null ? "p-warn" : ok ? "p-ok" : "p-bad" }, ok == null ? "?" : ok ? "✓" : "✗");
+  $("perm-val").replaceChildren("Fichiers ", mark(true), " · Secrets ", mark(secretNames !== null), " · Actions ", mark(cfg.actions));
   // Bandeau visible sur tous les onglets : jeton bientôt expiré (date enregistrée)
   const box = $("token-banner"); box.replaceChildren();
   if (!tokenExpSaved) return;
@@ -2139,10 +2142,10 @@ async function sendChoices() {
     if (publish) {
       try {
         await gh(`/repos/${cfg.repo}/actions/workflows/${WORKFLOW_FILE}/dispatches`, { method: "POST", body: JSON.stringify({ ref: branch, inputs: LAUNCHES.publication.inputs }) });
-        rememberLaunch("publication"); actionsOk = true;
-        msg += " Garde ton iPhone connecté : Clave va signer les notes validées.";
+        rememberLaunch("publication"); setActions(true);
+        msg += " Garde ton iPhone connecté : le signer distant va signer les notes validées.";
         for (const s of [60, 120, 180]) setTimeout(() => { loadEtat(); if (!sending) loadQueue(); }, s * 1000);
-      } catch (e) { msg += " Les notes validées partiront au prochain lancement automatique."; }
+      } catch (e) { if (e.status === 403 || e.status === 404) setActions(false); msg += " Les notes validées partiront au prochain lancement automatique."; }
     }
     notify(msg, "ok");
   } catch (e) {
@@ -2234,7 +2237,7 @@ function renderArticles() {
   else if (atab === "ecarte") list.sort((x, y) => y.depuis - x.depuis || y.date - x.date);
   else list.sort((x, y) => y.date - x.date);
   if (atab === "valide" && list.length) box.append(el("div", { class: "alab" }, "En attente de publication"));
-  if (!list.length) box.append(info({ attente: !accountsInOrder().length ? "Aucun flux pour l'instant. Ajoute un dossier et ses flux dans Administration, puis relie Clave dans les Réglages."
+  if (!list.length) box.append(info({ attente: !accountsInOrder().length ? "Aucun flux pour l'instant. Ajoute un dossier et ses flux dans Administration, puis relie ton signer distant dans les Réglages."
     : "Rien à valider. Les nouveaux articles arriveront à la prochaine lecture des flux.",
     valide: "Aucune note en attente de publication.", ecarte: "Aucun article écarté." }[atab]));
   box.append(...list.slice(0, ashown).map(articleCard));
@@ -2342,7 +2345,7 @@ async function connect() {
   $("connect-error").textContent = "";
   cfg.repo = $("in-repo").value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/+$/, "");
   const tok = $("in-token").value.trim();
-  if (tok) cfg.token = tok;
+  if (tok && tok !== cfg.token) { cfg.token = tok; cfg.actions = null; }
   if (!/^[\w.-]+\/[\w.-]+$/.test(cfg.repo)) { $("connect-error").textContent = "Indique le dépôt sous la forme propriétaire/nom."; return; }
   if (!cfg.token) { $("connect-error").textContent = "Colle ton jeton d'accès."; return; }
   $("btn-connect").disabled = true; $("btn-connect").textContent = "Connexion…";

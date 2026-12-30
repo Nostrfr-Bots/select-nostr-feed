@@ -5,7 +5,7 @@ Rien n'est publié sans validation. Le programme lit les flux, applique les filt
 articles retenus dans une liste d'attente. Sur la page web, chaque article est validé (avec ou sans
 modification du texte) ou écarté. Les notes validées sont ensuite publiées automatiquement.
 
-La clé du compte Nostr n'est jamais ici : une application de signature (Clave) la garde et signe à
+La clé du compte Nostr n'est jamais ici : un signer distant la garde et signe à
 distance chaque note validée (NIP-46, « bunker »). GitHub ne connaît que l'adresse de connexion.
 
 Utilisation :
