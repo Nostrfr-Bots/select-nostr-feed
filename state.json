@@ -1,22 +1,21 @@
 {
  "_bunker": {
-  "etat": "silence",
-  "t": 1798590884,
-  "client": "ba2b9a6b8c6da2932717b7a59953bc4b14c63208645b72bc4b6a049a1db7db42",
-  "compte": "453a1924f3bfbb7fece91f57951793d59889b4ae6a33e4ea59f1e3c89a36c60f",
-  "message": "pas de réponse de l'application"
+  "etat": "ok",
+  "t": 1798590994,
+  "client": "3908aadf5021263484c35ea17252c8a03834fe8197e965e94cd4c58a6d87231b",
+  "compte": "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088"
  },
- "_npub": "npub1g5apjf8nh7ahlm8frate29un6kvgnd9wdge7f6je783u3x3kcc8sz0rc7f",
+ "_npub": "npub155x4mkh2petvpnygvfs5hqlmtfpulj5006y4mjpfgtx49w6djzyqjwrxqp",
  "_relais": {
-  "cle": "453a1924f3bfbb7fece91f57951793d59889b4ae6a33e4ea59f1e3c89a36c60f",
+  "cle": "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088",
   "relais": [
-   "wss://relay.nostrmap.net",
    "wss://relay.noeudlibre.fr",
+   "wss://relay.nostrmap.net",
    "wss://nos.lol",
    "wss://relay.ditto.pub"
   ],
-  "date": 1798065147,
-  "vu": 1798574883,
+  "date": 1797619901,
+  "vu": 1798590994,
   "etat": "ok"
  },
  "_dernier_creneau": [
