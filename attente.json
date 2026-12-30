@@ -740,9 +740,11 @@
    "categories": [
     "SciencesEtTechnologies"
    ],
-   "statut": "valide",
-   "depuis": 1798672778,
-   "texte": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres 🦆🤡\n\nhttps://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/\n#nostrfr"
+   "statut": "publie",
+   "depuis": 1798674545,
+   "texte": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres 🦆🤡\n\nhttps://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/\n#nostrfr",
+   "evenement": "4a648970889d0c80eb725f2d06339d293a9005087881a8b268ff89bd80b83583",
+   "client": "Nostur"
   }
  ]
 }

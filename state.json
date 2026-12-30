@@ -1,7 +1,7 @@
 {
  "_bunker": {
   "etat": "ok",
-  "t": 1798672896,
+  "t": 1798674540,
   "client": "3908aadf5021263484c35ea17252c8a03834fe8197e965e94cd4c58a6d87231b",
   "compte": "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088"
  },
@@ -15,7 +15,7 @@
    "wss://relay.ditto.pub"
   ],
   "date": 1797619901,
-  "vu": 1798672896,
+  "vu": 1798674540,
   "etat": "ok"
  },
  "_dernier_creneau": [
@@ -492,7 +492,7 @@
      "max": 0
     },
     "2026-12-31": {
-     "notes": 1,
+     "notes": 2,
      "retenus": 0,
      "exclus": 0,
      "doublons": 0,
@@ -504,7 +504,7 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798672901
+   "derniere": 1798674545
   },
   "https://lincorrect.org/feed/": {
    "jours": {
@@ -781,9 +781,9 @@
   }
  },
  "_envoi": {
-  "t": 1798672901,
+  "t": 1798674545,
   "total": 4,
   "echec": []
  },
- "_derniere_note": 1798672901
+ "_derniere_note": 1798674545
 }
