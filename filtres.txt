@@ -238,7 +238,8 @@ tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
 tvlibertes url: /tvl-vous-souhaite-
 
-
+# --- contribuables ---
+# Exclure
 contribuables categorie: Médias
 contribuables categorie: Action
 contribuables categorie: Face aux Contribuables
@@ -263,4 +264,3 @@ contribuables url: -ouest-france/
 contribuables url: -t-18/
 contribuables url: plateforme-citoyenne-
 contribuables url: dossier-special-gratuit-
-
