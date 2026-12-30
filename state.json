@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498846
+  1498849
  ],
  "_liens": [
+  "https://www.cointribune.com/bitcoin-une-fracture-majeure-pourrait-profiter-aux-altcoins-selon-haseeb-qureshi/",
   "https://www.cointribune.com/bitcoin-kazakhstan-verse-bitcoins-mines-reserve-nationale/",
   "https://www.causeur.fr/et-si-les-etats-unis-attaquaient-cuba-par-lest-quelles-sont-les-options-militaires-pour-donald-trump-340017",
   "https://contrepoints.org/irlande-un-miracle-non-la-liberte-au-pouvoir/",
@@ -40,6 +41,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039373",
    "https://www.cointribune.com/?p=1039304",
    "https://www.cointribune.com/?p=1039279",
    "https://www.cointribune.com/?p=1039319",
@@ -113,6 +115,7 @@
    "https://contrepoints.org/?p=52444"
   ],
   "https://lincorrect.org/feed/": [
+   "https://lincorrect.org/?p=282800",
    "https://lincorrect.org/?p=282709",
    "https://lincorrect.org/?p=282795",
    "https://lincorrect.org/?p=282798",
@@ -239,14 +242,14 @@
     },
     "2026-12-30": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -270,7 +273,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -309,7 +312,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -332,7 +335,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -350,13 +353,13 @@
     "2026-12-30": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -379,7 +382,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -402,7 +405,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -425,7 +428,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -448,7 +451,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -471,7 +474,7 @@
     }
    },
    "lancement": {
-    "t": 1798616173,
+    "t": 1798619374,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

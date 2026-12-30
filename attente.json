@@ -250,6 +250,27 @@
    ],
    "statut": "attente",
    "depuis": 1798616173
+  },
+  {
+   "id": "d129dfa269d36304a534",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : Une fracture majeure pourrait profiter aux altcoins selon Haseeb Qureshi",
+   "lien": "https://www.cointribune.com/bitcoin-une-fracture-majeure-pourrait-profiter-aux-altcoins-selon-haseeb-qureshi/",
+   "date": 1798617600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-Crise-majeure.png",
+    "resume": "La prochaine grande bataille du marché crypto ne se jouera peut-être pas uniquement sur les prix. Elle pourrait opposer les réseaux capables de protéger efficacement leurs utilisateurs contre les…"
+   },
+   "note": "Bitcoin : Une fracture majeure pourrait profiter aux altcoins selon Haseeb Qureshi\n\nhttps://www.cointribune.com/bitcoin-une-fracture-majeure-pourrait-profiter-aux-altcoins-selon-haseeb-qureshi/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Altcoins",
+    "ArticleLong"
+   ],
+   "statut": "attente",
+   "depuis": 1798619374
   }
  ]
 }
