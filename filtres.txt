@@ -237,3 +237,30 @@ tvlibertes url: /soutenez-tv-libertes
 tvlibertes url: zoom-dete-
 tvlibertes url: -vous-souhaite-un-joyeux-noel
 tvlibertes url: /tvl-vous-souhaite-
+
+
+contribuables categorie: Médias
+contribuables categorie: Action
+contribuables categorie: Face aux Contribuables
+contribuables titre: [Le nouveau film de Contribuables Associés]
+contribuables titre: [Micro-trottoir]
+contribuables url: -video/
+contribuables url: /video-
+contribuables url: rencontre-exceptionnelle-avec-
+contribuables url: -de-tous-contribuables-est-
+contribuables url: -petitions-deposees
+contribuables url: -offrez-le-livre-
+contribuables url: salon-du-livre-
+contribuables url: -le-livre-evenement-
+contribuables url: -nouvel-ouvrage-
+contribuables url: -decouvrez-le-nouveau-jeu-
+contribuables url: tous-contribuables-4-fois-par-an
+contribuables url: -retrouvez-la-tribune-
+contribuables url: -sud-radio/
+contribuables url: -le-figaro/
+contribuables url: -les-echos/
+contribuables url: -ouest-france/
+contribuables url: -t-18/
+contribuables url: plateforme-citoyenne-
+contribuables url: dossier-special-gratuit-
+
