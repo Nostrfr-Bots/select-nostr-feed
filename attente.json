@@ -315,8 +315,9 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798625287
+   "statut": "ecarte",
+   "depuis": 1798629530,
+   "motif": "manuel"
   },
   {
    "id": "184038d0e8826acfb0d1",
@@ -335,8 +336,9 @@
     "Articles",
     "Société"
    ],
-   "statut": "attente",
-   "depuis": 1798625287
+   "statut": "ecarte",
+   "depuis": 1798629530,
+   "motif": "manuel"
   },
   {
    "id": "a8a0ad50ec469e158421",
@@ -356,8 +358,9 @@
     "LeParisien",
     "LVMH"
    ],
-   "statut": "attente",
-   "depuis": 1798625287
+   "statut": "ecarte",
+   "depuis": 1798629530,
+   "motif": "manuel"
   }
  ]
 }

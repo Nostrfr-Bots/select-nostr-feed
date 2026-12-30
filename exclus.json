@@ -11,6 +11,14 @@
  ],
  "https://lincorrect.org/feed/": [
   {
+   "t": 1798630075,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "« You Can See Everything » de Nathan Fielder et Lance Oppenheim : le docu choc de la rentrée tient-il ses promesses ?",
+   "lien": "https://lincorrect.org/you-can-see-everything-nathan-fielder-lance-oppenheim-critique/",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798619377,
    "flux": "https://lincorrect.org/feed/",
    "titre": "Le thé chez les Romanov",
@@ -27,6 +35,16 @@
    "lien": "https://www.causeur.fr/espagne-lunion-des-droites-naturellement-340031",
    "motif": "filtre",
    "regle": "causeur categorie: Édition Abonné"
+  }
+ ],
+ "https://www.bvoltaire.fr/feed/": [
+  {
+   "t": 1798630073,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] Cuba : quatorze pays d’Amérique latine soutiennent Donald Trump",
+   "lien": "https://www.bvoltaire.fr/breve-cuba-quatorze-pays-damerique-latine-soutiennent-donald-trump/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
   }
  ]
 }
