@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   20,
-  1498891
+  1498893
  ],
  "_liens": [
   "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
@@ -382,10 +382,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -406,10 +413,17 @@
      "exclus": 5,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -446,10 +460,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -469,10 +490,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -493,10 +521,17 @@
      "exclus": 2,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -516,10 +551,17 @@
      "exclus": 2,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -540,10 +582,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -563,10 +612,17 @@
      "exclus": 3,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -586,18 +642,25 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [
      {
       "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
+      "raison": "erreur : <urlopen error [Errno 110] Connection timed out>"
      }
     ],
     "nouveaux_flux": [],
-    "echecs": 1
+    "echecs": 2
    }
   },
   "https://journalducoin.com/feed/": {
@@ -615,10 +678,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -631,18 +701,19 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
-    "flux_erreur": [
-     {
-      "url": "https://contribuablesassocies.org/feed/",
-      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798672568,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -653,10 +724,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -669,10 +747,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -685,10 +770,17 @@
      "exclus": 0,
      "doublons": 0,
      "max": 0
+    },
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
     }
    },
    "lancement": {
-    "t": 1798670298,
+    "t": 1798672568,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
