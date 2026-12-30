@@ -277,8 +277,6 @@ code { font-size: 13px; background: var(--bg); padding: 1px 5px; border-radius: 
 .abar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .abar select { width: auto; max-width: 60%; font-size: 15px; background-color: var(--card); }
 .art { padding: 12px 14px; }
-.ameta { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--muted); }
-.ameta span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ameta span:last-child { white-space: nowrap; }
 .anote { background: var(--bg); border-radius: 10px; padding: 11px 12px; margin: 10px 0; }
 .anote .txt { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.45; }
 .anote .txt a { color: var(--link); text-decoration: none; } .anote .txt .h { color: var(--accent); }
@@ -330,6 +328,14 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .fcard .sh { min-height: 44px; } .fcard.folded { padding: 14px 0; } .fcard.folded .sh { padding: 0; }
 .sh > .si { display: none; }
 #communs:not(:empty) { border-bottom: 1px solid var(--line); } /* séparation avec les dossiers */
+/* Barre en haut d'un article : dossier, puis flux en léger retrait ; date et heure à droite, centrées */
+.abarre { display: flex; align-items: center; gap: 10px; padding: 9px 12px; margin-bottom: 12px; border-radius: 8px; background: var(--line); }
+.asrc { flex: 1; min-width: 0; color: var(--accent); font-size: 16px; font-weight: 700; line-height: 1.35; }
+.asrc > div { display: flex; align-items: center; gap: 8px; } .asrc > div + div { padding-left: 16px; margin-top: 2px; }
+.asrc span { min-width: 0; overflow-wrap: anywhere; } .asrc svg { width: 18px; height: 18px; flex: none; }
+.adate { flex: none; font-size: 14px; color: var(--text); text-align: right; white-space: nowrap; }
+.art > :not(.abarre) { margin-left: 12px; margin-right: 12px; } /* note, état et boutons en retrait sous la barre */
+@media (max-width: 350px) { .art > .abtns { margin-left: 0; margin-right: 0; gap: 6px; } }
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
@@ -357,7 +363,6 @@ label { font-size: 15px; font-weight: 600; color: var(--text); margin-top: 16px;
 /* une note : provenance en petit, puis le texte tel qu'il sera publié ; l'aperçu du lien est posé sur un fond */
 .abar { margin: 8px 0 0; } .abar select { font-size: 16px; background-color: transparent; border-color: transparent; padding-right: 30px; background-position: right 2px center; font-weight: 600; }
 .art { padding: 16px 0 18px; } .art + .art { border-top: 1px solid var(--line); }
-.ameta { font-size: 14px; }
 .anote { background: none; border-radius: 0; padding: 0; margin: 10px 0 0; }
 .anote .txt { font-size: 17px; line-height: 1.5; } .anote .txt .h { color: var(--accent); }
 .lcard { border: none; border-radius: 8px; background: var(--card); margin: 8px 0 4px; }
@@ -2221,7 +2226,8 @@ function articleCard(a) {
   else [state, buttons] = [["bad", MOTIFS_ECART[a.motif] || "Écartée"], back("Remettre à valider")];
   const out = c ? c.action === "ecarter" : a.statut === "ecarte";
   return el("div", { class: "card art" + (out ? " out" : ""), "data-id": a.id },
-    el("div", { class: "ameta" }, el("span", {}, [groupOf(a), fluxOf(a)].filter(Boolean).join(" · ")), el("span", {}, when(a.date))),
+    el("div", { class: "abarre" }, el("div", { class: "asrc" }, groupOf(a) ? el("div", {}, sectionIcon("dossier"), el("span", {}, groupOf(a))) : null,
+      el("div", {}, sectionIcon("rss"), el("span", {}, fluxOf(a)))), el("div", { class: "adate" }, when(a.date))),
     el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
     link && !text.includes(a.lien) ? el("div", {}, el("a", { class: "alink", href: link, target: "_blank", rel: "noopener noreferrer" }, "Lire l'article sur " + (siteOf(link) || "le site"))) : null,
     state || text !== a.note ? el("div", { class: "astate" }, state ? el("span", { class: "badge " + state[0] }, state[1]) : null, text !== a.note ? el("span", { class: "badge neutral" }, "texte modifié") : null) : null,
