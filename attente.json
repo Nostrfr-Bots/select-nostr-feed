@@ -506,6 +506,47 @@
    ],
    "statut": "attente",
    "depuis": 1798644576
+  },
+  {
+   "id": "0f46fac30442f4c0a5b9",
+   "nom": "bvoltaire",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Parrainages présidentiels : les maires pris au piège de la transparence",
+   "lien": "https://www.bvoltaire.fr/parrainages-presidentiels-les-maires-pris-au-piege-de-la-transparence/",
+   "date": 1798644621,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/ijt0tjezlbmz64gcho9spevmpm8l3dn5p5smuywdc5m-mxxbse0hn21w68uxrlhfgfnxu8xmvkehvm-w9kkggif4nj9js8g5zuu1sffm-lcs-xnrt3zcqyc4xtlsjb8kbqqcsh-wmx296wc1y-1vxkuqdp-ryqtxa2vpw0ujgjlejktnfeflv9yckt2oacvq-616x447.jpeg",
+    "resume": "Depuis 2016, les signatures sont publiées au fil de l’eau dans une transparence qui expose les maires aux pressions."
+   },
+   "note": "Parrainages présidentiels : les maires pris au piège de la transparence\n\nhttps://www.bvoltaire.fr/parrainages-presidentiels-les-maires-pris-au-piege-de-la-transparence/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798647655
+  },
+  {
+   "id": "3c2463073d5f0b3594d6",
+   "nom": "causeur",
+   "dossier": "medias-de-droite",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Bon sens ne saurait mentir",
+   "lien": "https://www.causeur.fr/bon-sens-ne-saurait-mentir-2-340052",
+   "date": 1798646280,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2026/12/Peron-du-Palais-de-lElysee-2.jpg",
+    "resume": "Les candidats à l’Élysée, faute d’arguments politiques déterminants, en appellent tous au légendaire « bon sens » des Français… Un bon sens qui échappe souvent aux politiques. La trêve des confiseurs…"
+   },
+   "note": "Bon sens ne saurait mentir\n\nhttps://www.causeur.fr/bon-sens-ne-saurait-mentir-2-340052\n#nostrfr",
+   "categories": [
+    "Politique",
+    "DavidLisnard",
+    "EdouardPhilippe"
+   ],
+   "statut": "attente",
+   "depuis": 1798647655
   }
  ]
 }
