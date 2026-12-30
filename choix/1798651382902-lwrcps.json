@@ -1,0 +1,25 @@
+{
+ "t": 1798651382,
+ "choix": [
+  {
+   "id": "bd17f07ad15368ca8ce4",
+   "action": "ecarter"
+  },
+  {
+   "id": "7d56cd2ab54a03bd1c8f",
+   "action": "ecarter"
+  },
+  {
+   "id": "a9f70058a982d703d62f",
+   "action": "valider"
+  },
+  {
+   "id": "0f46fac30442f4c0a5b9",
+   "action": "valider"
+  },
+  {
+   "id": "3c2463073d5f0b3594d6",
+   "action": "valider"
+  }
+ ]
+}
