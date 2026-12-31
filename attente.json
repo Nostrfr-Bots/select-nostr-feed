@@ -1289,6 +1289,47 @@
    ],
    "statut": "attente",
    "depuis": 1798742621
+  },
+  {
+   "id": "56dd29ba87f9cb39a7e0",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Vœux de BV pour 2027 : s’il vous reste un peu de patience…",
+   "lien": "https://www.bvoltaire.fr/voeux-de-bv-pour-2027-sil-vous-reste-un-peu-de-patience/",
+   "date": 1798743715,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/myriam-zilles-l3fwt4qmet0-unsplash-616x411.jpg",
+    "resume": "Les Français ayant été bien patients dix ans durant, on peut se dire qu’un bel avenir les attend pour 2027."
+   },
+   "note": "Vœux de BV pour 2027 : s’il vous reste un peu de patience…\n\nhttps://www.bvoltaire.fr/voeux-de-bv-pour-2027-sil-vous-reste-un-peu-de-patience/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "EVENEMENTDUJOUR"
+   ],
+   "statut": "attente",
+   "depuis": 1798745206
+  },
+  {
+   "id": "eac5cdc6f58b0a6285e9",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Ethereum durcit ses règles : 8366 validateurs risquent de voir leurs ETH bloqués !",
+   "lien": "https://www.cointribune.com/ethereum-durcit-ses-regles-8366-validateurs-risquent-de-voir-leurs-eth-bloques/",
+   "date": 1798743600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Ethereum-Staking-Migration.png",
+    "resume": "Ethereum s’apprête à tourner une page importante de son histoire. Avec la mise à niveau Hegotá, prévue en 2027, le réseau entend fermer progressivement la porte à une ancienne méthode de gestion des…"
+   },
+   "note": "Ethereum durcit ses règles : 8366 validateurs risquent de voir leurs ETH bloqués !\n\nhttps://www.cointribune.com/ethereum-durcit-ses-regles-8366-validateurs-risquent-de-voir-leurs-eth-bloques/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "Blockchain"
+   ],
+   "statut": "attente",
+   "depuis": 1798745206
   }
  ]
 }
