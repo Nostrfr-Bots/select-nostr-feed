@@ -1,6 +1,14 @@
 {
  "https://tvl.fr/feed": [
   {
+   "t": 1798734879,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Trump/Iran : un dernier coup pour la route - JT du jeudi 31 décembre 2026",
+   "lien": "https://tvl.fr/trump-iran-un-dernier-coup-pour-la-route-jt-du-jeudi-31-decembre-2026",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798703305,
    "flux": "https://tvl.fr/feed",
    "titre": "Combien de fois avez-vous regardé TV Libertés cette année ?",
@@ -68,6 +76,14 @@
   }
  ],
  "https://www.causeur.fr/feed": [
+  {
+   "t": 1798734878,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Lisztomanias de Châteauroux",
+   "lien": "https://www.causeur.fr/lisztomanias-de-chateauroux-340102",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
   {
    "t": 1798712446,
    "flux": "https://www.causeur.fr/feed",
@@ -141,6 +157,16 @@
    "lien": "https://www.bvoltaire.fr/breve-cuba-quatorze-pays-damerique-latine-soutiennent-donald-trump/",
    "motif": "filtre",
    "regle": "bvoltaire categorie: Brèves"
+  }
+ ],
+ "https://next.ink/feed/free/": [
+  {
+   "t": 1798734898,
+   "flux": "https://next.ink/feed/free/",
+   "titre": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
+   "lien": "https://next.ink/276099/toute-lequipe-de-next-vous-souhaite-une-excellente-annee-2027/",
+   "motif": "filtre",
+   "regle": "next url: next-vous-souhaite"
   }
  ]
 }

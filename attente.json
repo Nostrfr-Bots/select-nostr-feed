@@ -1204,6 +1204,27 @@
    ],
    "statut": "attente",
    "depuis": 1798732450
+  },
+  {
+   "id": "6e6ad96be20325286bc5",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Malgré l’interdiction de Trump, les paris sur la guerre prospèrent sur Polymarket",
+   "lien": "https://www.cointribune.com/malgre-linterdiction-de-trump-les-paris-sur-la-guerre-prosperent-sur-polymarket/",
+   "date": 1798732800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/image-trump-paris-guerre-cointribune.png",
+    "resume": "Trump signe le DEATH BETS Act : les paris sur la guerre et la mort sont interdits sur les marchés de prédiction réglementés. L'offshore échappe à la loi. L’article Malgré l’interdiction de Trump, les…"
+   },
+   "note": "Malgré l’interdiction de Trump, les paris sur la guerre prospèrent sur Polymarket\n\nhttps://www.cointribune.com/malgre-linterdiction-de-trump-les-paris-sur-la-guerre-prosperent-sur-polymarket/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "CmcRSS"
+   ],
+   "statut": "attente",
+   "depuis": 1798734874
   }
  ]
 }
