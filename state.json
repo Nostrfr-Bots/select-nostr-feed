@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1498933
+  1498934
  ],
  "_liens": [
+  "https://www.causeur.fr/justice-du-bon-usage-du-pire-340088",
+  "https://www.bvoltaire.fr/point-de-vue-quand-lindignation-diplomatique-risque-doublier-la-voix-des-cubains/",
   "https://www.cointribune.com/crypto-vitalik-buterin-propose-des-wallets-ethereum-resistants-au-quantique/",
   "https://www.ojim.fr/10-9-8-7/",
   "https://www.ojim.fr/cyril-hanouna-en-tete-du-sondage-des-personnalites-tv-preferees-le-public-tranche-cnews-progresse/",
@@ -104,6 +106,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941158",
    "https://www.bvoltaire.fr/?p=941204",
    "https://www.bvoltaire.fr/?p=941182",
    "https://www.bvoltaire.fr/?p=940570",
@@ -199,6 +202,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340088",
    "https://www.causeur.fr/?p=340068",
    "https://www.causeur.fr/?p=340056",
    "https://www.causeur.fr/?p=340052",
@@ -413,6 +417,58 @@
    "https://siecledigital.fr/?p=441624",
    "https://siecledigital.fr/?p=441628",
    "https://siecledigital.fr/?p=441384"
+  ],
+  "https://next.ink/feed/free/": [
+   "https://next.ink/?p=276421",
+   "https://next.ink/?p=276382",
+   "https://next.ink/?p=276308",
+   "https://next.ink/?p=276350",
+   "https://next.ink/?post_type=brief_article&p=276352",
+   "https://next.ink/?p=276200",
+   "https://next.ink/?p=276189",
+   "https://next.ink/?p=276213",
+   "https://next.ink/?post_type=brief_article&p=276059",
+   "https://next.ink/?post_type=brief_article&p=276177",
+   "https://next.ink/?p=276084",
+   "https://next.ink/?p=276049",
+   "https://next.ink/?p=275993",
+   "https://next.ink/?p=276022",
+   "https://next.ink/?post_type=brief_article&p=275991",
+   "https://next.ink/?p=275938",
+   "https://next.ink/?post_type=brief_article&p=275947",
+   "https://next.ink/?p=275885",
+   "https://next.ink/?p=275892",
+   "https://next.ink/?p=275873",
+   "https://next.ink/?p=275768",
+   "https://next.ink/?p=275863",
+   "https://next.ink/?p=275867",
+   "https://next.ink/?post_type=brief_article&p=275865",
+   "https://next.ink/?post_type=brief_article&p=275824",
+   "https://next.ink/?p=275800",
+   "https://next.ink/?p=275753",
+   "https://next.ink/?p=275699",
+   "https://next.ink/?post_type=brief_article&p=275719",
+   "https://next.ink/?p=275689",
+   "https://next.ink/?post_type=brief_article&p=275688",
+   "https://next.ink/?p=275663",
+   "https://next.ink/?p=275665",
+   "https://next.ink/?p=274046",
+   "https://next.ink/?p=275626",
+   "https://next.ink/?p=275647",
+   "https://next.ink/?p=275629",
+   "https://next.ink/?p=275476",
+   "https://next.ink/?post_type=brief_article&p=275479",
+   "https://next.ink/?p=275453",
+   "https://next.ink/?p=275365",
+   "https://next.ink/?post_type=brief_article&p=275359",
+   "https://next.ink/?post_type=brief_article&p=275295",
+   "https://next.ink/?p=275292",
+   "https://next.ink/?post_type=brief_article&p=275287",
+   "https://next.ink/?post_type=brief_article&p=275274",
+   "https://next.ink/?post_type=brief_article&p=275265",
+   "https://next.ink/?p=275256",
+   "https://next.ink/?p=275123",
+   "https://next.ink/?p=275214"
   ]
  },
  "_activite": {
@@ -441,7 +497,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -465,14 +521,14 @@
     },
     "2026-12-31": {
      "notes": 1,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -519,7 +575,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -549,7 +605,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -580,7 +636,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -603,14 +659,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -641,7 +697,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -671,7 +727,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -701,7 +757,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -731,7 +787,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -754,7 +810,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -777,7 +833,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -800,7 +856,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -823,7 +879,7 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -839,9 +895,30 @@
     }
    },
    "lancement": {
-    "t": 1798720030,
+    "t": 1798721948,
     "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://next.ink/feed/free/": {
+   "jours": {
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798721948,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://next.ink/feed/free/",
+      "articles": 50
+     }
+    ]
    }
   }
  },

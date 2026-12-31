@@ -983,6 +983,45 @@
    ],
    "statut": "attente",
    "depuis": 1798720030
+  },
+  {
+   "id": "efc9e5d5bd38426f517b",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] Quand l’indignation diplomatique risque d’oublier la voix des Cubains",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-quand-lindignation-diplomatique-risque-doublier-la-voix-des-cubains/",
+   "date": 1798721127,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/afp-20261229-roberts-notitle261228-np2ip-v1-highres-cubanamericansgatherinlittl-616x411.jpg",
+    "resume": "Derrière Trump se tient Marco Rubio et des millions de Cubains suppliant qu’on mette fin au cauchemar castriste."
+   },
+   "note": "[POINT DE VUE] Quand l’indignation diplomatique risque d’oublier la voix des Cubains\n\nhttps://www.bvoltaire.fr/point-de-vue-quand-lindignation-diplomatique-risque-doublier-la-voix-des-cubains/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "International"
+   ],
+   "statut": "attente",
+   "depuis": 1798721948
+  },
+  {
+   "id": "0a78488c1c6d71ebd553",
+   "nom": "causeur",
+   "dossier": "politique-economie",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Justice : du bon usage du pire…",
+   "lien": "https://www.causeur.fr/justice-du-bon-usage-du-pire-340088",
+   "date": 1798721880,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2026/12/prison-de-Conde-sur-Sarthe-2-e1798719445197.jpg",
+    "resume": "Libéré pour un délai dépassé de deux jours, le narcotrafiquant Mouez Kattoursi s’est évaporé. Une inspection de plus n’y changera rien : il faut élargir la responsabilité des magistrats et sortir du…"
+   },
+   "note": "Justice : du bon usage du pire…\n\nhttps://www.causeur.fr/justice-du-bon-usage-du-pire-340088\n#nostrfr",
+   "categories": [
+    "Société"
+   ],
+   "statut": "attente",
+   "depuis": 1798721948
   }
  ]
 }
