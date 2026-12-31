@@ -5,9 +5,6 @@
 # categories=non : pas de hashtags tirés des catégories de l'article.
 # dossier=theme : dossier du flux (voir dossiers.txt).
 
-https://www.cointribune.com/feed/ cointribune categories=non dossier=cryptos
-https://journalducoin.com/feed/ journalducoin categories=non dossier=cryptos
-
 https://www.bvoltaire.fr/feed/ bvoltaire categories=non dossier=politique-economie
 https://www.ojim.fr/feed/ ojim categories=non dossier=politique-economie
 https://contrepoints.org/feed/ contrepoints categories=non dossier=politique-economie
@@ -20,6 +17,9 @@ https://contribuablesassocies.org/feed/ contribuables categories=non dossier=pol
 https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categories=non dossier=politique-economie
 https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=politique-economie
 https://h16free.com/feed hashtable categories=non dossier=politique-economie
+
+https://www.cointribune.com/feed/ cointribune categories=non dossier=cryptos
+https://journalducoin.com/feed/ journalducoin categories=non dossier=cryptos
 
 https://siecledigital.fr/feed/ siecledigital categories=non dossier=tech-numerique
 https://next.ink/feed/free/ next categories=non dossier=tech-numerique

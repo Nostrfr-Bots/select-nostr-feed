@@ -288,15 +288,17 @@ hashtable url: -message-de-service
 hashtable url: -manuel-de-survie-solide
 hashtable url: assemblee-sortie-de-banque
 
+# ========== DOSSIER tech-numerique ==========
 
-
+# --- next ---
+# Exclure
 next categorie: Flock
-next url: /lidd-
-next url: /flockerie
 next titre: Summer Games
-next url: next-vous-souhaite
 next titre: [Récap]
 next titre: [Rediffusion]
+next url: /lidd-
+next url: /flockerie
+next url: next-vous-souhaite
 next url: /test-chargeurs-
 next url: /test-trois-chargeurs-
 next url: /nextpresso-test-

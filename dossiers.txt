@@ -1,6 +1,7 @@
 # select-nostr-feed : dossiers de flux par thème (géré par la page).
 #   nom #hashtags pause   -> hashtags ajoutés à tous ses flux ; pause : flux non lus
 
-cryptos #nostrfr
 politique-economie #nostrfr
+finances #nostrfr
+cryptos #nostrfr
 tech-numerique #nostrfr
