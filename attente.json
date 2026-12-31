@@ -1225,6 +1225,27 @@
    ],
    "statut": "attente",
    "depuis": 1798734874
+  },
+  {
+   "id": "03a51c04b1e6bfb3e18e",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin remonte, mais où sont passés les utilisateurs ?",
+   "lien": "https://www.cointribune.com/bitcoin-remonte-mais-ou-sont-passes-les-utilisateurs/",
+   "date": 1798736400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/bitcoin-adresses-actives-plus-bas-2019.png",
+    "resume": "Bitcoin repasse les 50 000 $ à Noël, mais son réseau envoie un signal contradictoire. Les adresses actives chutent à leur plus bas niveau depuis janvier 2019, tandis que les transactions quotidiennes…"
+   },
+   "note": "Bitcoin remonte, mais où sont passés les utilisateurs ?\n\nhttps://www.cointribune.com/bitcoin-remonte-mais-ou-sont-passes-les-utilisateurs/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Address",
+    "ArticleLong"
+   ],
+   "statut": "attente",
+   "depuis": 1798737664
   }
  ]
 }
