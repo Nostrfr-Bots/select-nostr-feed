@@ -1165,6 +1165,45 @@
    ],
    "statut": "attente",
    "depuis": 1798729918
+  },
+  {
+   "id": "055bf1a0ab821adfac62",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Nucléaire : Macron promet, Bruxelles impose ses conditions",
+   "lien": "https://www.bvoltaire.fr/nucleaire-macron-promet-bruxelles-impose-ses-conditions/",
+   "date": 1798730124,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2024/01/Electricite-616x352.png",
+    "resume": "La relance des EPR2 se négocie avec Bruxelles, dont les exigences pourraient brider les ambitions nucléaires françaises."
+   },
+   "note": "Nucléaire : Macron promet, Bruxelles impose ses conditions\n\nhttps://www.bvoltaire.fr/nucleaire-macron-promet-bruxelles-impose-ses-conditions/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Energie"
+   ],
+   "statut": "attente",
+   "depuis": 1798732450
+  },
+  {
+   "id": "89144097999781d41ee2",
+   "nom": "next",
+   "dossier": "tech-numerique",
+   "flux": "https://next.ink/feed/free/",
+   "titre": "Les États-Unis interdisent les paris sur la guerre et la mort",
+   "lien": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
+   "date": 1798731892,
+   "apercu": {
+    "image": "https://next.ink/wp-content/uploads/2026/09/Pacman.webp",
+    "resume": "Il est désormais interdit aux marchés prédictifs américains de proposer des paris sur la guerre, le terrorisme ou la mort d’un individu. Une nouvelle loi dont Kalshi s’est empressé de tirer parti…"
+   },
+   "note": "Les États-Unis interdisent les paris sur la guerre et la mort\n\nhttps://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/\n#nostrfr",
+   "categories": [
+    "Économie"
+   ],
+   "statut": "attente",
+   "depuis": 1798732450
   }
  ]
 }

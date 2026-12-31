@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1498941
+  1498943
  ],
  "_liens": [
+  "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
+  "https://www.bvoltaire.fr/nucleaire-macron-promet-bruxelles-impose-ses-conditions/",
   "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
   "https://next.ink/276164/les-tops-2026-de-next/",
   "https://www.bvoltaire.fr/mathilde-lemperesse-une-heritiere-depossedee-du-trone-dangleterre/",
@@ -114,6 +116,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941224",
    "https://www.bvoltaire.fr/?p=941222",
    "https://www.bvoltaire.fr/?p=941214",
    "https://www.bvoltaire.fr/?p=941158",
@@ -430,6 +433,7 @@
    "https://siecledigital.fr/?p=441384"
   ],
   "https://next.ink/feed/free/": [
+   "https://next.ink/?p=276487",
    "https://next.ink/?p=276471",
    "https://next.ink/?p=276164",
    "https://next.ink/?p=276406",
@@ -523,7 +527,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -547,14 +551,14 @@
     },
     "2026-12-31": {
      "notes": 1,
-     "retenus": 6,
+     "retenus": 7,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -601,7 +605,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -631,7 +635,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -662,7 +666,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -692,7 +696,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -723,7 +727,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -753,7 +757,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -783,7 +787,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -813,7 +817,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -836,7 +840,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -859,7 +863,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -882,7 +886,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -905,7 +909,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -921,7 +925,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -930,14 +934,14 @@
    "jours": {
     "2026-12-31": {
      "notes": 0,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -953,7 +957,7 @@
     }
    },
    "lancement": {
-    "t": 1798729918,
+    "t": 1798732450,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
