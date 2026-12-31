@@ -168,5 +168,15 @@
    "motif": "filtre",
    "regle": "next url: next-vous-souhaite"
   }
+ ],
+ "https://contrepoints.org/feed/": [
+  {
+   "t": 1798751861,
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Merci, et bonne année 2027 ! L’année où la France pourra choisir la liberté ?",
+   "lien": "https://contrepoints.org/merci-et-bonne-annee-2027-lannee-ou-la-france-pourra-choisir-la-liberte/",
+   "motif": "filtre",
+   "regle": "contrepoints categorie: Annonces de la rédaction"
+  }
  ]
 }

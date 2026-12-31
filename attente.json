@@ -1359,6 +1359,64 @@
    ],
    "statut": "attente",
    "depuis": 1798747417
+  },
+  {
+   "id": "d976fb7c85f23c3b63a5",
+   "nom": "contrepoints",
+   "dossier": "politique-economie",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Afghanes : les oubliées du féminisme",
+   "lien": "https://contrepoints.org/afghanes-les-oubliees-du-feminisme/",
+   "date": 1798750935,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Afghanes-_-les-oubliees-du-feminisme.jpg",
+    "resume": "En août 2021, les talibans reprenaient Kaboul et imposaient une interprétation stricte de la charia. Cinq ans plus tard, dans un pays où l’on se distrait avec des exécutions publiques, les femmes…"
+   },
+   "note": "Afghanes : les oubliées du féminisme\n\nhttps://contrepoints.org/afghanes-les-oubliees-du-feminisme/\n#nostrfr",
+   "categories": [
+    "NonClassé"
+   ],
+   "statut": "attente",
+   "depuis": 1798751858
+  },
+  {
+   "id": "01c9d8d3050628599c13",
+   "nom": "contrepoints",
+   "dossier": "politique-economie",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Les entreprises familiales permettent de protéger l’emploi",
+   "lien": "https://contrepoints.org/les-entreprises-familiales-permettent-de-proteger-lemploi/",
+   "date": 1798750987,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Les-entreprises-familiales-permettent-de-proteger-lemploi.jpg",
+    "resume": "Les entreprises familiales sont indispensables à l’économie et à la société. Parmi les nombreux bienfaits qu’elles offrent, celui de sous-licencier n’est pas le moindre alors que le chômage est en…"
+   },
+   "note": "Les entreprises familiales permettent de protéger l’emploi\n\nhttps://contrepoints.org/les-entreprises-familiales-permettent-de-proteger-lemploi/\n#nostrfr",
+   "categories": [
+    "EntrepriseEtManagement"
+   ],
+   "statut": "attente",
+   "depuis": 1798751858
+  },
+  {
+   "id": "36b8593a8448018fec6b",
+   "nom": "contrepoints",
+   "dossier": "politique-economie",
+   "flux": "https://contrepoints.org/feed/",
+   "titre": "Présidentielle 2027 : le modèle social français s’est déjà effondré",
+   "lien": "https://contrepoints.org/presidentielle-2027-le-modele-social-francais-sest-deja-effondre/",
+   "date": 1798751030,
+   "apercu": {
+    "image": "https://contrepoints.org/wp-content/uploads/Presidentielle-2027-_-le-modele-social-francais-sest-deja-effondre.jpg",
+    "resume": "La catastrophe est déjà arrivée. David Lisnard en tire les conséquences. David Lisnard a fait irruption dans une campagne présidentielle où tout semblait joué d’avance. Pratiquement inconnu il y a un…"
+   },
+   "note": "Présidentielle 2027 : le modèle social français s’est déjà effondré\n\nhttps://contrepoints.org/presidentielle-2027-le-modele-social-francais-sest-deja-effondre/\n#nostrfr",
+   "categories": [
+    "NonClassé",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798751858
   }
  ]
 }

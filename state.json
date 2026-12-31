@@ -20,9 +20,12 @@
  },
  "_dernier_creneau": [
   20,
-  1498957
+  1498959
  ],
  "_liens": [
+  "https://contrepoints.org/presidentielle-2027-le-modele-social-francais-sest-deja-effondre/",
+  "https://contrepoints.org/les-entreprises-familiales-permettent-de-proteger-lemploi/",
+  "https://contrepoints.org/afghanes-les-oubliees-du-feminisme/",
   "https://www.cointribune.com/bitcoin-les-paris-sur-le-passage-au-post-quantique-en-juin-2027-explosent/",
   "https://www.cointribune.com/ethereum-durcit-ses-regles-8366-validateurs-risquent-de-voir-leurs-eth-bloques/",
   "https://www.bvoltaire.fr/voeux-de-bv-pour-2027-sil-vous-reste-un-peu-de-patience/",
@@ -193,6 +196,10 @@
    "https://www.ojim.fr/?p=98524"
   ],
   "https://contrepoints.org/feed/": [
+   "https://contrepoints.org/?p=52543",
+   "https://contrepoints.org/?p=52540",
+   "https://contrepoints.org/?p=52519",
+   "https://contrepoints.org/?p=52544",
    "https://contrepoints.org/?p=52515",
    "https://contrepoints.org/?p=52521",
    "https://contrepoints.org/?p=52525",
@@ -544,7 +551,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -575,7 +582,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -622,7 +629,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -645,14 +652,14 @@
     },
     "2026-12-31": {
      "notes": 2,
-     "retenus": 0,
-     "exclus": 0,
+     "retenus": 3,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -683,7 +690,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -713,7 +720,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -744,7 +751,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -774,7 +781,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -804,7 +811,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -834,7 +841,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -857,7 +864,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -880,7 +887,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -903,7 +910,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -926,7 +933,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -942,7 +949,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -958,7 +965,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -975,7 +982,7 @@
     }
    },
    "lancement": {
-    "t": 1798749528,
+    "t": 1798751858,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
