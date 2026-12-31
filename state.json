@@ -20,9 +20,12 @@
  },
  "_dernier_creneau": [
   20,
-  1498939
+  1498941
  ],
  "_liens": [
+  "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
+  "https://next.ink/276164/les-tops-2026-de-next/",
+  "https://www.bvoltaire.fr/mathilde-lemperesse-une-heritiere-depossedee-du-trone-dangleterre/",
   "https://www.cointribune.com/memecoins-qui-a-gagne-de-largent-en-2026-pas-ceux-qui-ont-achete/",
   "https://tvl.fr/derriere-le-decor-le-bestofe-2026-des-medias",
   "https://www.bvoltaire.fr/quand-la-dictature-cubaine-remercie-la-mairie-de-paris/",
@@ -111,6 +114,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941222",
    "https://www.bvoltaire.fr/?p=941214",
    "https://www.bvoltaire.fr/?p=941158",
    "https://www.bvoltaire.fr/?p=941204",
@@ -426,6 +430,8 @@
    "https://siecledigital.fr/?p=441384"
   ],
   "https://next.ink/feed/free/": [
+   "https://next.ink/?p=276471",
+   "https://next.ink/?p=276164",
    "https://next.ink/?p=276406",
    "https://next.ink/?p=276421",
    "https://next.ink/?p=276382",
@@ -517,7 +523,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -541,14 +547,14 @@
     },
     "2026-12-31": {
      "notes": 1,
-     "retenus": 5,
+     "retenus": 6,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -595,7 +601,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -625,7 +631,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -656,7 +662,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -686,7 +692,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -717,7 +723,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -747,7 +753,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -777,7 +783,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -807,7 +813,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -830,7 +836,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -853,7 +859,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -876,7 +882,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -899,7 +905,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -915,7 +921,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -924,14 +930,14 @@
    "jours": {
     "2026-12-31": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -947,7 +953,7 @@
     }
    },
    "lancement": {
-    "t": 1798727068,
+    "t": 1798729918,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
