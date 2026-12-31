@@ -1205,9 +1205,11 @@
    "categories": [
     "Économie"
    ],
-   "statut": "valide",
-   "depuis": 1798746535,
-   "texte": "Donald Trump a signé une loi, adoptée à l’unanimité par le Congrès, interdisant aux marchés prédictifs les paris sur la guerre, le terrorisme et la mort d’individus.\n\nhttps://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/\n#nostrfr"
+   "statut": "publie",
+   "depuis": 1798746569,
+   "texte": "Donald Trump a signé une loi, adoptée à l’unanimité par le Congrès, interdisant aux marchés prédictifs les paris sur la guerre, le terrorisme et la mort d’individus.\n\nhttps://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/\n#nostrfr",
+   "evenement": "5aca0e6e2e06dc320632209bc04c1cb7f733dde2d4b2dd55c2509e6175e9e8d1",
+   "client": "Nostur"
   },
   {
    "id": "6e6ad96be20325286bc5",
