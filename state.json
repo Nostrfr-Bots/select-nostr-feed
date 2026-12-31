@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498949
+  1498952
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/xavier-bertrand-leternel-candidat-en-embuscade/",
   "https://www.bvoltaire.fr/point-de-vue-derniers-voeux-demmanuel-macron-le-cauchemar-du-perron/",
   "https://www.cointribune.com/bitcoin-remonte-mais-ou-sont-passes-les-utilisateurs/",
   "https://www.cointribune.com/malgre-linterdiction-de-trump-les-paris-sur-la-guerre-prosperent-sur-polymarket/",
@@ -121,6 +122,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941287",
    "https://www.bvoltaire.fr/?p=941258",
    "https://www.bvoltaire.fr/?p=941224",
    "https://www.bvoltaire.fr/?p=941222",
@@ -536,7 +538,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -560,14 +562,14 @@
     },
     "2026-12-31": {
      "notes": 1,
-     "retenus": 8,
+     "retenus": 9,
      "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -614,7 +616,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -644,7 +646,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -675,7 +677,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -705,7 +707,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -736,7 +738,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -766,7 +768,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -796,9 +798,15 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798742621,
+    "flux_erreur": [
+     {
+      "url": "https://institutdeslibertes.org/feed/",
+      "raison": "réponse HTTP 415"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://journalducoin.com/feed/": {
@@ -826,7 +834,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -849,9 +857,15 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798742621,
+    "flux_erreur": [
+     {
+      "url": "https://contribuablesassocies.org/feed/",
+      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -872,7 +886,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -895,7 +909,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -918,7 +932,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -934,7 +948,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -950,7 +964,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -966,7 +980,7 @@
     }
    },
    "lancement": {
-    "t": 1798739983,
+    "t": 1798742621,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

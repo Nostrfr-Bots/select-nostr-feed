@@ -1269,6 +1269,26 @@
    ],
    "statut": "attente",
    "depuis": 1798739983
+  },
+  {
+   "id": "70a98d0a44587c559c46",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Xavier Bertrand, l’éternel candidat en embuscade",
+   "lien": "https://www.bvoltaire.fr/xavier-bertrand-leternel-candidat-en-embuscade/",
+   "date": 1798740946,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/afp-20261117-hl-dperron-3391939-v1-highres-francechristianentrepreneurspoliticp-616x411.jpg",
+    "resume": "Tel gavroche sur sa barricade, Xavier Bertrand pense parfois à la France ; mais surtout au destin qui est le sien."
+   },
+   "note": "Xavier Bertrand, l’éternel candidat en embuscade\n\nhttps://www.bvoltaire.fr/xavier-bertrand-leternel-candidat-en-embuscade/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798742621
   }
  ]
 }
