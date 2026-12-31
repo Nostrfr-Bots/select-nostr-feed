@@ -1336,6 +1336,27 @@
    "statut": "ecarte",
    "depuis": 1798746615,
    "motif": "manuel"
+  },
+  {
+   "id": "32b685479abf7b1755b3",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : Les paris sur le passage au post-quantique en juin 2027 explosent",
+   "lien": "https://www.cointribune.com/bitcoin-les-paris-sur-le-passage-au-post-quantique-en-juin-2027-explosent/",
+   "date": 1798747200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-post-quantique-2027.jpg",
+    "resume": "Imaginez un coffre-fort mondial que tout le monde veut rendre encore plus solide avant même que la moindre menace n’arrive. C’est exactement l’ambiance autour du Bitcoin, où les paris sur une mise à…"
+   },
+   "note": "Bitcoin : Les paris sur le passage au post-quantique en juin 2027 explosent\n\nhttps://www.cointribune.com/bitcoin-les-paris-sur-le-passage-au-post-quantique-en-juin-2027-explosent/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798747417
   }
  ]
 }
