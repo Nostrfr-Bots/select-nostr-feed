@@ -22,3 +22,4 @@ https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=no
 https://h16free.com/feed hashtable categories=non dossier=politique-economie
 
 https://siecledigital.fr/feed/ siecledigital categories=non dossier=tech-numerique
+https://next.ink/feed/free/ next categories=non dossier=tech-numerique
