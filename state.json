@@ -20,9 +20,12 @@
  },
  "_dernier_creneau": [
   20,
-  1498921
+  1498924
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-vertigineuse-trajectoire-des-deficits-2-3/",
+  "https://www.bvoltaire.fr/cartes-de-voeux-la-lente-disparition-dune-belle-tradition/",
+  "https://www.cointribune.com/bittensor-perd-39-millions-stoppe-son-reseau-et-promet-de-rembourser/",
   "https://www.cointribune.com/bitcoin-face-au-quantique-la-querelle-des-developpeurs-touche-a-sa-fin/",
   "https://www.cointribune.com/le-bitcoin-peut-il-tomber-a-zero-la-reponse-de-james-thorne/",
   "https://www.causeur.fr/le-bresil-intensifie-ses-efforts-de-lutte-contre-le-terrorisme-340056",
@@ -66,6 +69,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039532",
    "https://www.cointribune.com/?p=1039508",
    "https://www.cointribune.com/?p=1039479",
    "https://www.cointribune.com/?p=1039466",
@@ -93,6 +97,8 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=940570",
+   "https://www.bvoltaire.fr/?p=939557",
    "https://www.bvoltaire.fr/?p=941164",
    "https://www.bvoltaire.fr/?p=941150",
    "https://www.bvoltaire.fr/?p=941073",
@@ -415,14 +421,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 2,
+     "retenus": 3,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -446,14 +452,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -500,7 +506,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -530,7 +536,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -561,7 +567,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -591,7 +597,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -622,7 +628,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -652,7 +658,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -682,9 +688,15 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798709510,
+    "flux_erreur": [
+     {
+      "url": "https://institutdeslibertes.org/feed/",
+      "raison": "réponse HTTP 415"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://journalducoin.com/feed/": {
@@ -712,7 +724,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -735,9 +747,15 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
-    "flux_erreur": [],
-    "nouveaux_flux": []
+    "t": 1798709510,
+    "flux_erreur": [
+     {
+      "url": "https://contribuablesassocies.org/feed/",
+      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
+     }
+    ],
+    "nouveaux_flux": [],
+    "echecs": 1
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -758,7 +776,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -781,7 +799,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -804,7 +822,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -820,7 +838,7 @@
     }
    },
    "lancement": {
-    "t": 1798706361,
+    "t": 1798709510,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

@@ -808,6 +808,69 @@
    ],
    "statut": "attente",
    "depuis": 1798706361
+  },
+  {
+   "id": "16aca84b8c24fadaf113",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bittensor perd 39 millions $, stoppe son réseau et promet de rembourser",
+   "lien": "https://www.cointribune.com/bittensor-perd-39-millions-stoppe-son-reseau-et-promet-de-rembourser/",
+   "date": 1798707600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/bittensor-crypto.png",
+    "resume": "Quinze jours. C’est le temps dont disposait Bittensor pour appliquer un correctif de sécurité avant qu’un pirate ne profite de la faille. Le 30 décembre, l’attaquant a pris le contrôle de plusieurs…"
+   },
+   "note": "Bittensor perd 39 millions $, stoppe son réseau et promet de rembourser\n\nhttps://www.cointribune.com/bittensor-perd-39-millions-stoppe-son-reseau-et-promet-de-rembourser/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798709510
+  },
+  {
+   "id": "438abef9a92f9dac65a6",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Cartes de vœux : la lente disparition d’une belle tradition",
+   "lien": "https://www.bvoltaire.fr/cartes-de-voeux-la-lente-disparition-dune-belle-tradition/",
+   "date": 1798707585,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/olga-safronova-v3zu5y3h7mm-unsplash-616x411.jpg",
+    "resume": "Progressivement, les cartes de vœux personnalisées laissent place aux mails et SMS groupés, puis à l’IA."
+   },
+   "note": "Cartes de vœux : la lente disparition d’une belle tradition\n\nhttps://www.bvoltaire.fr/cartes-de-voeux-la-lente-disparition-dune-belle-tradition/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Patrimoine",
+    "Société"
+   ],
+   "statut": "attente",
+   "depuis": 1798709510
+  },
+  {
+   "id": "930ea0e2683c5ff6e3c5",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[TRIBUNE] Les Dix Piteuses de la Macronie : la vertigineuse trajectoire des déficits (2/3)",
+   "lien": "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-vertigineuse-trajectoire-des-deficits-2-3/",
+   "date": 1798709408,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2024/03/MACRON3-616x347.png",
+    "resume": "Les chiffres de 2026 sont révélateurs d'un renoncement."
+   },
+   "note": "[TRIBUNE] Les Dix Piteuses de la Macronie : la vertigineuse trajectoire des déficits (2/3)\n\nhttps://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-vertigineuse-trajectoire-des-deficits-2-3/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Economie",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798709510
   }
  ]
 }
