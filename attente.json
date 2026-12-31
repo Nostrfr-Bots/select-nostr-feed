@@ -764,8 +764,9 @@
     "Brésil",
     "DonaldTrump"
    ],
-   "statut": "attente",
-   "depuis": 1798695566
+   "statut": "ecarte",
+   "depuis": 1798712729,
+   "motif": "manuel"
   },
   {
    "id": "f394e6507625732fa961",
@@ -785,8 +786,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798703296
+   "statut": "ecarte",
+   "depuis": 1798712729,
+   "motif": "manuel"
   },
   {
    "id": "de8f9fd8dc5c32462d7b",
@@ -806,8 +808,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798706361
+   "statut": "ecarte",
+   "depuis": 1798712729,
+   "motif": "manuel"
   },
   {
    "id": "16aca84b8c24fadaf113",
@@ -827,8 +830,9 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798709510
+   "statut": "ecarte",
+   "depuis": 1798712729,
+   "motif": "manuel"
   },
   {
    "id": "438abef9a92f9dac65a6",
@@ -848,8 +852,9 @@
     "Patrimoine",
     "Société"
    ],
-   "statut": "attente",
-   "depuis": 1798709510
+   "statut": "ecarte",
+   "depuis": 1798712729,
+   "motif": "manuel"
   },
   {
    "id": "930ea0e2683c5ff6e3c5",
@@ -869,8 +874,8 @@
     "Economie",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798709510
+   "statut": "valide",
+   "depuis": 1798712729
   },
   {
    "id": "04f2fa2121cd7d486dd4",
