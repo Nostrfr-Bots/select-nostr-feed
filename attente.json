@@ -897,8 +897,69 @@
     "ArticleLong",
     "CmcRSS"
    ],
+   "statut": "ecarte",
+   "depuis": 1798715125,
+   "motif": "manuel"
+  },
+  {
+   "id": "671bba5cdbd4dbf78a25",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[CART SUR TABLE] Le tropisme sud-américain de Jean-Luc Mélenchon",
+   "lien": "https://www.bvoltaire.fr/cart-sur-table-le-tropisme-sud-americain-de-jean-luc-melenchon/",
+   "date": 1798714478,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/afp-20261229-e3l27t3-v1-highres-franceuscubapoliticsconflictdemo-616x440.jpg",
+    "resume": "Cuba, Chávez, Castro : l’Amérique latine révolutionnaire nourrit depuis longtemps l’imaginaire politique de Mélenchon."
+   },
+   "note": "[CART SUR TABLE] Le tropisme sud-américain de Jean-Luc Mélenchon\n\nhttps://www.bvoltaire.fr/cart-sur-table-le-tropisme-sud-americain-de-jean-luc-melenchon/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
    "statut": "attente",
-   "depuis": 1798712443
+   "depuis": 1798715154
+  },
+  {
+   "id": "e1c9f6d98865a5fd156d",
+   "nom": "ojim",
+   "dossier": "politique-economie",
+   "flux": "https://www.ojim.fr/feed/",
+   "titre": "Cyril Hanouna en tête du sondage des personnalités TV préférées : le public tranche, CNews progresse",
+   "lien": "https://www.ojim.fr/cyril-hanouna-en-tete-du-sondage-des-personnalites-tv-preferees-le-public-tranche-cnews-progresse/",
+   "date": 1798712597,
+   "apercu": {
+    "image": "https://www.ojim.fr/wp-content/uploads/2026/12/Cyril-hanouna-2.jpg",
+    "resume": "Pour la première fois depuis la création de ce classement en 2014, Cyril Hanouna arrive en tête des personnalités télé préférées des Français selon le sondage annuel de TV Magazine (groupe Figaro)…"
+   },
+   "note": "Cyril Hanouna en tête du sondage des personnalités TV préférées : le public tranche, CNews progresse\n\nhttps://www.ojim.fr/cyril-hanouna-en-tete-du-sondage-des-personnalites-tv-preferees-le-public-tranche-cnews-progresse/\n#nostrfr",
+   "categories": [
+    "Décryptages",
+    "CNews",
+    "CyrilHanouna"
+   ],
+   "statut": "attente",
+   "depuis": 1798715154
+  },
+  {
+   "id": "b4064056d21aafdc976b",
+   "nom": "ojim",
+   "dossier": "politique-economie",
+   "flux": "https://www.ojim.fr/feed/",
+   "titre": "10, 9, 8, 7 …",
+   "lien": "https://www.ojim.fr/10-9-8-7/",
+   "date": 1798714275,
+   "apercu": {
+    "image": "https://www.ojim.fr/wp-content/uploads/2026/12/edit-make-emmanuel-macron.jpg",
+    "resume": "Plus que 12 petites heures pour soutenir l'Ojim ! Grâce à la mobilisation de nos donateurs, nous avons déjà dépassé notre objectif. Votre geste aujourd’hui décide si nous dépassons tous nos records !"
+   },
+   "note": "10, 9, 8, 7 …\n\nhttps://www.ojim.fr/10-9-8-7/\n#nostrfr",
+   "categories": [
+    "ActualitéDeLOjim"
+   ],
+   "statut": "attente",
+   "depuis": 1798715154
   }
  ]
 }

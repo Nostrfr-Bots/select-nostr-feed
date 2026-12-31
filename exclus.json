@@ -35,6 +35,14 @@
  ],
  "https://lincorrect.org/feed/": [
   {
+   "t": 1798715157,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "Le mois d’un mot : agapes",
+   "lien": "https://lincorrect.org/le-mois-dun-mot-agapes/",
+   "motif": "filtre",
+   "regle": "lincorrect categorie: Abonné"
+  },
+  {
    "t": 1798706364,
    "flux": "https://lincorrect.org/feed/",
    "titre": "« Werther » par Benjamin Bernheim : Werther absolu",
