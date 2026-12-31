@@ -981,8 +981,9 @@
     "ArticleLong",
     "CmcRSS"
    ],
-   "statut": "attente",
-   "depuis": 1798720030
+   "statut": "ecarte",
+   "depuis": 1798722183,
+   "motif": "manuel"
   },
   {
    "id": "efc9e5d5bd38426f517b",
@@ -1022,6 +1023,25 @@
    ],
    "statut": "attente",
    "depuis": 1798721948
+  },
+  {
+   "id": "16583563a5e6be2fa174",
+   "nom": "next",
+   "dossier": "tech-numerique",
+   "flux": "https://next.ink/feed/free/",
+   "titre": "En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA",
+   "lien": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
+   "date": 1798722430,
+   "apercu": {
+    "image": "https://next.ink/wp-content/uploads/2025/08/Shadoks1.webp",
+    "resume": "Les IA devront s’identifier comme telles, préciser qui elles représentent et le but de leurs appels. Elles ne pourront plus, a contrario, relancer plusieurs fois les centres d’appel au sujet d’un…"
+   },
+   "note": "En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA\n\nhttps://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/\n#nostrfr",
+   "categories": [
+    "SociétéNumérique"
+   ],
+   "statut": "attente",
+   "depuis": 1798723190
   }
  ]
 }

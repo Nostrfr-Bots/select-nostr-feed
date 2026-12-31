@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498934
+  1498935
  ],
  "_liens": [
+  "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
   "https://www.causeur.fr/justice-du-bon-usage-du-pire-340088",
   "https://www.bvoltaire.fr/point-de-vue-quand-lindignation-diplomatique-risque-doublier-la-voix-des-cubains/",
   "https://www.cointribune.com/crypto-vitalik-buterin-propose-des-wallets-ethereum-resistants-au-quantique/",
@@ -419,6 +420,7 @@
    "https://siecledigital.fr/?p=441384"
   ],
   "https://next.ink/feed/free/": [
+   "https://next.ink/?p=276406",
    "https://next.ink/?p=276421",
    "https://next.ink/?p=276382",
    "https://next.ink/?p=276308",
@@ -469,6 +471,18 @@
    "https://next.ink/?p=275256",
    "https://next.ink/?p=275123",
    "https://next.ink/?p=275214"
+  ],
+  "https://www.lafinancepourtous.com/feed/": [
+   "https://www.lafinancepourtous.com/?p=61332",
+   "https://www.lafinancepourtous.com/?p=61311",
+   "https://www.lafinancepourtous.com/?p=61286",
+   "https://www.lafinancepourtous.com/?p=61272",
+   "https://www.lafinancepourtous.com/?p=61259",
+   "https://www.lafinancepourtous.com/?p=61245",
+   "https://www.lafinancepourtous.com/?p=61223",
+   "https://www.lafinancepourtous.com/?p=61209",
+   "https://www.lafinancepourtous.com/?p=61180",
+   "https://www.lafinancepourtous.com/?p=61162"
   ]
  },
  "_activite": {
@@ -497,7 +511,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -528,7 +542,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -575,7 +589,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -605,7 +619,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -636,7 +650,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -666,7 +680,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -697,7 +711,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -727,7 +741,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -757,7 +771,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -787,7 +801,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -810,7 +824,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -833,7 +847,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -856,7 +870,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -879,7 +893,7 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -895,12 +909,28 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
   },
   "https://next.ink/feed/free/": {
+   "jours": {
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 1,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798723190,
+    "flux_erreur": [],
+    "nouveaux_flux": []
+   }
+  },
+  "https://www.lafinancepourtous.com/feed/": {
    "jours": {
     "2026-12-31": {
      "notes": 0,
@@ -911,12 +941,12 @@
     }
    },
    "lancement": {
-    "t": 1798721948,
+    "t": 1798723190,
     "flux_erreur": [],
     "nouveaux_flux": [
      {
-      "url": "https://next.ink/feed/free/",
-      "articles": 50
+      "url": "https://www.lafinancepourtous.com/feed/",
+      "articles": 10
      }
     ]
    }
