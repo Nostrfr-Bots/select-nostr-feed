@@ -1,6 +1,14 @@
 {
  "https://tvl.fr/feed": [
   {
+   "t": 1798703305,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Combien de fois avez-vous regardé TV Libertés cette année ?",
+   "lien": "https://tvl.fr/combien-de-fois-avez-vous-regarde-tv-libertes-cette-annee",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798650407,
    "flux": "https://tvl.fr/feed",
    "titre": "Trump VS Cuba : Le spectre des guerres illégales ? - JT du mercredi 30 décembre 2026",

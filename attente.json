@@ -766,6 +766,27 @@
    ],
    "statut": "attente",
    "depuis": 1798695566
+  },
+  {
+   "id": "f394e6507625732fa961",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Le bitcoin peut-il tomber à zéro ? La réponse de James Thorne",
+   "lien": "https://www.cointribune.com/le-bitcoin-peut-il-tomber-a-zero-la-reponse-de-james-thorne/",
+   "date": 1798700400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/bitcoin-creux-james-thorne-peur-zero.png",
+    "resume": "On annonçait le bitcoin à zéro. James Thorne estime que les vendeurs sont maintenant épuisés. Sauf que son précédent seuil a cédé. Que regarder avant de le croire ? L’article Le bitcoin peut-il…"
+   },
+   "note": "Le bitcoin peut-il tomber à zéro ? La réponse de James Thorne\n\nhttps://www.cointribune.com/le-bitcoin-peut-il-tomber-a-zero-la-reponse-de-james-thorne/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798703296
   }
  ]
 }
