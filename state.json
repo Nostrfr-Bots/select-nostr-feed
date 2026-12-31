@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   20,
-  1498897
+  1498900
  ],
  "_liens": [
   "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
@@ -364,6 +364,28 @@
    "https://h16free.com/?p=85669",
    "https://h16free.com/?p=85645",
    "https://h16free.com/?p=85586"
+  ],
+  "https://siecledigital.fr/feed/": [
+   "https://siecledigital.fr/?p=442054",
+   "https://siecledigital.fr/?p=442011",
+   "https://siecledigital.fr/?p=442013",
+   "https://siecledigital.fr/?p=442015",
+   "https://siecledigital.fr/?p=442017",
+   "https://siecledigital.fr/?p=441903",
+   "https://siecledigital.fr/?p=441902",
+   "https://siecledigital.fr/?p=441908",
+   "https://siecledigital.fr/?p=441906",
+   "https://siecledigital.fr/?p=441798",
+   "https://siecledigital.fr/?p=441796",
+   "https://siecledigital.fr/?p=441806",
+   "https://siecledigital.fr/?p=441800",
+   "https://siecledigital.fr/?p=441616",
+   "https://siecledigital.fr/?p=441621",
+   "https://siecledigital.fr/?p=441620",
+   "https://siecledigital.fr/?p=441626",
+   "https://siecledigital.fr/?p=441624",
+   "https://siecledigital.fr/?p=441628",
+   "https://siecledigital.fr/?p=441384"
   ]
  },
  "_activite": {
@@ -392,7 +414,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -423,7 +445,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -470,7 +492,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -500,7 +522,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -531,7 +553,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -561,7 +583,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -592,7 +614,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -622,7 +644,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -652,7 +674,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -682,7 +704,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -705,7 +727,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -728,7 +750,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -751,7 +773,7 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -774,9 +796,30 @@
     }
    },
    "lancement": {
-    "t": 1798676580,
+    "t": 1798680401,
     "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://siecledigital.fr/feed/": {
+   "jours": {
+    "2026-12-31": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798680401,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://siecledigital.fr/feed/",
+      "articles": 20
+     }
+    ]
    }
   }
  },
