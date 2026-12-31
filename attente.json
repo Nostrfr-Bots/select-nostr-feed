@@ -1125,8 +1125,9 @@
     "Histoire",
     "International"
    ],
-   "statut": "attente",
-   "depuis": 1798729918
+   "statut": "ecarte",
+   "depuis": 1798739362,
+   "motif": "manuel"
   },
   {
    "id": "d7406ef85365e567a921",
@@ -1144,8 +1145,9 @@
    "categories": [
     "Next"
    ],
-   "statut": "attente",
-   "depuis": 1798729918
+   "statut": "ecarte",
+   "depuis": 1798739362,
+   "motif": "manuel"
   },
   {
    "id": "30261b04cbbb545f8ba7",
@@ -1163,8 +1165,9 @@
    "categories": [
     "IAEtAlgorithmes"
    ],
-   "statut": "attente",
-   "depuis": 1798729918
+   "statut": "ecarte",
+   "depuis": 1798739362,
+   "motif": "manuel"
   },
   {
    "id": "055bf1a0ab821adfac62",
@@ -1246,6 +1249,26 @@
    ],
    "statut": "attente",
    "depuis": 1798737664
+  },
+  {
+   "id": "f8319258367cb647bcee",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] Derniers vœux d’Emmanuel Macron : le « cauchemar du perron »",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-derniers-voeux-demmanuel-macron-le-cauchemar-du-perron/",
+   "date": 1798738290,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/macron-le-pen-figaro-616x347.png",
+    "resume": "Angoisse : et si Marine Le Pen, du haut des marches, regardait Emmanuel Macron quitter l'Élysée..."
+   },
+   "note": "[POINT DE VUE] Derniers vœux d’Emmanuel Macron : le « cauchemar du perron »\n\nhttps://www.bvoltaire.fr/point-de-vue-derniers-voeux-demmanuel-macron-le-cauchemar-du-perron/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798739983
   }
  ]
 }
