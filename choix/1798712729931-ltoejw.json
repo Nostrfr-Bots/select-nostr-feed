@@ -1,0 +1,29 @@
+{
+ "t": 1798712729,
+ "choix": [
+  {
+   "id": "5141819f5361bb4463e5",
+   "action": "ecarter"
+  },
+  {
+   "id": "f394e6507625732fa961",
+   "action": "ecarter"
+  },
+  {
+   "id": "de8f9fd8dc5c32462d7b",
+   "action": "ecarter"
+  },
+  {
+   "id": "438abef9a92f9dac65a6",
+   "action": "ecarter"
+  },
+  {
+   "id": "16aca84b8c24fadaf113",
+   "action": "ecarter"
+  },
+  {
+   "id": "930ea0e2683c5ff6e3c5",
+   "action": "valider"
+  }
+ ]
+}
