@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498924
+  1498927
  ],
  "_liens": [
+  "https://www.cointribune.com/coinbase-on-en-sait-plus-piratage-87-5-millions/",
   "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-vertigineuse-trajectoire-des-deficits-2-3/",
   "https://www.bvoltaire.fr/cartes-de-voeux-la-lente-disparition-dune-belle-tradition/",
   "https://www.cointribune.com/bittensor-perd-39-millions-stoppe-son-reseau-et-promet-de-rembourser/",
@@ -69,6 +70,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039461",
    "https://www.cointribune.com/?p=1039532",
    "https://www.cointribune.com/?p=1039508",
    "https://www.cointribune.com/?p=1039479",
@@ -187,6 +189,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340068",
    "https://www.causeur.fr/?p=340056",
    "https://www.causeur.fr/?p=340052",
    "https://www.causeur.fr/?p=340040",
@@ -421,14 +424,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -459,7 +462,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -506,7 +509,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -536,7 +539,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -567,7 +570,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -591,13 +594,13 @@
     "2026-12-31": {
      "notes": 0,
      "retenus": 1,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -628,7 +631,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -658,7 +661,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -688,7 +691,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [
      {
       "url": "https://institutdeslibertes.org/feed/",
@@ -696,7 +699,7 @@
      }
     ],
     "nouveaux_flux": [],
-    "echecs": 1
+    "echecs": 2
    }
   },
   "https://journalducoin.com/feed/": {
@@ -724,7 +727,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -747,7 +750,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [
      {
       "url": "https://contribuablesassocies.org/feed/",
@@ -755,7 +758,7 @@
      }
     ],
     "nouveaux_flux": [],
-    "echecs": 1
+    "echecs": 2
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -776,7 +779,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -799,7 +802,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -822,7 +825,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -838,7 +841,7 @@
     }
    },
    "lancement": {
-    "t": 1798709510,
+    "t": 1798712443,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

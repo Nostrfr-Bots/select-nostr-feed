@@ -871,6 +871,27 @@
    ],
    "statut": "attente",
    "depuis": 1798709510
+  },
+  {
+   "id": "04f2fa2121cd7d486dd4",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Coinbase : On en sait plus sur le piratage de 87,5 millions $ !",
+   "lien": "https://www.cointribune.com/coinbase-on-en-sait-plus-piratage-87-5-millions/",
+   "date": 1798711200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/coinbase-bug-solana-faux-depots-87-millions-2026.png",
+    "resume": "Coinbase estime à 87,5 millions de dollars le vol du jour de Noël, causé par un bug de dépôt Solana exploité avec 298 faux dépôts. L’article Coinbase : On en sait plus sur le piratage de 87,5…"
+   },
+   "note": "Coinbase : On en sait plus sur le piratage de 87,5 millions $ !\n\nhttps://www.cointribune.com/coinbase-on-en-sait-plus-piratage-87-5-millions/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "CmcRSS"
+   ],
+   "statut": "attente",
+   "depuis": 1798712443
   }
  ]
 }

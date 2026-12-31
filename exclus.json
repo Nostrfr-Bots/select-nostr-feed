@@ -61,6 +61,14 @@
  ],
  "https://www.causeur.fr/feed": [
   {
+   "t": 1798712446,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Police au pied de la lettre",
+   "lien": "https://www.causeur.fr/police-au-pied-de-la-lettre-340068",
+   "motif": "filtre",
+   "regle": "causeur categorie: Édition Abonné"
+  },
+  {
    "t": 1798635656,
    "flux": "https://www.causeur.fr/feed",
    "titre": "Le physicien qui était pédophile – ou qui ne l’était pas!",
