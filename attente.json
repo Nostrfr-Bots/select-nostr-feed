@@ -1273,8 +1273,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798739983
+   "statut": "ecarte",
+   "depuis": 1798754058,
+   "motif": "manuel"
   },
   {
    "id": "70a98d0a44587c559c46",
@@ -1293,8 +1294,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798742621
+   "statut": "ecarte",
+   "depuis": 1798754058,
+   "motif": "manuel"
   },
   {
    "id": "56dd29ba87f9cb39a7e0",
@@ -1357,8 +1359,9 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798747417
+   "statut": "ecarte",
+   "depuis": 1798754058,
+   "motif": "manuel"
   },
   {
    "id": "d976fb7c85f23c3b63a5",
