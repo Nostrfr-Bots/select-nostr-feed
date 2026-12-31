@@ -3,3 +3,4 @@
 
 cryptos #nostrfr
 politique-economie #nostrfr
+tech-numerique #nostrfr

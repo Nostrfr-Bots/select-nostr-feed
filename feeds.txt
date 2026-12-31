@@ -20,3 +20,5 @@ https://contribuablesassocies.org/feed/ contribuables categories=non dossier=pol
 https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categories=non dossier=politique-economie
 https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=politique-economie
 https://h16free.com/feed hashtable categories=non dossier=politique-economie
+
+https://siecledigital.fr/feed/ siecledigital categories=non dossier=tech-numerique
