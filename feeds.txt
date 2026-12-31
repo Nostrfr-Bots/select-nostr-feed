@@ -18,6 +18,8 @@ https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categor
 https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=politique-economie
 https://h16free.com/feed hashtable categories=non dossier=politique-economie
 
+https://www.lafinancepourtous.com/feed/ lafinancepourtous categories=non dossier=finances
+
 https://www.cointribune.com/feed/ cointribune categories=non dossier=cryptos
 https://journalducoin.com/feed/ journalducoin categories=non dossier=cryptos
 
