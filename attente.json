@@ -1229,8 +1229,8 @@
     "ArticleLong",
     "CmcRSS"
    ],
-   "statut": "attente",
-   "depuis": 1798734874
+   "statut": "valide",
+   "depuis": 1798746644
   },
   {
    "id": "03a51c04b1e6bfb3e18e",
@@ -1250,8 +1250,9 @@
     "Address",
     "ArticleLong"
    ],
-   "statut": "attente",
-   "depuis": 1798737664
+   "statut": "ecarte",
+   "depuis": 1798746615,
+   "motif": "manuel"
   },
   {
    "id": "f8319258367cb647bcee",
@@ -1310,8 +1311,9 @@
     "Articles",
     "EVENEMENTDUJOUR"
    ],
-   "statut": "attente",
-   "depuis": 1798745206
+   "statut": "ecarte",
+   "depuis": 1798746615,
+   "motif": "manuel"
   },
   {
    "id": "eac5cdc6f58b0a6285e9",
@@ -1331,8 +1333,9 @@
     "ArticleLong",
     "Blockchain"
    ],
-   "statut": "attente",
-   "depuis": 1798745206
+   "statut": "ecarte",
+   "depuis": 1798746615,
+   "motif": "manuel"
   }
  ]
 }
