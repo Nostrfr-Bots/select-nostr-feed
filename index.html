@@ -321,6 +321,9 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .card.fcard:not(.folded):not([data-fold="avance"]) { position: relative; } .card.fcard:not(.folded):not([data-fold="avance"]) > .sh { border-bottom-left-radius: 0; }
 .card.fcard:not(.folded):not([data-fold="avance"])::before { content: ""; position: absolute; left: -8px; top: 40px; bottom: 14px; width: 2px; background: var(--line); }
 details.common[open] > summary, #activity .item.open { background: var(--sub); border-radius: 8px; } details.common[open] > summary { margin: 0 -8px 4px -6px; padding: 8px 8px 8px 6px; } #activity .item.open { margin-left: -6px; padding-left: 6px; } /* laissent voir la bordure */
+/* « Résumer » (un lien, pour ouvrir l'application) et « Coller le résumé » */
+.abtn { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.abtns > .abtn { flex: 1; } .abtn + button { flex: 1.4; white-space: nowrap; } .abtns + .abtns { margin-top: 8px; }
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
@@ -475,6 +478,14 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <div class="sh"><div><div class="st">Articles sans réponse</div><div class="sd">Durée de garde dans la liste à valider</div></div></div>
         <select id="s-expi" aria-label="Durée de garde" style="margin-top:12px"></select>
         <div class="muted small" style="margin-top:8px">Passé ce délai, l'article est écarté. Il reste 7 jours dans « Écartées », où tu peux le remettre à valider.</div>
+      </div>
+
+      <div class="card">
+        <div class="sh"><div><div class="st">Résumé par ChatGPT</div><div class="sd">Remplace le titre de l'article dans la note</div></div></div>
+        <label for="s-gpt">Adresse de ton projet (facultatif)</label>
+        <input id="s-gpt" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://chatgpt.com/g/g-p-…">
+        <div class="muted small" style="margin-top:8px">Gardée seulement sur cet appareil, jamais sur GitHub. Sans adresse, le bouton « Résumer » n'apparaît pas.</div>
+        <div class="error" id="gpt-error"></div>
       </div>
 
       <div class="card fcard folded" data-fold="avance">
@@ -692,9 +703,11 @@ const openActivity = new Set(); // comptes dépliés dans l'onglet Suivi
 
 // ---------- stockage local ----------
 function loadCfg() {
-  try { const v = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); cfg = { repo: v.repo || "", token: v.token || "", actions: typeof v.actions === "boolean" ? v.actions : null }; }
+  try { const v = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); cfg = { repo: v.repo || "", token: v.token || "", actions: typeof v.actions === "boolean" ? v.actions : null, gpt: gptUrl(v.gpt) }; }
   catch (e) { cfg = { repo: "", token: "" }; }
 }
+// Adresse d'un projet ChatGPT, sans ce qui suit (conversation, question) ; "" si ce n'en est pas une
+function gptUrl(text) { const m = /^https:\/\/(?:www\.)?(?:chatgpt\.com|chat\.openai\.com)(\/g\/g-p-[^\/?#\s]+(?:\/project)?)/i.exec(String(text || "").trim()); return m ? "https://chatgpt.com" + m[1] : ""; }
 function saveCfg() { try { localStorage.setItem(STORE_KEY, JSON.stringify(cfg)); } catch (e) {} }
 function forgetToken() { cfg.token = ""; cfg.actions = null; saveCfg(); }
 // Permission Actions du jeton, connue seulement après un lancement : null = pas encore vérifiée. Retenue tant que le jeton ne change pas
@@ -1876,6 +1889,7 @@ function render() {
   const fl = freqLabel(freqSaved);
   $("freq-label").replaceChildren(sectionIcon("frequence"), fl.charAt(0).toUpperCase() + fl.slice(1)); // horloge + fréquence
   $("conn-repo").textContent = cfg.repo;
+  if (document.activeElement !== $("s-gpt") && !$("gpt-error").textContent) $("s-gpt").value = cfg.gpt || "";
   sortFilters();
   renderAccounts();
   renderCompte();
@@ -2226,6 +2240,33 @@ function linkCard(a, titled) { // titled : le titre est déjà écrit dans la no
 }
 const MOTIFS_ECART = { manuel: "Écartée par toi", expire: "Restée sans réponse" };
 // Une seule mise en forme pour toutes les listes : provenance, note complète, état, boutons
+// Résumé par ChatGPT : « Résumer » copie le lien de l'article et ouvre le projet (il n'accepte pas de texte écrit d'avance),
+// « Coller le résumé » rapporte la réponse.
+// Les articles déjà envoyés sont retenus : iOS peut recharger la page pendant qu'on est dans l'autre application
+const GPT_KEY = "select-nostr-feed-resumes";
+let gptAsked = new Set(); try { gptAsked = new Set(JSON.parse(localStorage.getItem(GPT_KEY) || "[]")); } catch (e) {}
+function gptButtons(a) {
+  const link = safeUrl(a.lien); if (!cfg.gpt || !link) return null;
+  const ask = el("a", { class: "abtn", href: cfg.gpt, onclick: () => {
+    try { navigator.clipboard.writeText(link).catch(() => {}); } catch (e) {}
+    gptAsked = new Set([...gptAsked, a.id].slice(-50)); try { localStorage.setItem(GPT_KEY, JSON.stringify([...gptAsked])); } catch (e) {}
+    setTimeout(renderArticles, 600); // après l'ouverture de ChatGPT
+  } }, svgIcon(["M12 3l1.8 5.2l5.2 1.8l-5.2 1.8l-1.8 5.2l-1.8 -5.2l-5.2 -1.8l5.2 -1.8z", "M18.5 15.5l.8 2.2l2.2 .8l-2.2 .8l-.8 2.2l-.8 -2.2l-2.2 -.8l2.2 -.8z"], "pen"), "Résumer");
+  return el("div", { class: "abtns" }, ask, gptAsked.has(a.id) ? el("button", { type: "button", onclick: () => pasteSummary(a) }, "Coller le résumé") : null);
+}
+// Réponse copiée dans ChatGPT : sans mise en forme ni renvois vers les sources
+function cleanSummary(text) {
+  return text.replace(/\r\n?/g, "\n").replace(/ ?\(\[[^\]]*\]\([^)]*\)\)/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*\*|__/g, "").replace(/^#+ +/gm, "").replace(/\n{3,}/g, "\n\n").trim();
+}
+// Le résumé prend la place de ce qui précède le lien (le titre)
+function withSummary(a, summary) { const base = a.texte || a.note, i = base.indexOf(a.lien); return summary + "\n\n" + (i >= 0 ? base.slice(i) : base); }
+async function pasteSummary(a) {
+  let text = "";
+  try { text = cleanSummary(await navigator.clipboard.readText()); }
+  catch (e) { openNote(a.id); return notify("L'iPhone n'a pas donné le texte copié. Colle-le toi-même dans la note, au-dessus du lien.", "warn"); }
+  if (!text || text === a.lien) return notify("Rien à coller : dans ChatGPT, copie d'abord la réponse.", "warn");
+  openNote(a.id); $("note-text").value = toEditable(withSummary(a, text)); // relue, puis validée ou annulée
+}
 function articleCard(a) {
   const c = choices[a.id], text = c && c.note !== undefined ? c.note.trim() : a.texte || a.note, link = safeUrl(a.lien);
   const button = (label, action, cls) => el("button", { type: "button", class: cls || "", onclick: action }, ...[].concat(label));
@@ -2246,6 +2287,7 @@ function articleCard(a) {
     el("div", { class: "anote" }, noteText(text, a.statut === "attente" ? a : null, !!a.titre && text.includes(a.titre)) /* aperçu du lien : seulement dans « À valider » */),
     link && !text.includes(a.lien) ? el("div", {}, el("a", { class: "alink", href: link, target: "_blank", rel: "noopener noreferrer" }, "Lire l'article sur " + (siteOf(link) || "le site"))) : null,
     state || text !== a.note ? el("div", { class: "astate" }, state ? el("span", { class: "badge " + state[0] }, state[1]) : null, text !== a.note ? el("span", { class: "badge neutral" }, "texte modifié") : null) : null,
+    a.statut === "attente" && !c ? gptButtons(a) : null,
     buttons.length ? el("div", { class: "abtns" }, ...buttons) : null);
 }
 function renderArticles() {
@@ -2420,6 +2462,12 @@ $("btn-forget").addEventListener("click", () => {
 });
 $("btn-new-group").addEventListener("click", () => openForm({ mode: "group-new" }));
 $("btn-reorder").addEventListener("click", () => { reorderMode = !reorderMode; renderAccounts(); });
+$("s-gpt").addEventListener("change", () => { // enregistré tout de suite, sur cet appareil
+  const text = $("s-gpt").value.trim(), url = gptUrl(text);
+  $("gpt-error").textContent = text && !url ? "Ce n'est pas l'adresse d'un projet : elle commence par https://chatgpt.com/g/g-p-" : "";
+  if (text && !url) return;
+  $("s-gpt").value = cfg.gpt = url; saveCfg(); renderArticles(); notify(url ? "Adresse du projet enregistrée sur cet appareil." : "Adresse du projet effacée.", "ok");
+});
 $("btn-new-relay").addEventListener("click", () => openForm({ mode: "relay-new" }));
 $("btn-run-analyse").addEventListener("click", () => launch("analyse"));
 $("btn-run-complet").addEventListener("click", () => launch("complet"));
