@@ -35,6 +35,14 @@
  ],
  "https://lincorrect.org/feed/": [
   {
+   "t": 1798706364,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "« Werther » par Benjamin Bernheim : Werther absolu",
+   "lien": "https://lincorrect.org/werther-par-benjamin-bernheim-werther-absolu/",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798630075,
    "flux": "https://lincorrect.org/feed/",
    "titre": "« You Can See Everything » de Nathan Fielder et Lance Oppenheim : le docu choc de la rentrée tient-il ses promesses ?",

@@ -787,6 +787,27 @@
    ],
    "statut": "attente",
    "depuis": 1798703296
+  },
+  {
+   "id": "de8f9fd8dc5c32462d7b",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin face au quantique : La querelle des développeurs touche à sa fin",
+   "lien": "https://www.cointribune.com/bitcoin-face-au-quantique-la-querelle-des-developpeurs-touche-a-sa-fin/",
+   "date": 1798704000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-Quantique-Developpeurs.png",
+    "resume": "La menace quantique ne divise plus seulement les experts sur le niveau de sécurité à adopter. Elle interpelle désormais sur une question plus fondamentale pour le Bitcoin, celle de la liberté laissée…"
+   },
+   "note": "Bitcoin face au quantique : La querelle des développeurs touche à sa fin\n\nhttps://www.cointribune.com/bitcoin-face-au-quantique-la-querelle-des-developpeurs-touche-a-sa-fin/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798706361
   }
  ]
 }

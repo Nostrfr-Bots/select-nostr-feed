@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498919
+  1498921
  ],
  "_liens": [
+  "https://www.cointribune.com/bitcoin-face-au-quantique-la-querelle-des-developpeurs-touche-a-sa-fin/",
   "https://www.cointribune.com/le-bitcoin-peut-il-tomber-a-zero-la-reponse-de-james-thorne/",
   "https://www.causeur.fr/le-bresil-intensifie-ses-efforts-de-lutte-contre-le-terrorisme-340056",
   "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
@@ -65,6 +66,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039508",
    "https://www.cointribune.com/?p=1039479",
    "https://www.cointribune.com/?p=1039466",
    "https://www.cointribune.com/?p=1039444",
@@ -164,6 +166,7 @@
    "https://contrepoints.org/?p=52444"
   ],
   "https://lincorrect.org/feed/": [
+   "https://lincorrect.org/?p=282889",
    "https://lincorrect.org/?p=283564",
    "https://lincorrect.org/?p=282800",
    "https://lincorrect.org/?p=282709",
@@ -412,14 +415,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -450,7 +453,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -497,7 +500,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -527,7 +530,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -552,13 +555,13 @@
     "2026-12-31": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -588,7 +591,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -619,7 +622,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -649,7 +652,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -679,7 +682,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -709,7 +712,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -732,7 +735,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -755,7 +758,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -778,7 +781,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -801,7 +804,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -817,7 +820,7 @@
     }
    },
    "lancement": {
-    "t": 1798703296,
+    "t": 1798706361,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
