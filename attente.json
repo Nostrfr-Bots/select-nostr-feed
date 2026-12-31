@@ -939,8 +939,9 @@
     "CNews",
     "CyrilHanouna"
    ],
-   "statut": "attente",
-   "depuis": 1798715154
+   "statut": "ecarte",
+   "depuis": 1798716398,
+   "motif": "manuel"
   },
   {
    "id": "b4064056d21aafdc976b",
@@ -958,8 +959,9 @@
    "categories": [
     "ActualitéDeLOjim"
    ],
-   "statut": "attente",
-   "depuis": 1798715154
+   "statut": "ecarte",
+   "depuis": 1798716398,
+   "motif": "manuel"
   }
  ]
 }

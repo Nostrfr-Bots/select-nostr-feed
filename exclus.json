@@ -95,6 +95,14 @@
  ],
  "https://www.bvoltaire.fr/feed/": [
   {
+   "t": 1798717518,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[BRÈVE] Le communiste Ian Brossat « favorable à la réquisition » du bâtiment du BHV",
+   "lien": "https://www.bvoltaire.fr/breve-le-communiste-ian-brossat-favorable-a-la-requisition-du-batiment-du-bhv/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
+  {
    "t": 1798650401,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[BIENVENUE CHEZ LES WOKE] Grand remplacement",
