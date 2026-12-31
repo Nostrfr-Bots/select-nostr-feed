@@ -17,6 +17,7 @@
   --ok: #30d158; --ok-bg: rgba(48, 209, 88, .13); /* vert, orange et rouge système d'iOS (mode sombre) */
   --warn: #ff9f0a; --warn-bg: rgba(255, 159, 10, .13); --warn-dot: #ff9f0a;
   --danger: #ff453a; --danger-bg: rgba(255, 69, 58, .13);
+  --sub: #2b4250; /* barre ouverte de second niveau */
   --note: #409cff; /* bleu système d'iOS (mode sombre, contraste élevé) */
   font-size: 16px;
 }
@@ -205,7 +206,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .ficon svg { width: 20px; height: 20px; } /* symbole RSS à la hauteur du nom du flux, en retrait sous le nom du dossier */
 .frow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 0; border-bottom: 1px solid #2a3f4c; font-size: 15px; }
 .flab { color: var(--muted); flex: none; } .fval { color: var(--text); text-align: right; min-width: 0; overflow-wrap: anywhere; } .fval.none { color: var(--muted); }
-.link.add.adroite { display: block; width: fit-content; margin-left: auto; text-align: right; } /* boutons de l'onglet Flux, à droite */
+.link.add.adroite { display: block; width: fit-content; margin-left: auto; text-align: right; } /* boutons d'ajout, à droite */
 .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
 .badge.tag { background: var(--accent-bg); color: var(--accent); }
 .chev { display: flex; align-items: center; flex-shrink: 0; }
@@ -315,7 +316,11 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 .card.fcard:not(.folded) > .sh { margin: -8px -8px 10px; padding: 8px; min-height: 60px; }
 .item.open .muted, .card.fcard:not(.folded) > .sh .sd { color: #c3d1d9; } .item.open .chev, .card.fcard:not(.folded) > .sh .chev { color: var(--text); }
 .item.open + .fbody { padding-top: 6px; }
-details.common[open] > summary, #activity .item.open { background: var(--card); border-radius: 8px; } details.common[open] > summary { margin: 0 -8px 4px; padding: 8px; }
+/* Bordure fine à gauche, dans la marge : toute la hauteur d'une carte ouverte de premier niveau (sauf « Avancé », fait de sections séparées) */
+#accounts .item.open + .fbody { margin-left: -8px; padding-left: 6px; border-left: 2px solid var(--line); } #accounts .item.open:not(.changed) { border-bottom-left-radius: 0; }
+.card.fcard:not(.folded):not([data-fold="avance"]) { position: relative; } .card.fcard:not(.folded):not([data-fold="avance"]) > .sh { border-bottom-left-radius: 0; }
+.card.fcard:not(.folded):not([data-fold="avance"])::before { content: ""; position: absolute; left: -8px; top: 40px; bottom: 14px; width: 2px; background: var(--line); }
+details.common[open] > summary, #activity .item.open { background: var(--sub); border-radius: 8px; } details.common[open] > summary { margin: 0 -8px 4px -6px; padding: 8px 8px 8px 6px; } #activity .item.open { margin-left: -6px; padding-left: 6px; } /* laissent voir la bordure */
 .nw { white-space: nowrap; }
 button:has(> svg.pen) { white-space: nowrap; }
 @media (max-width: 350px) { .art button:has(> svg.pen) { padding-left: 8px; padding-right: 8px; } }
@@ -480,7 +485,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <div class="sh"><div><div class="st">Relais de recherche</div><div class="sd">Où trouver la liste de relais de ton compte</div></div></div>
         <div id="relays-notice"></div>
         <div id="relays"></div>
-        <button id="btn-new-relay" type="button" class="link add">+ Ajouter un relais</button>
+        <button id="btn-new-relay" type="button" class="link add adroite">+ Ajouter un relais</button>
         <div class="muted small" style="margin-top:8px">Le bot cherche ici, et sur purplepag.es, la liste de relais de ton compte Nostr. Il publie uniquement sur les relais de cette liste, visible en haut des Réglages. Il ne la modifie jamais : elle se règle dans ton appli Nostr.</div>
       </div>
 
