@@ -962,6 +962,27 @@
    "statut": "ecarte",
    "depuis": 1798716398,
    "motif": "manuel"
+  },
+  {
+   "id": "ad85174085643533cbe9",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Crypto : Vitalik Buterin propose des wallets Ethereum résistants au quantique",
+   "lien": "https://www.cointribune.com/crypto-vitalik-buterin-propose-des-wallets-ethereum-resistants-au-quantique/",
+   "date": 1798718400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Ethereum-wallet-crypto-post-quantique.jpg",
+    "resume": "Alors que l’horizon de l’informatique quantique s’impose comme un défi stratégique de premier plan pour l’ensemble de l’industrie crypto, Ethereum prend déjà une longueur d’avance. Vitalik Buterin a…"
+   },
+   "note": "Crypto : Vitalik Buterin propose des wallets Ethereum résistants au quantique\n\nhttps://www.cointribune.com/crypto-vitalik-buterin-propose-des-wallets-ethereum-resistants-au-quantique/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "CmcRSS"
+   ],
+   "statut": "attente",
+   "depuis": 1798720030
   }
  ]
 }

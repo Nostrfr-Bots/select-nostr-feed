@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498931
+  1498933
  ],
  "_liens": [
+  "https://www.cointribune.com/crypto-vitalik-buterin-propose-des-wallets-ethereum-resistants-au-quantique/",
   "https://www.ojim.fr/10-9-8-7/",
   "https://www.ojim.fr/cyril-hanouna-en-tete-du-sondage-des-personnalites-tv-preferees-le-public-tranche-cnews-progresse/",
   "https://www.bvoltaire.fr/cart-sur-table-le-tropisme-sud-americain-de-jean-luc-melenchon/",
@@ -73,6 +74,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039523",
    "https://www.cointribune.com/?p=1039461",
    "https://www.cointribune.com/?p=1039532",
    "https://www.cointribune.com/?p=1039508",
@@ -432,14 +434,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 4,
+     "retenus": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -470,7 +472,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -517,7 +519,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -547,7 +549,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -578,7 +580,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -608,7 +610,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -639,7 +641,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -669,7 +671,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -699,7 +701,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -729,7 +731,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -752,7 +754,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -775,7 +777,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -798,7 +800,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -821,7 +823,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -837,7 +839,7 @@
     }
    },
    "lancement": {
-    "t": 1798717517,
+    "t": 1798720030,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
