@@ -315,3 +315,26 @@ next url: outil-next-comparez
 next url: -annus-horribilis-
 next url: -sacre-jeu-de-lannee-
 next url: -telechargeable-gratuitement-jusqua-
+
+
+lafinancepourtous url: /coupe-du-monde-
+lafinancepourtous url: /tour-de-france-
+lafinancepourtous url: roland-garros
+lafinancepourtous url: /jeux-olympiques-
+lafinancepourtous url: /esports-world-cup-
+lafinancepourtous url: /top-14-
+lafinancepourtous url: -evenements-economiques-de-lannee-
+lafinancepourtous url: -bilan-de-lannee-
+lafinancepourtous url: /calendrier-de-lavent-
+lafinancepourtous url: -idees-de-cadeaux-
+lafinancepourtous url: /black-friday-
+lafinancepourtous url: /soldes-dete-
+lafinancepourtous url: /soldes-dhiver-
+lafinancepourtous url: /bonne-annee-
+lafinancepourtous url: -de-la-finance-pour-tous-la-remise-des-prix/
+lafinancepourtous url: /objectif-epargne-un-jeu-
+lafinancepourtous url: /next-challenge-
+lafinancepourtous url: -des-outils-pedagogiques-pour-bien-aborder-la-rentree-
+lafinancepourtous url: -il-est-encore-temps-de-faire-rimer-generosite-et-fiscalite/
+lafinancepourtous titre: [poisson d’avril]
+
