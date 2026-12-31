@@ -745,6 +745,27 @@
    "texte": "Nucléaire : le Canard enchaîné se prend les pattes dans les chiffres 🦆🤡\n\nhttps://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/\n#nostrfr",
    "evenement": "4a648970889d0c80eb725f2d06339d293a9005087881a8b268ff89bd80b83583",
    "client": "Nostur"
+  },
+  {
+   "id": "5141819f5361bb4463e5",
+   "nom": "causeur",
+   "dossier": "politique-economie",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Le Brésil intensifie ses efforts de lutte contre le terrorisme",
+   "lien": "https://www.causeur.fr/le-bresil-intensifie-ses-efforts-de-lutte-contre-le-terrorisme-340056",
+   "date": 1798693080,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2026/12/Hezbollah-2-e1798637437264.jpeg",
+    "resume": "Au Brésil, le 16 novembre 2026, la Commission des relations extérieures et de la défense nationale de la Chambre des députés a approuvé un texte proposant d’inscrire 17 organisations, dont le Hamas…"
+   },
+   "note": "Le Brésil intensifie ses efforts de lutte contre le terrorisme\n\nhttps://www.causeur.fr/le-bresil-intensifie-ses-efforts-de-lutte-contre-le-terrorisme-340056\n#nostrfr",
+   "categories": [
+    "Monde",
+    "Brésil",
+    "DonaldTrump"
+   ],
+   "statut": "attente",
+   "depuis": 1798695566
   }
  ]
 }

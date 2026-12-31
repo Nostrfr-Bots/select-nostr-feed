@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498910
+  1498912
  ],
  "_liens": [
+  "https://www.causeur.fr/le-bresil-intensifie-ses-efforts-de-lutte-contre-le-terrorisme-340056",
   "https://contrepoints.org/nucleaire-le-canard-enchaine-se-prend-les-pattes-dans-les-chiffres/",
   "https://contrepoints.org/renovation-energetique-les-prix-ont-augmente-jusqua-7-fois-plus-vite-que-linflation/",
   "https://contrepoints.org/cuba-la-misere-cest-le-communisme-pas-lembargo/",
@@ -175,6 +176,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340056",
    "https://www.causeur.fr/?p=340052",
    "https://www.causeur.fr/?p=340040",
    "https://www.causeur.fr/?p=340031",
@@ -414,7 +416,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -445,7 +447,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -492,7 +494,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -522,7 +524,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -553,7 +555,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -576,14 +578,14 @@
     },
     "2026-12-31": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -614,7 +616,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -644,7 +646,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -674,15 +676,9 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798695566,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://journalducoin.com/feed/": {
@@ -710,7 +706,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -733,15 +729,9 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
-    "flux_erreur": [
-     {
-      "url": "https://contribuablesassocies.org/feed/",
-      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798695566,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -762,7 +752,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -785,7 +775,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -808,7 +798,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -824,7 +814,7 @@
     }
    },
    "lancement": {
-    "t": 1798692861,
+    "t": 1798695566,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
