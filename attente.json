@@ -2035,8 +2035,9 @@
     "ArticleLong",
     "CmcRSS"
    ],
-   "statut": "attente",
-   "depuis": 1798832560
+   "statut": "ecarte",
+   "depuis": 1798840417,
+   "motif": "manuel"
   },
   {
    "id": "03290edef9cfd7a8f54f",
@@ -2073,8 +2074,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798837121
+   "statut": "ecarte",
+   "depuis": 1798840417,
+   "motif": "manuel"
   }
  ]
 }
