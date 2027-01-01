@@ -5,3 +5,4 @@ politique-economie #nostrfr
 finances #nostrfr
 cryptos #nostrfr
 tech-numerique #nostrfr
+cybersecurite #nostrfr
