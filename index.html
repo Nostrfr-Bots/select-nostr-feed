@@ -327,7 +327,7 @@ svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-r
 .muted, .krow, .notice, .fgrp { font-size: 15px; } .small, .status, .sub, .alert, .okline, .jm, .ainfo .m { font-size: 14px; }
 
 .edit.txt { width: auto; color: var(--link); font-size: 16px; margin: 0; padding: 0; min-height: 44px; }
-/* « Réorganiser les dossiers » et « + Dossier » : deux boutons sur la même ligne (l'un sous l'autre sur un très petit écran) */
+/* « Réorganiser les flux » et « + Dossier » : deux boutons sur la même ligne (l'un sous l'autre sur un très petit écran) */
 .topbtns { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; } .topbtns button { flex: 1 1 auto; font-size: 15px; padding: 8px 10px; white-space: nowrap; }
 
  .sheet h2 { font-size: 22px; font-weight: 700; }
@@ -343,7 +343,7 @@ svg.pen, .edit.txt svg.pen { width: 1.05em; height: 1.05em; flex: none; margin-r
  .astate .badge { background: none; border: none; padding: 0; font-size: 15px; font-weight: 600; white-space: normal; }
 .abtns { display: flex; justify-content: flex-end; gap: 10px; margin-top: 12px; } .abtns button { background: none; min-height: 46px; padding: 8px 15px; }
 .abtns button.primary { flex: 1; background: var(--accent); } .abtns button.danger { border-color: transparent; padding: 8px 6px; }
-#articles > .wide { margin-top: 6px; }
+#articles > .wide { margin-top: 6px; } #btn-run-complet { margin-top: 16px; }
 /* respiration autour des lignes qui séparent les sections */
 .card, .art { padding: 30px 0; } .card.fcard { padding-top: 24px; } .card.fcard.folded { padding-bottom: 24px; } /* même marge en haut, repliée ou ouverte : le titre ne saute pas */
 .art { padding-bottom: 32px; }
@@ -366,7 +366,6 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     </div>
     <div class="titleline">
       <h1 id="page-title">Publications</h1>
-      <button type="button" id="btn-run-complet" class="primary hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
     </div>
     <div class="hrow">
       <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
@@ -407,6 +406,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <button type="button" class="tab" role="tab" data-atab="valide">Validées</button>
       <button type="button" class="tab" role="tab" data-atab="ecarte">Écartées</button>
     </nav>
+    <button type="button" id="btn-run-complet" class="wide primary">Chercher de nouveaux articles</button>
     <div class="abar"><span class="muted small" id="a-info"></span><select id="a-group" aria-label="Flux affiché"></select></div>
     <div id="articles"></div>
   </section>
@@ -423,7 +423,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     <div class="pane" id="tab-flux">
       <div id="communs"></div>
       <div class="topbtns">
-        <button id="btn-reorder" type="button">Réorganiser les dossiers</button>
+        <button id="btn-reorder" type="button">Réorganiser les flux</button>
         <button type="button" id="btn-new-group" class="primary" aria-label="Créer un dossier">+ Dossier</button>
       </div>
       <div id="accounts"></div>
@@ -1442,9 +1442,9 @@ function renderAccounts() {
   // Pendant la réorganisation, ce qui ne se déplace pas reste à sa place, grisé et inactif
   $("btn-reorder").classList.toggle("hidden", feeds.length + groups.length < 2);
   $("btn-reorder").replaceChildren(...(reorderMode ? [svgIcon(["M5 12l5 5l10 -10"], "pen"), "Terminé"]
-    : [svgIcon(["M3 9l4 -4l4 4m-4 -4v14", "M21 15l-4 4l-4 -4m4 4v-14"], "pen"), "Réorganiser les dossiers"])); // flèches ↑↓
+    : [svgIcon(["M3 9l4 -4l4 4m-4 -4v14", "M21 15l-4 4l-4 -4m4 4v-14"], "pen"), "Réorganiser les flux"])); // flèches ↑↓
   $("btn-reorder").classList.toggle("primary", reorderMode);
-  titleButtons();
+  $("btn-new-group").disabled = reorderMode;
   const arrow = (up, what, off, go) => el("button", { type: "button", class: "move", "aria-label": (up ? "Monter " : "Descendre ") + what, ...(off ? { disabled: "" } : {}), onclick: go },
     svgIcon([up ? "M6 15l6-6 6 6" : "M6 9l6 6 6-6"]));
   const cards = groups.map((g, k) => ({ g, k })); if (feeds.some((f) => !f.group)) cards.push({ g: null });
@@ -1902,18 +1902,12 @@ function showTab(name) {
   }
   for (const p of document.querySelectorAll(".pane")) p.classList.toggle("hidden", p.id !== "tab-" + name);
   if (currentView === "main") setHash(name);
-  titleButtons();
   if (name === "suivi" && loaded) { loadRuns(); loadEtat(); }
 }
 
 // Trois vues : connect (jeton), articles (la liste à valider) et main (l'administration)
 let currentView = "connect";
 function setHash(h) { try { history.replaceState(null, "", "#" + h); } catch (e) {} }
-// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, inactif pendant la réorganisation
-function titleButtons() {
-  $("btn-run-complet").classList.toggle("hidden", currentView !== "articles");
-  $("btn-new-group").disabled = reorderMode;
-}
 function showView(name) {
   currentView = name;
   for (const v of ["connect", "articles", "main"]) $("view-" + v).classList.toggle("hidden", name !== v);
@@ -1921,8 +1915,6 @@ function showView(name) {
   $("sw-articles").classList.toggle("on", name === "articles"); $("sw-admin").classList.toggle("on", name === "main");
   $("sw-articles").setAttribute("aria-pressed", String(name === "articles")); $("sw-admin").setAttribute("aria-pressed", String(name === "main"));
   $("page-title").textContent = name === "articles" ? "Publications" : "Administration";
-  document.querySelector(".hrow").classList.toggle("hidden", name === "articles");
-  titleButtons();
   if (name !== "connect") setHash(name === "articles" ? "articles" : currentTab);
   if (loaded) updateSavebar();
 }
@@ -2280,6 +2272,7 @@ function articleCard(a) {
     buttons.length ? el("div", { class: "abtns" }, ...buttons) : null);
 }
 function renderArticles() {
+  $("btn-run-complet").classList.toggle("hidden", atab !== "attente"); // au-dessus de la liste qu'il remplit
   const box = $("articles");
   for (const t of document.querySelectorAll("[data-atab]")) {
     const n = (queue || []).filter((a) => a.statut === t.dataset.atab).length, on = t.dataset.atab === atab;
