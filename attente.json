@@ -1767,6 +1767,46 @@
    ],
    "statut": "attente",
    "depuis": 1798815530
+  },
+  {
+   "id": "2d9c7485d07dcc294fa0",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin à 99 000 $ en 2027 : CryptoQuant pose ses chiffres, et une alerte que personne n’attendait",
+   "lien": "https://www.cointribune.com/bitcoin-a-99-000-en-2027-cryptoquant-pose-ses-chiffres-et-une-alerte-que-personne-nattendait/",
+   "date": 1798815600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/image-cryptoquant-bitcoin-99000-cointribune.png",
+    "resume": "CryptoQuant voit le bitcoin entre 74 000 $ et 99 000 $ en 2027. Deux conditions décideront : la Fed et la protection post-quantique. L’article Bitcoin à 99 000 $ en 2027 : CryptoQuant pose ses…"
+   },
+   "note": "Bitcoin à 99 000 $ en 2027 : CryptoQuant pose ses chiffres, et une alerte que personne n’attendait\n\nhttps://www.cointribune.com/bitcoin-a-99-000-en-2027-cryptoquant-pose-ses-chiffres-et-une-alerte-que-personne-nattendait/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798818382
+  },
+  {
+   "id": "f44e1c058498861e1d00",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable",
+   "lien": "https://infonewscyber.fr/info/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabine-b3b149987bd0a80b",
+   "date": 1798815632,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/b3b149987bd0a80b.png",
+    "resume": "Enquete Cyberattaque.org. L’année 2027 commence sous tension pour le secteur de la facturation électronique. Cyberattaque.org s’est procuré une..."
+   },
+   "note": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable\n\nhttps://infonewscyber.fr/info/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabine-b3b149987bd0a80b\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798818382
   }
  ]
 }

@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1499012
+  1499015
  ],
  "_liens": [
+  "https://infonewscyber.fr/info/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabine-b3b149987bd0a80b",
+  "https://www.cointribune.com/bitcoin-a-99-000-en-2027-cryptoquant-pose-ses-chiffres-et-une-alerte-que-personne-nattendait/",
   "https://www.bvoltaire.fr/voeux-2027-macron-prepare-sa-posterite-la-france-cherche-encore-son-avenir/",
   "https://www.cointribune.com/crypto-inflation-bloque-3-8-fed-menace-frapper-plus-fort/",
   "https://www.bvoltaire.fr/autant-en-emporte-la-france-mais-ou-est-donc-passe-gaspard-proust/",
@@ -111,6 +113,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039692",
    "https://www.cointribune.com/?p=1039698",
    "https://www.cointribune.com/?p=1039752",
    "https://www.cointribune.com/?p=1039725",
@@ -576,6 +579,7 @@
    "https://www.zataz.com/?p=49322"
   ],
   "https://infonewscyber.fr/rss/fuites.xml": [
+   "b3b149987bd0a80b",
    "ad13b6a033462203",
    "2579e252d1241fc7",
    "639d5646de2aa9cf",
@@ -671,14 +675,14 @@
     },
     "2027-01-01": {
      "notes": 0,
-     "retenus": 6,
+     "retenus": 7,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -716,7 +720,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -770,7 +774,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -807,7 +811,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -845,7 +849,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -882,7 +886,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -920,7 +924,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -957,7 +961,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -994,7 +998,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1031,7 +1035,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1061,7 +1065,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1091,7 +1095,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1121,7 +1125,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1151,7 +1155,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1174,7 +1178,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1197,7 +1201,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1221,7 +1225,7 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1237,35 +1241,25 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.zataz.com/search/fuite/feed/rss2/",
-      "articles": 10
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://infonewscyber.fr/rss/fuites.xml": {
    "jours": {
     "2027-01-01": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://infonewscyber.fr/rss/fuites.xml",
-      "articles": 50
-     }
-    ]
+    "nouveaux_flux": []
    }
   },
   "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/": {
@@ -1279,14 +1273,9 @@
     }
    },
    "lancement": {
-    "t": 1798815530,
+    "t": 1798818382,
     "flux_erreur": [],
-    "nouveaux_flux": [
-     {
-      "url": "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/",
-      "articles": 15
-     }
-    ]
+    "nouveaux_flux": []
    }
   }
  },
