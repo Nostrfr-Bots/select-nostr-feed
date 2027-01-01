@@ -1463,6 +1463,27 @@
    ],
    "statut": "attente",
    "depuis": 1798781910
+  },
+  {
+   "id": "cb03d67b1727e2e59c3e",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Crypto : Pi Network prépare trois lancements majeurs pour début 2027",
+   "lien": "https://www.cointribune.com/crypto-pi-network-prepare-trois-lancements-majeurs-pour-debut-2027/",
+   "date": 1798786800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/pi-network-trois-lancements-2027.png",
+    "resume": "Pi Network prépare le lancement de son Launchpad, de son DEX et de son AMM sur le Mainnet au premier trimestre 2027. L’article Crypto : Pi Network prépare trois lancements majeurs pour début 2027 est…"
+   },
+   "note": "Crypto : Pi Network prépare trois lancements majeurs pour début 2027\n\nhttps://www.cointribune.com/crypto-pi-network-prepare-trois-lancements-majeurs-pour-debut-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Altcoins",
+    "ArticleLong"
+   ],
+   "statut": "attente",
+   "depuis": 1798789651
   }
  ]
 }

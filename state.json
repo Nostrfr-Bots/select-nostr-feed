@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498987
+  1498991
  ],
  "_liens": [
+  "https://www.cointribune.com/crypto-pi-network-prepare-trois-lancements-majeurs-pour-debut-2027/",
   "https://www.causeur.fr/afrique-du-sud-la-jeunesse-afrikaner-entre-survie-et-fantomes-de-lapartheid-340115",
   "https://h16free.com/2027/01/01/85865-et-hop",
   "https://contrepoints.org/presidentielle-2027-le-modele-social-francais-sest-deja-effondre/",
@@ -97,6 +98,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039622",
    "https://www.cointribune.com/?p=1039640",
    "https://www.cointribune.com/?p=1039630",
    "https://www.cointribune.com/?p=1039579",
@@ -281,6 +283,7 @@
    "https://tvl.fr/actus/83-des-francais-se-disent-favorables-a-des-peines-planchers-de-prison-pour-les-personnes-agressant-policiers-selon-un-sondage"
   ],
   "https://tvl.fr/feed": [
+   "https://tvl.fr/ce-que-je-souhaite-vraiment-pour-2027-les-voeux-de-philippe-milliau",
    "https://tvl.fr/trump-iran-un-dernier-coup-pour-la-route-jt-du-jeudi-31-decembre-2026",
    "https://tvl.fr/derriere-le-decor-le-bestofe-2026-des-medias",
    "https://tvl.fr/combien-de-fois-avez-vous-regarde-tv-libertes-cette-annee",
@@ -555,14 +558,14 @@
     },
     "2027-01-01": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -600,7 +603,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -654,7 +657,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -691,7 +694,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -729,7 +732,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -766,7 +769,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -804,7 +807,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -835,13 +838,13 @@
     "2027-01-01": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -878,7 +881,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -915,7 +918,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -945,7 +948,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -975,7 +978,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1005,7 +1008,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1035,7 +1038,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1058,7 +1061,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1081,7 +1084,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1105,7 +1108,7 @@
     }
    },
    "lancement": {
-    "t": 1798785264,
+    "t": 1798789651,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
