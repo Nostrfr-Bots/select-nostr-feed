@@ -1850,8 +1850,9 @@
     "Argent",
     "ArticleCourt"
    ],
-   "statut": "attente",
-   "depuis": 1798823653
+   "statut": "ecarte",
+   "depuis": 1798823969,
+   "motif": "manuel"
   },
   {
    "id": "d9f2b1db72c582ac88a4",
@@ -1869,8 +1870,67 @@
    "categories": [
     "Fuite"
    ],
+   "statut": "ecarte",
+   "depuis": 1798824413,
+   "motif": "manuel"
+  },
+  {
+   "id": "286dcd4db2ce2836c4be",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] Julien Dray, artisan d’un improbable retour de François Hollande ?",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-julien-dray-artisan-dun-improbable-retour-de-francois-hollande/",
+   "date": 1798824298,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/julien-dray-cnews-616x292.png",
+    "resume": "L’année 2027 commence d’une manière très amusante, avec ce numéro de nécromancie socialiste."
+   },
+   "note": "[POINT DE VUE] Julien Dray, artisan d’un improbable retour de François Hollande ?\n\nhttps://www.bvoltaire.fr/point-de-vue-julien-dray-artisan-dun-improbable-retour-de-francois-hollande/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
    "statut": "attente",
-   "depuis": 1798823653
+   "depuis": 1798825525
+  },
+  {
+   "id": "a14b53a4cca0e487f4bb",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque",
+   "lien": "https://infonewscyber.fr/info/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cybera-90f877d64dae25cc",
+   "date": 1798823700,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/90f877d64dae25cc.png",
+    "resume": "Les conséquences de la cyberattaque contre le secteur de la facturation électronique continuent de s’étendre en France. VINCI..."
+   },
+   "note": "🚨 VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque\n\nhttps://infonewscyber.fr/info/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cybera-90f877d64dae25cc\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798825525
+  },
+  {
+   "id": "6444adc781d846f29ad9",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées",
+   "lien": "https://infonewscyber.fr/info/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-fd619936bb74491b",
+   "date": 1798824600,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/fd619936bb74491b.png",
+    "resume": "Le secteur hôtelier continue d’être durement touché par les cyberattaques. Accor, l’un des plus importants groupes hôteliers au..."
+   },
+   "note": "🚨 Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées\n\nhttps://infonewscyber.fr/info/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-fd619936bb74491b\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798825525
   }
  ]
 }
