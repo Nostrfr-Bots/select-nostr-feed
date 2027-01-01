@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   20,
-  1499017
+  1499019
  ],
  "_liens": [
+  "https://infonewscyber.fr/info/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-2d489f3acb235c1e",
+  "https://www.cointribune.com/bitcoin-peter-schiff-predit-une-troisieme-annee-de-baisse-en-2027/",
   "https://www.bvoltaire.fr/a-cuba-le-mirage-dun-nouveau-vietnam-face-aux-offensives-americaines/",
   "https://infonewscyber.fr/info/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabine-b3b149987bd0a80b",
   "https://www.cointribune.com/bitcoin-a-99-000-en-2027-cryptoquant-pose-ses-chiffres-et-une-alerte-que-personne-nattendait/",
@@ -114,6 +116,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039780",
    "https://www.cointribune.com/?p=1039692",
    "https://www.cointribune.com/?p=1039698",
    "https://www.cointribune.com/?p=1039752",
@@ -581,6 +584,7 @@
    "https://www.zataz.com/?p=49322"
   ],
   "https://infonewscyber.fr/rss/fuites.xml": [
+   "2d489f3acb235c1e",
    "b3b149987bd0a80b",
    "ad13b6a033462203",
    "2579e252d1241fc7",
@@ -677,14 +681,14 @@
     },
     "2027-01-01": {
      "notes": 0,
-     "retenus": 7,
+     "retenus": 8,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -722,7 +726,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -776,7 +780,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -813,7 +817,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -851,7 +855,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -888,7 +892,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -926,7 +930,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -963,7 +967,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1000,7 +1004,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1037,7 +1041,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1067,7 +1071,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1097,7 +1101,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1127,7 +1131,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1157,7 +1161,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1180,7 +1184,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1203,7 +1207,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1227,7 +1231,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1243,7 +1247,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1252,14 +1256,14 @@
    "jours": {
     "2027-01-01": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1275,7 +1279,7 @@
     }
    },
    "lancement": {
-    "t": 1798821001,
+    "t": 1798823653,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

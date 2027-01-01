@@ -1826,8 +1826,49 @@
    "categories": [
     "Articles"
    ],
+   "statut": "ecarte",
+   "depuis": 1798822531,
+   "motif": "manuel"
+  },
+  {
+   "id": "d585032729c830f9a40c",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : Peter Schiff prédit une troisième année de baisse en 2027",
+   "lien": "https://www.cointribune.com/bitcoin-peter-schiff-predit-une-troisieme-annee-de-baisse-en-2027/",
+   "date": 1798822800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/bitcoin-peter-schiff-troisieme-annee-baisse-2027.png",
+    "resume": "Peter Schiff prévoit une troisième année de baisse pour le bitcoin en 2027. Son refuge, l’argent métal, sort pourtant d’un recul de près de 40 %. L’article Bitcoin : Peter Schiff prédit une troisième…"
+   },
+   "note": "Bitcoin : Peter Schiff prédit une troisième année de baisse en 2027\n\nhttps://www.cointribune.com/bitcoin-peter-schiff-predit-une-troisieme-annee-de-baisse-en-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Argent",
+    "ArticleCourt"
+   ],
    "statut": "attente",
-   "depuis": 1798821001
+   "depuis": 1798823653
+  },
+  {
+   "id": "d9f2b1db72c582ac88a4",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques",
+   "lien": "https://infonewscyber.fr/info/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-2d489f3acb235c1e",
+   "date": 1798822720,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/2d489f3acb235c1e.png",
+    "resume": "L’année 2027 commence sous tension pour Michelin. Ce vendredi 1er janvier, le géant français du pneumatique a annoncé..."
+   },
+   "note": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques\n\nhttps://infonewscyber.fr/info/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-2d489f3acb235c1e\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798823653
   }
  ]
 }
