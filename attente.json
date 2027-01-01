@@ -1786,8 +1786,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798818382
+   "statut": "ecarte",
+   "depuis": 1798820673,
+   "motif": "manuel"
   },
   {
    "id": "f44e1c058498861e1d00",
@@ -1805,8 +1806,28 @@
    "categories": [
     "Fuite"
    ],
+   "statut": "ecarte",
+   "depuis": 1798820673,
+   "motif": "manuel"
+  },
+  {
+   "id": "40c5b123c248cfe6ab5e",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "À Cuba, le mirage d’un « nouveau Vietnam » face aux offensives américaines",
+   "lien": "https://www.bvoltaire.fr/a-cuba-le-mirage-dun-nouveau-vietnam-face-aux-offensives-americaines/",
+   "date": 1798819795,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/uh-1d-drops-supplies-to-company-d-1st-battalion-7th-cavalry-in-dense-jungle-616x450.jpg",
+    "resume": "La première puissance militaire est opposée à des bateaux de pêche reconvertis et une défense anti-aérienne obsolète."
+   },
+   "note": "À Cuba, le mirage d’un « nouveau Vietnam » face aux offensives américaines\n\nhttps://www.bvoltaire.fr/a-cuba-le-mirage-dun-nouveau-vietnam-face-aux-offensives-americaines/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
    "statut": "attente",
-   "depuis": 1798818382
+   "depuis": 1798821001
   }
  ]
 }
