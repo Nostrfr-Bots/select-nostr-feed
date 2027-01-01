@@ -1704,8 +1704,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798812945
+   "statut": "ecarte",
+   "depuis": 1798823654,
+   "motif": "manuel"
   },
   {
    "id": "6c2fd6849ac177dcb96e",
@@ -1765,8 +1766,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798815530
+   "statut": "ecarte",
+   "depuis": 1798823654,
+   "motif": "manuel"
   },
   {
    "id": "2d9c7485d07dcc294fa0",
