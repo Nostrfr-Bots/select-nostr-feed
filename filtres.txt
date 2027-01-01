@@ -362,3 +362,10 @@ infonewscyber titre: le bilan d’une année noire
 infonewscyber url: /info/recapitulatif-
 infonewscyber url: /info/dans-le-reste-de-l-actualite-
 infonewscyber url: zataz-lance-son-observatoire
+
+numerama titre: on vous raconte la semaine Cyberguerre
+numerama titre: (vidéo)
+numerama url: -le-recap-de-la-semaine.html
+numerama url: -affaires-cyber-qui-ont-marque-la-decennie-
+numerama url: -cyberattaques-les-plus-inquietantes-de-lannee-
+
