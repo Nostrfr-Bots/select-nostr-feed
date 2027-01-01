@@ -1644,6 +1644,26 @@
    "statut": "ecarte",
    "depuis": 1798801733,
    "motif": "manuel"
+  },
+  {
+   "id": "ddaa1a1de65d4f3f865d",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[LES DINGUERIES DE LFI] Réparer le traumatisme psychique du vécu raciste (3/5)",
+   "lien": "https://www.bvoltaire.fr/les-dingueries-de-lfi-reparer-le-traumatisme-psychique-du-vecu-raciste-3-5/",
+   "date": 1798806190,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/lfi4-616x347.jpg",
+    "resume": "Si Jean-Luc Mélenchon voulait promettre de verser un tribut aux « racisés », il ne ferait pas autrement."
+   },
+   "note": "[LES DINGUERIES DE LFI] Réparer le traumatisme psychique du vécu raciste (3/5)\n\nhttps://www.bvoltaire.fr/les-dingueries-de-lfi-reparer-le-traumatisme-psychique-du-vecu-raciste-3-5/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798806263
   }
  ]
 }
