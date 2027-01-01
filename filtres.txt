@@ -354,3 +354,10 @@ zataz url: cyber-actualites-zataz-de-la-semaine
 zataz url: /retrospective-
 zataz url: /chronologie-des-fuites-de-donnees-
 zataz url: fuites-de-liquide-electronique
+
+
+infonewscyber url: /info/recapitulatif-
+infonewscyber url: /info/dans-le-reste-de-l-actualite-
+infonewscyber titre: on vous raconte la semaine cyberguerre
+infonewscyber url: zataz-lance-son-observatoire
+infonewscyber titre: le bilan d’une année noire
