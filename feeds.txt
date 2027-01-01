@@ -5,27 +5,27 @@
 # categories=non : pas de hashtags tirés des catégories de l'article.
 # dossier=theme : dossier du flux (voir dossiers.txt).
 
-https://www.bvoltaire.fr/feed/ bvoltaire categories=non dossier=politique-economie
-https://www.ojim.fr/feed/ ojim categories=non dossier=politique-economie
-https://contrepoints.org/feed/ contrepoints categories=non dossier=politique-economie
-https://lincorrect.org/feed/ lincorrect categories=non dossier=politique-economie
-https://www.causeur.fr/feed causeur categories=non dossier=politique-economie
-https://tvl.fr/linfo-continue/feed tvlactu categories=non dossier=politique-economie
-https://tvl.fr/feed tvlibertes categories=non dossier=politique-economie
-https://institutdeslibertes.org/feed/ institut-libertes categories=non dossier=politique-economie
-https://contribuablesassocies.org/feed/ contribuables categories=non dossier=politique-economie
-https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categories=non dossier=politique-economie
-https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=politique-economie
-https://h16free.com/feed hashtable categories=non dossier=politique-economie
+https://www.bvoltaire.fr/feed/ bvoltaire categories=non dossier=Politique-Économie
+https://www.ojim.fr/feed/ ojim categories=non dossier=Politique-Économie
+https://contrepoints.org/feed/ contrepoints categories=non dossier=Politique-Économie
+https://lincorrect.org/feed/ lincorrect categories=non dossier=Politique-Économie
+https://www.causeur.fr/feed causeur categories=non dossier=Politique-Économie
+https://tvl.fr/linfo-continue/feed tvlactu categories=non dossier=Politique-Économie
+https://tvl.fr/feed tvlibertes categories=non dossier=Politique-Économie
+https://institutdeslibertes.org/feed/ institut-libertes categories=non dossier=Politique-Économie
+https://contribuablesassocies.org/feed/ contribuables categories=non dossier=Politique-Économie
+https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml libertis categories=non dossier=Politique-Économie
+https://nostrfr-bots.github.io/rss-generator/feeds/ifrap.xml ifrap categories=non dossier=Politique-Économie
+https://h16free.com/feed hashtable categories=non dossier=Politique-Économie
 
-https://www.lafinancepourtous.com/feed/ lafinancepourtous categories=non dossier=finances
+https://www.lafinancepourtous.com/feed/ lafinancepourtous categories=non dossier=Finances
 
-https://www.cointribune.com/feed/ cointribune categories=non dossier=cryptos
-https://journalducoin.com/feed/ journalducoin categories=non dossier=cryptos
+https://www.cointribune.com/feed/ cointribune categories=non dossier=Cryptos
+https://journalducoin.com/feed/ journalducoin categories=non dossier=Cryptos
 
-https://siecledigital.fr/feed/ siecledigital categories=non dossier=tech-numerique
-https://next.ink/feed/free/ next categories=non dossier=tech-numerique
+https://siecledigital.fr/feed/ siecledigital categories=non dossier=Tech-Numérique
+https://next.ink/feed/free/ next categories=non dossier=Tech-Numérique
 
-https://www.zataz.com/search/fuite/feed/rss2/ zataz categories=non dossier=cybersecurite
-https://infonewscyber.fr/rss/fuites.xml infonewscyber categories=non dossier=cybersecurite
-https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/ numerama categories=non dossier=cybersecurite
+https://www.zataz.com/search/fuite/feed/rss2/ zataz categories=non dossier=Cybersécurité
+https://infonewscyber.fr/rss/fuites.xml infonewscyber categories=non dossier=Cybersécurité
+https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/ numerama categories=non dossier=Cybersécurité

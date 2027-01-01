@@ -44,7 +44,7 @@ url: /contenu-sponsorisé/
 url: /contenus-sponsorisés/
 url: /guide-achat/
 
-# ========== DOSSIER politique-economie ==========
+# ========== DOSSIER Politique-Économie ==========
 
 # --- bvoltaire ---
 # Exclure
@@ -288,7 +288,7 @@ hashtable url: -message-de-service
 hashtable url: -manuel-de-survie-solide
 hashtable url: assemblee-sortie-de-banque
 
-# ========== DOSSIER finances ==========
+# ========== DOSSIER Finances ==========
 
 # --- lafinancepourtous ---
 # Exclure
@@ -313,7 +313,7 @@ lafinancepourtous url: /next-challenge-
 lafinancepourtous url: -des-outils-pedagogiques-pour-bien-aborder-la-rentree-
 lafinancepourtous url: -il-est-encore-temps-de-faire-rimer-generosite-et-fiscalite/
 
-# ========== DOSSIER tech-numerique ==========
+# ========== DOSSIER Tech-Numérique ==========
 
 # --- next ---
 # Exclure
@@ -341,7 +341,7 @@ next url: -annus-horribilis-
 next url: -sacre-jeu-de-lannee-
 next url: -telechargeable-gratuitement-jusqua-
 
-# ========== DOSSIER cybersecurite ==========
+# ========== DOSSIER Cybersécurité ==========
 
 # --- zataz ---
 # Exclure
@@ -363,9 +363,10 @@ infonewscyber url: /info/recapitulatif-
 infonewscyber url: /info/dans-le-reste-de-l-actualite-
 infonewscyber url: zataz-lance-son-observatoire
 
+# --- numerama ---
+# Exclure
 numerama titre: on vous raconte la semaine Cyberguerre
 numerama titre: (vidéo)
 numerama url: -le-recap-de-la-semaine.html
 numerama url: -affaires-cyber-qui-ont-marque-la-decennie-
 numerama url: -cyberattaques-les-plus-inquietantes-de-lannee-
-
