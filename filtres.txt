@@ -340,3 +340,16 @@ next url: outil-next-comparez
 next url: -annus-horribilis-
 next url: -sacre-jeu-de-lannee-
 next url: -telechargeable-gratuitement-jusqua-
+
+
+zataz url: service-veille-zataz-
+zataz url: service-veille-de-zataz-
+zataz url: service-veille-un-service-rapide-
+zataz url: zataz-lance-son-observatoire
+zataz url: cyberinfo-de-la-semaine
+zataz url: cyber-actualites-zataz-de-la-semaine
+zataz url: /retrospective-
+zataz url: /chronologie-des-fuites-de-donnees-
+zataz url: fuites-de-liquide-electronique
+
+
