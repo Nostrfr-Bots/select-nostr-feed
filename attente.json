@@ -2055,8 +2055,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798834737
+   "statut": "ecarte",
+   "depuis": 1798844770,
+   "motif": "manuel"
   },
   {
    "id": "7fceedff11e8e7e46ed8",
