@@ -1461,8 +1461,9 @@
     "Afrikaners",
     "AfriqueDuSud"
    ],
-   "statut": "attente",
-   "depuis": 1798781910
+   "statut": "ecarte",
+   "depuis": 1798795180,
+   "motif": "manuel"
   },
   {
    "id": "cb03d67b1727e2e59c3e",
@@ -1482,8 +1483,9 @@
     "Altcoins",
     "ArticleLong"
    ],
-   "statut": "attente",
-   "depuis": 1798789651
+   "statut": "ecarte",
+   "depuis": 1798795180,
+   "motif": "manuel"
   },
   {
    "id": "b5e341651cead2ea3c21",
@@ -1503,8 +1505,9 @@
     "Société",
     "Technologie"
    ],
-   "statut": "attente",
-   "depuis": 1798792726
+   "statut": "ecarte",
+   "depuis": 1798795434,
+   "motif": "manuel"
   },
   {
    "id": "5745f60f052b7c9a5917",
@@ -1524,8 +1527,49 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
+   "statut": "ecarte",
+   "depuis": 1798795180,
+   "motif": "manuel"
+  },
+  {
+   "id": "85218bf6d6086149dfbb",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Personnalités télé préférées : le triomphe de CNews !",
+   "lien": "https://www.bvoltaire.fr/personnalites-tele-preferees-le-triomphe-de-cnews/",
+   "date": 1798795039,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2025/04/pascal-praud-616x348.jpg",
+    "resume": "Le classement de TV Magazine consacre Cyril Hanouna et CNews, infligeant un camouflet aux bien-pensants."
+   },
+   "note": "Personnalités télé préférées : le triomphe de CNews !\n\nhttps://www.bvoltaire.fr/personnalites-tele-preferees-le-triomphe-de-cnews/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
    "statut": "attente",
-   "depuis": 1798792726
+   "depuis": 1798795914
+  },
+  {
+   "id": "4d38299cf3322758bc81",
+   "nom": "journalducoin",
+   "dossier": "cryptos",
+   "flux": "https://journalducoin.com/feed/",
+   "titre": "Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre",
+   "lien": "https://journalducoin.com/actualites/bittensor-piratage-portefeuilles-19-incidents-arisk/",
+   "date": 1798793400,
+   "apercu": {
+    "image": "https://journalducoin.com/wp-content/uploads/2027/01/bittensor-piratage-deux-chaines-croisees-29207335.jpg",
+    "resume": "Arisk relie les portefeuilles du pirate de Bittensor à 19 incidents depuis septembre. Chainalysis a repéré une erreur de 1,78 million de dollars. L’article Piratage de Bittensor : la piste des fonds…"
+   },
+   "note": "Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre\n\nhttps://journalducoin.com/actualites/bittensor-piratage-portefeuilles-19-incidents-arisk/\n#nostrfr",
+   "categories": [
+    "Cryptomonnaies",
+    "DeFiFinanceDécentralisée",
+    "Bittensor"
+   ],
+   "statut": "attente",
+   "depuis": 1798795914
   }
  ]
 }
