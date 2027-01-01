@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1499010
+  1499012
  ],
  "_liens": [
+  "https://www.bvoltaire.fr/voeux-2027-macron-prepare-sa-posterite-la-france-cherche-encore-son-avenir/",
   "https://www.cointribune.com/crypto-inflation-bloque-3-8-fed-menace-frapper-plus-fort/",
   "https://www.bvoltaire.fr/autant-en-emporte-la-france-mais-ou-est-donc-passe-gaspard-proust/",
   "https://www.bvoltaire.fr/tribune-que-souhaiter-a-la-france-pour-2027/",
@@ -151,6 +152,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941409",
    "https://www.bvoltaire.fr/?p=941411",
    "https://www.bvoltaire.fr/?p=941325",
    "https://www.bvoltaire.fr/?p=938986",
@@ -560,6 +562,87 @@
    "https://www.lafinancepourtous.com/?p=61209",
    "https://www.lafinancepourtous.com/?p=61180",
    "https://www.lafinancepourtous.com/?p=61162"
+  ],
+  "https://www.zataz.com/search/fuite/feed/rss2/": [
+   "https://www.zataz.com/?p=49404",
+   "https://www.zataz.com/?p=49396",
+   "https://www.zataz.com/?p=49392",
+   "https://www.zataz.com/?p=49384",
+   "https://www.zataz.com/?p=49377",
+   "https://www.zataz.com/?p=49369",
+   "https://www.zataz.com/?p=49348",
+   "https://www.zataz.com/?p=49340",
+   "https://www.zataz.com/?p=49332",
+   "https://www.zataz.com/?p=49322"
+  ],
+  "https://infonewscyber.fr/rss/fuites.xml": [
+   "ad13b6a033462203",
+   "2579e252d1241fc7",
+   "639d5646de2aa9cf",
+   "6a7fe619ac18acd1",
+   "99516a390596cfe4",
+   "d2dd6edda5b6eaa1",
+   "e11e4fb4ad53867b",
+   "2d88ff376e3e4e68",
+   "40b558c01ce1015a",
+   "37974ee8056060b0",
+   "4578bca142d7b4f2",
+   "11193879d5025729",
+   "dea8bd80e81348dc",
+   "4dd5e946306924f4",
+   "8270ffa0d3eaf86a",
+   "85a8f14631be8bc1",
+   "620f6780a0db71da",
+   "eae1c1773adf0dc3",
+   "bb0867cb1b3487ba",
+   "96396d344e9c6004",
+   "d0eb1865e07a0e80",
+   "fb5da57e770973fc",
+   "91b027763b6c07b3",
+   "c2f91f5b1a53cf92",
+   "69cbcca63a2f74ba",
+   "d16b2ade6a70e3ac",
+   "c410e0c266269fb7",
+   "3574aa7e2a061169",
+   "419584889c105b17",
+   "0b29bfb190a64c56",
+   "f26e7573cdfdfbdd",
+   "6a91dd324276efe5",
+   "b397235be7c075a2",
+   "7ae0539b57eb7bf7",
+   "07e6834927c6b049",
+   "652307db17f6fbe2",
+   "910fb599697ee8ed",
+   "fb4a7f0dac6878c6",
+   "44ce57562f7e33e7",
+   "3236c82ad1b3c2ea",
+   "74bf775ef1505e4e",
+   "09969508b410c3ab",
+   "a0d692c8718f3b2b",
+   "11bc0e57f9964bf1",
+   "7ca73015e6472f1e",
+   "8270eae988fa3b1e",
+   "32acd9e28ec06656",
+   "a5c19a2e47ec6423",
+   "4002a00eb67f5a86",
+   "4325fba9f3ebd445"
+  ],
+  "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/": [
+   "https://www.numerama.com/cyberguerre/2410975-surveillez-les-petits-prelevements-le-piratage-de-keepcool-et-neoness-expose-des-rib-et-des-mandats-sepa-voici-ce-quun-escroc-peut-en-faire.html",
+   "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html",
+   "https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html",
+   "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+   "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
+   "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html",
+   "https://www.numerama.com/cyberguerre/2385419-infantino-peut-souffler-des-hackers-ont-pirate-la-fifa-mais-epargne-son-projet-le-plus-sensible.html",
+   "https://www.numerama.com/cyberguerre/2383587-laviation-civile-francaise-annonce-le-piratage-de-son-site-de-paiement-les-hackers-ont-mis-la-main-sur-le-cryptogramme-des-cartes-bancaires.html",
+   "https://www.numerama.com/cyberguerre/2379511-un-gang-cybercriminel-revendique-le-vol-de-donnees-chez-visa-mastercard-et-jpmorgan.html",
+   "https://www.numerama.com/cyberguerre/2371399-mauvaise-surprise-notion-decouvre-que-des-conversations-avec-son-ia-ont-ete-volees-chez-un-prestataire.html",
+   "https://www.numerama.com/cyberguerre/1164940-5-sites-pour-savoir-si-vos-infos-ont-fuite-sur-le-web.html",
+   "https://www.numerama.com/cyberguerre/2363547-reservations-dhotel-identite-des-accompagnants-documents-personnels-ces-deux-editeurs-francais-de-logiciels-ont-ete-pirates-a-quelques-jours-dintervalle.html",
+   "https://www.numerama.com/cyberguerre/2361321-chez-cloudflare-un-modele-dia-a-renvoye-a-certains-clients-le-contenu-des-requetes-dautres-utilisateurs.html",
+   "https://www.numerama.com/cyberguerre/2350783-votre-compte-telegram-nest-plus-seulement-le-votre-une-faille-de-telegram-desktop-permettait-de-voler-un-compte-en-un-clic.html",
+   "https://www.numerama.com/cyberguerre/2348265-identite-reservations-numero-de-chambre-une-faille-dans-ce-logiciel-hotelier-francais-expose-les-clients-de-1-500-etablissements.html"
   ]
  },
  "_activite": {
@@ -595,7 +678,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -626,14 +709,14 @@
     },
     "2027-01-01": {
      "notes": 1,
-     "retenus": 6,
+     "retenus": 7,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -687,7 +770,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -724,7 +807,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -762,7 +845,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -799,7 +882,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -837,7 +920,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -874,7 +957,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -911,15 +994,9 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798815530,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://journalducoin.com/feed/": {
@@ -954,7 +1031,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -984,15 +1061,9 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
-    "flux_erreur": [
-     {
-      "url": "https://contribuablesassocies.org/feed/",
-      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798815530,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -1020,7 +1091,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1050,7 +1121,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1080,7 +1151,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1103,7 +1174,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1126,7 +1197,7 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1150,9 +1221,72 @@
     }
    },
    "lancement": {
-    "t": 1798812945,
+    "t": 1798815530,
     "flux_erreur": [],
     "nouveaux_flux": []
+   }
+  },
+  "https://www.zataz.com/search/fuite/feed/rss2/": {
+   "jours": {
+    "2027-01-01": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798815530,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://www.zataz.com/search/fuite/feed/rss2/",
+      "articles": 10
+     }
+    ]
+   }
+  },
+  "https://infonewscyber.fr/rss/fuites.xml": {
+   "jours": {
+    "2027-01-01": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798815530,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://infonewscyber.fr/rss/fuites.xml",
+      "articles": 50
+     }
+    ]
+   }
+  },
+  "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/": {
+   "jours": {
+    "2027-01-01": {
+     "notes": 0,
+     "retenus": 0,
+     "exclus": 0,
+     "doublons": 0,
+     "max": 0
+    }
+   },
+   "lancement": {
+    "t": 1798815530,
+    "flux_erreur": [],
+    "nouveaux_flux": [
+     {
+      "url": "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/",
+      "articles": 15
+     }
+    ]
    }
   }
  },

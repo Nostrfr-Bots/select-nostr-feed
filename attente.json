@@ -1723,8 +1723,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798812945
+   "statut": "ecarte",
+   "depuis": 1798813569,
+   "motif": "manuel"
   },
   {
    "id": "ff8da8ac69dc87bb78ff",
@@ -1744,8 +1745,28 @@
     "ArticleCourt",
     "BitcoinBTC"
    ],
+   "statut": "ecarte",
+   "depuis": 1798813569,
+   "motif": "manuel"
+  },
+  {
+   "id": "a2a5895474fa9d632abf",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Voeux 2027 : Macron prépare sa postérité, la France cherche encore son avenir",
+   "lien": "https://www.bvoltaire.fr/voeux-2027-macron-prepare-sa-posterite-la-france-cherche-encore-son-avenir/",
+   "date": 1798815283,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/macron-616x340.png",
+    "resume": "Pour ses derniers vœux, Emmanuel Macron renvoie son bilan à l’Histoire, quand les Français attendent des réponses."
+   },
+   "note": "Voeux 2027 : Macron prépare sa postérité, la France cherche encore son avenir\n\nhttps://www.bvoltaire.fr/voeux-2027-macron-prepare-sa-posterite-la-france-cherche-encore-son-avenir/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
    "statut": "attente",
-   "depuis": 1798812945
+   "depuis": 1798815530
   }
  ]
 }
