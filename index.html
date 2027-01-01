@@ -40,6 +40,7 @@ h2 { font-size: 17px; font-weight: 600; margin: 0; }
 .muted { color: var(--muted); }
 button { font: inherit; border: 1px solid var(--line); color: var(--text); padding: 10px 14px; cursor: pointer; }
 button:disabled { opacity: .55; cursor: default; }
+#communs[inert] > .card { opacity: .55; }
 button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 700; }
 button.danger { color: var(--danger); }
 button.link { border: none; background: none; color: var(--link); }
@@ -381,7 +382,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     </div>
     <div class="titleline">
       <h1 id="page-title">Publications</h1>
-      <button type="button" id="btn-run-complet" class="hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
+      <button type="button" id="btn-run-complet" class="primary hidden" aria-label="Chercher de nouveaux articles">Chercher</button>
     </div>
     <div class="hrow">
       <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
@@ -444,7 +445,7 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
       <div id="accounts"></div>
       <div id="empty" class="card muted hidden">Aucun flux pour l'instant. Commence par « + Dossier », puis ajoute des flux dans sa carte.</div>
       <div id="invalid" class="card hidden"></div>
-      <button type="button" class="wide" id="btn-run-analyse">Tester les flux et les filtres</button>
+      <button type="button" class="wide primary" id="btn-run-analyse">Tester les flux et les filtres</button>
       <div class="muted small" style="margin-top:8px">Liste tous les articles des flux, avec l'effet des filtres, sans rien enregistrer. Le résultat est dans le journal du lancement, onglet Suivi.</div>
     </div>
 
@@ -480,6 +481,10 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <div class="muted small" style="margin-top:8px">Passé ce délai, l'article est écarté. Il reste 7 jours dans « Écartées », où tu peux le remettre à valider.</div>
       </div>
 
+      <div class="card fcard folded" data-fold="avance">
+        <div class="sh"><div><div class="st">Avancé</div><div class="sd">Résumé par ChatGPT, relais de recherche et connexion à GitHub</div></div></div>
+      </div>
+      <div id="avance" class="hidden">
       <div class="card">
         <div class="sh"><div><div class="st">Résumé par ChatGPT</div><div class="sd">Remplace le titre de l'article dans la note</div></div></div>
         <label for="s-gpt">Adresse de ton projet (facultatif)</label>
@@ -488,10 +493,6 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
         <div class="error" id="gpt-error"></div>
       </div>
 
-      <div class="card fcard folded" data-fold="avance">
-        <div class="sh"><div><div class="st">Avancé</div><div class="sd">Relais de recherche et connexion à GitHub</div></div></div>
-      </div>
-      <div id="avance" class="hidden">
       <div class="card">
         <div class="sh"><div><div class="st">Relais de recherche</div><div class="sd">Où trouver la liste de relais de ton compte</div></div></div>
         <div id="relays-notice"></div>
@@ -1411,7 +1412,7 @@ function renderCompte() {
   if (pb) box.append(el("div", { class: "notice warn", style: "margin:8px 0" }, r.etat === "injoignable"
     ? "Les relais de recherche n'ont pas répondu. Nouvel essai au prochain lancement ; les notes validées restent en file."
     : "Rien n'est publié pour l'instant. Règle les relais d'écriture de ton compte dans ton appli Nostr (liste NIP-65) : le bot les trouvera au lancement suivant."));
-  else if (r) box.append(el("div", { class: "mono rlist" }, ...r.relais.map((u) => el("div", {}, u.replace("wss://", "")))));
+  else if (r) box.append(el("div", { class: "rlist" }, ...r.relais.map((u) => el("div", {}, u))));
   const inp = el("input", { id: "s-client", maxlength: "50", placeholder: "ex. Ma sélection", autocomplete: "off", spellcheck: "false" }); inp.value = client;
   inp.addEventListener("input", () => { client = inp.value; updateSavebar(); });
   box.append(el("label", { for: "s-client" }, "Mention client (facultatif)"), inp,
@@ -1454,7 +1455,7 @@ function renderAccounts() {
   const saved = savedFeedLines(), names = accountsInOrder();
   $("empty").classList.toggle("hidden", feeds.length + groups.length > 0);
   if (feeds.length + groups.length < 2) reorderMode = false;
-  // Boutons du haut : côte à côte ; un seul (pleine largeur) pendant la réorganisation ou s'il n'y a rien à réorganiser
+  // Pendant la réorganisation, ce qui ne se déplace pas reste à sa place, grisé et inactif
   $("btn-reorder").classList.toggle("hidden", feeds.length + groups.length < 2);
   $("btn-reorder").replaceChildren(...(reorderMode ? [svgIcon(["M5 12l5 5l10 -10"], "pen"), "Terminé"]
     : [svgIcon(["M3 9l4 -4l4 4m-4 -4v14", "M21 15l-4 4l-4 -4m4 4v-14"], "pen"), "Réorganiser les dossiers"])); // flèches ↑↓
@@ -1479,13 +1480,12 @@ function renderAccounts() {
           arrow(true, f.account, n === 0, () => moveFeed(f, -1)), arrow(false, f.account, n === mine.length - 1, () => moveFeed(f, 1))));
       } else card.append(...feedRow(f, saved, n === mine.length - 1 && !g));
     });
-    if (!reorderMode && g) card.append(el("button", { type: "button", class: "link add adroite", onclick: () => openForm({ mode: "feed-new", group: g.name }) }, "+ Ajouter un flux"));
+    if (g) card.append(el("button", { type: "button", class: "link add adroite", ...(reorderMode ? { disabled: "" } : {}), onclick: () => openForm({ mode: "feed-new", group: g.name }) }, "+ Ajouter un flux"));
     list.append(card);
   }
-  if (!reorderMode) { // filtres communs, puis règles d'un nom qui n'existe plus dans les flux
-    const orphans = [...new Set([...filters.map((f) => f.compte), ...inclusionOn])].filter((n) => n && !names.includes(n));
-    $("communs").append(filterCard(""), ...orphans.map(filterCard));
-  }
+  // Filtres communs, puis règles d'un nom qui n'existe plus dans les flux
+  const orphans = [...new Set([...filters.map((f) => f.compte), ...inclusionOn])].filter((n) => n && !names.includes(n));
+  $("communs").append(filterCard(""), ...orphans.map(filterCard)); $("communs").toggleAttribute("inert", reorderMode);
 
   const inv = $("invalid"); inv.replaceChildren();
   inv.classList.toggle("hidden", invalidLines.length === 0);
@@ -1496,9 +1496,9 @@ function renderAccounts() {
   }
 }
 
-// Filtres propres à un flux : [« 2 inclusions », « Aucune exclusion »]
+// Filtres propres à un flux : [« 2 inclusions », « 0 exclusion »]
 function filterCounts(acc) {
-  const count = (type, what) => { const n = filters.filter((x) => x.compte === acc && x.type === type).length; return [n, (n || "Aucune") + " " + what + (n > 1 ? "s" : "")]; };
+  const count = (type, what) => { const n = filters.filter((x) => x.compte === acc && x.type === type).length; return [n, plural(n, what, what + "s")]; };
   const [n, incl] = count("seulement", "inclusion");
   return [incl + (n && !inclusionOn.includes(acc) ? " en pause" : ""), count("exclure", "exclusion")[1]];
 }
@@ -1925,10 +1925,10 @@ function showTab(name) {
 // Trois vues : connect (jeton), articles (la liste à valider) et main (l'administration)
 let currentView = "connect";
 function setHash(h) { try { history.replaceState(null, "", "#" + h); } catch (e) {} }
-// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, masqué pendant la réorganisation
+// Bouton à droite du titre : « Chercher » dans Publications. « + Dossier » est dans l'onglet Flux, inactif pendant la réorganisation
 function titleButtons() {
   $("btn-run-complet").classList.toggle("hidden", currentView !== "articles");
-  $("btn-new-group").classList.toggle("hidden", reorderMode);
+  $("btn-new-group").disabled = reorderMode;
 }
 function showView(name) {
   currentView = name;
