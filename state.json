@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   20,
-  1498981
+  1498984
  ],
  "_liens": [
+  "https://www.causeur.fr/afrique-du-sud-la-jeunesse-afrikaner-entre-survie-et-fantomes-de-lapartheid-340115",
   "https://h16free.com/2027/01/01/85865-et-hop",
   "https://contrepoints.org/presidentielle-2027-le-modele-social-francais-sest-deja-effondre/",
   "https://contrepoints.org/les-entreprises-familiales-permettent-de-proteger-lemploi/",
@@ -237,6 +238,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340115",
    "https://www.causeur.fr/?p=340102",
    "https://www.causeur.fr/?p=340088",
    "https://www.causeur.fr/?p=340068",
@@ -560,7 +562,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -598,7 +600,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -652,7 +654,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -689,7 +691,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -727,7 +729,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -757,14 +759,14 @@
     },
     "2027-01-01": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -802,7 +804,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -839,7 +841,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -876,15 +878,9 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798781910,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://journalducoin.com/feed/": {
@@ -919,7 +915,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -949,7 +945,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -979,7 +975,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1009,7 +1005,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1039,7 +1035,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1062,7 +1058,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1085,7 +1081,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1109,7 +1105,7 @@
     }
    },
    "lancement": {
-    "t": 1798778391,
+    "t": 1798781910,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

@@ -1442,6 +1442,27 @@
    "statut": "ecarte",
    "depuis": 1798762940,
    "motif": "manuel"
+  },
+  {
+   "id": "2755dfaeffa705923b1a",
+   "nom": "causeur",
+   "dossier": "politique-economie",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Afrique du Sud: la jeunesse afrikaner entre survie et fantômes de l’apartheid",
+   "lien": "https://www.causeur.fr/afrique-du-sud-la-jeunesse-afrikaner-entre-survie-et-fantomes-de-lapartheid-340115",
+   "date": 1798779480,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2026/12/Orania-Afrique-du-Sud-scaled-e1798724966963.png",
+    "resume": "Trente-deux ans après les premières élections multiraciales, les jeunes Afrikaners, nés pour la plupart après l’apartheid, héritent d’une histoire qu’ils n’ont pas écrite. Entre regard critique…"
+   },
+   "note": "Afrique du Sud: la jeunesse afrikaner entre survie et fantômes de l’apartheid\n\nhttps://www.causeur.fr/afrique-du-sud-la-jeunesse-afrikaner-entre-survie-et-fantomes-de-lapartheid-340115\n#nostrfr",
+   "categories": [
+    "Monde",
+    "Afrikaners",
+    "AfriqueDuSud"
+   ],
+   "statut": "attente",
+   "depuis": 1798781910
   }
  ]
 }
