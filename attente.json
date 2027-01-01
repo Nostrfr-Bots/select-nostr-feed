@@ -1891,8 +1891,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798825525
+   "statut": "ecarte",
+   "depuis": 1798825840,
+   "motif": "manuel"
   },
   {
    "id": "a14b53a4cca0e487f4bb",
@@ -1910,8 +1911,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798825525
+   "statut": "ecarte",
+   "depuis": 1798825840,
+   "motif": "manuel"
   },
   {
    "id": "6444adc781d846f29ad9",
@@ -1929,8 +1931,87 @@
    "categories": [
     "Fuite"
    ],
+   "statut": "ecarte",
+   "depuis": 1798825840,
+   "motif": "manuel"
+  },
+  {
+   "id": "5da7be2909d1f63a50da",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Ethereum : +92 millions de nouvelles adresses en 2026, merci aux arnaqueurs ?",
+   "lien": "https://www.cointribune.com/ethereum-92-millions-de-nouvelles-adresses-en-2026-merci-aux-arnaqueurs/",
+   "date": 1798826400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Crypto-Ethereum-Adresses.jpg",
+    "resume": "En 2026, Ethereum a franchi la barre historique des 92,1 millions de nouvelles adresses créées, mais dans les coulisses du marché crypto, les arnaqueurs jouent un rôle majeur dans cette envolée. Un…"
+   },
+   "note": "Ethereum : +92 millions de nouvelles adresses en 2026, merci aux arnaqueurs ?\n\nhttps://www.cointribune.com/ethereum-92-millions-de-nouvelles-adresses-en-2026-merci-aux-arnaqueurs/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "Blockchain"
+   ],
    "statut": "attente",
-   "depuis": 1798825525
+   "depuis": 1798827311
+  },
+  {
+   "id": "1a524ad5de4a3db55396",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Up Kalidea : fuite de données touchant les utilisateurs de sa billetterie",
+   "lien": "https://infonewscyber.fr/info/up-kalidea-fuite-de-donnees-touchant-les-utilisateurs-de-sa-billetteri-ce96051e7c6deec9",
+   "date": 1798826895,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/ce96051e7c6deec9.png",
+    "resume": "Les bénéficiaires de comités sociaux et économiques qui utilisent la billetterie proposée par Up Kalidea peuvent être concernés par une fuite de données. Un accès non autorisé à certaines données…"
+   },
+   "note": "🚨 Up Kalidea : fuite de données touchant les utilisateurs de sa billetterie\n\nhttps://infonewscyber.fr/info/up-kalidea-fuite-de-donnees-touchant-les-utilisateurs-de-sa-billetteri-ce96051e7c6deec9\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798827311
+  },
+  {
+   "id": "64e2b6954af195dfec05",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Tick&Shop : fuite de données sur une plateforme de billetterie",
+   "lien": "https://infonewscyber.fr/info/tick-shop-fuite-de-donnees-sur-une-plateforme-de-billetterie-2932acc025c10e60",
+   "date": 1798826895,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/2932acc025c10e60.png",
+    "resume": "Des utilisateurs d'une billetterie exploitée par Tick&Shop ont reçu un message les informant d'un accès non autorisé à certaines de leurs données personnelles. L'incident de sécurité est survenu le…"
+   },
+   "note": "🚨 Tick&Shop : fuite de données sur une plateforme de billetterie\n\nhttps://infonewscyber.fr/info/tick-shop-fuite-de-donnees-sur-une-plateforme-de-billetterie-2932acc025c10e60\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798827311
+  },
+  {
+   "id": "b0b5f163889da1badf16",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "IMT Nord Europe Alumni : fuite de données possible chez un prestataire",
+   "lien": "https://infonewscyber.fr/info/imt-nord-europe-alumni-fuite-de-donnees-possible-chez-un-prestataire-8ab422d053d621ec",
+   "date": 1798826895,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/8ab422d053d621ec.png",
+    "resume": "Des membres d'IMT Nord Europe Alumni, l'association des diplômés de l'école d'ingénieurs IMT Nord Europe, ont été prévenus que certaines de leurs données ont pu être dérobées. L'incident de sécurité…"
+   },
+   "note": "🚨 IMT Nord Europe Alumni : fuite de données possible chez un prestataire\n\nhttps://infonewscyber.fr/info/imt-nord-europe-alumni-fuite-de-donnees-possible-chez-un-prestataire-8ab422d053d621ec\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798827311
   }
  ]
 }
