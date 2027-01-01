@@ -1662,8 +1662,30 @@
     "Articles",
     "Politique"
    ],
+   "statut": "ecarte",
+   "depuis": 1798806943,
+   "motif": "manuel"
+  },
+  {
+   "id": "e41c9e9a40e5af6b3721",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Après la chute de 2026, 5 cryptos qui peuvent sortir du lot en 2027",
+   "lien": "https://www.cointribune.com/apres-la-chute-de-2026-5-cryptos-qui-peuvent-sortir-du-lot-en-2027/",
+   "date": 1798808400,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Crypto-Altcoins-2027.png",
+    "resume": "Après une année 2026 difficile, plusieurs cryptos abordent 2027 avec des arguments différents pour reconquérir les investisseurs. Intelligence artificielle, sécurité post-quantique, finance…"
+   },
+   "note": "Après la chute de 2026, 5 cryptos qui peuvent sortir du lot en 2027\n\nhttps://www.cointribune.com/apres-la-chute-de-2026-5-cryptos-qui-peuvent-sortir-du-lot-en-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Altcoins",
+    "ArticleLong"
+   ],
    "statut": "attente",
-   "depuis": 1798806263
+   "depuis": 1798809889
   }
  ]
 }
