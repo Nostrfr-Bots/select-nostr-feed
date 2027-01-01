@@ -143,6 +143,14 @@
  ],
  "https://www.bvoltaire.fr/feed/": [
   {
+   "t": 1798803774,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[CINÉMA] Carmen, l’oiseau rebelle, nouvelle adaptation libre de l’opéra de Bizet",
+   "lien": "https://www.bvoltaire.fr/cinema-carmen-loiseau-rebelle-nouvelle-adaptation-libre-de-lopera-de-bizet/",
+   "motif": "filtre",
+   "regle": "bvoltaire titre: [CINÉMA]"
+  },
+  {
    "t": 1798792727,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[LIVRE] Trois petits degrés qui fâchent",

@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   20,
-  1499001
+  1499003
  ],
  "_liens": [
   "https://www.cointribune.com/nvidia-signe-sa-premiere-annee-de-baisse-depuis-2022/",
@@ -144,6 +144,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=940730",
    "https://www.bvoltaire.fr/?p=940547",
    "https://www.bvoltaire.fr/?p=941308",
    "https://www.bvoltaire.fr/?p=939892",
@@ -584,7 +585,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -616,13 +617,13 @@
     "2027-01-01": {
      "notes": 1,
      "retenus": 3,
-     "exclus": 1,
+     "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -676,7 +677,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -713,7 +714,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -751,7 +752,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -788,7 +789,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -826,7 +827,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -863,7 +864,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -900,7 +901,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -937,7 +938,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -967,7 +968,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -997,7 +998,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1027,7 +1028,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1057,7 +1058,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1080,7 +1081,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1103,7 +1104,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1127,7 +1128,7 @@
     }
    },
    "lancement": {
-    "t": 1798801502,
+    "t": 1798803773,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
