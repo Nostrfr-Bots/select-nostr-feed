@@ -1684,8 +1684,68 @@
     "Altcoins",
     "ArticleLong"
    ],
+   "statut": "ecarte",
+   "depuis": 1798812016,
+   "motif": "manuel"
+  },
+  {
+   "id": "03592eb73321a5701779",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[TRIBUNE] Que souhaiter à la France pour 2027 ?",
+   "lien": "https://www.bvoltaire.fr/tribune-que-souhaiter-a-la-france-pour-2027/",
+   "date": 1798810228,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/pexels-gaetanthurin-41214218-616x346.jpg",
+    "resume": "La rupture avec l’hégémonie culturelle de gauche, paralysante, délétère, nocive, est une exigence de salubrité publique."
+   },
+   "note": "[TRIBUNE] Que souhaiter à la France pour 2027 ?\n\nhttps://www.bvoltaire.fr/tribune-que-souhaiter-a-la-france-pour-2027/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
    "statut": "attente",
-   "depuis": 1798809889
+   "depuis": 1798812945
+  },
+  {
+   "id": "6c2fd6849ac177dcb96e",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[AUTANT EN EMPORTE LA FRANCE] Mais où est donc passé Gaspard Proust ?",
+   "lien": "https://www.bvoltaire.fr/autant-en-emporte-la-france-mais-ou-est-donc-passe-gaspard-proust/",
+   "date": 1798811639,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/gaspard-proust-yt-616x314.png",
+    "resume": "Il semble que Dieu recrute de nouveau, y compris dans des milieux où il avait plutôt coutume d’être brocardé."
+   },
+   "note": "[AUTANT EN EMPORTE LA FRANCE] Mais où est donc passé Gaspard Proust ?\n\nhttps://www.bvoltaire.fr/autant-en-emporte-la-france-mais-ou-est-donc-passe-gaspard-proust/\n#nostrfr",
+   "categories": [
+    "Articles"
+   ],
+   "statut": "attente",
+   "depuis": 1798812945
+  },
+  {
+   "id": "ff8da8ac69dc87bb78ff",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Crypto : l’inflation bloque à 3,8 %, la Fed menace de frapper plus fort",
+   "lien": "https://www.cointribune.com/crypto-inflation-bloque-3-8-fed-menace-frapper-plus-fort/",
+   "date": 1798812000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/fed-inflation-38-hausses-taux-2027.png",
+    "resume": "L'inflation américaine bloque à 3,8 % et la Fed envisage des hausses de taux plus fortes en 2027, selon les minutes de décembre. L’article Crypto : l’inflation bloque à 3,8 %, la Fed menace de…"
+   },
+   "note": "Crypto : l’inflation bloque à 3,8 %, la Fed menace de frapper plus fort\n\nhttps://www.cointribune.com/crypto-inflation-bloque-3-8-fed-menace-frapper-plus-fort/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798812945
   }
  ]
 }
