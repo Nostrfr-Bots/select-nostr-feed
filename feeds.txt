@@ -28,3 +28,4 @@ https://next.ink/feed/free/ next categories=non dossier=tech-numerique
 
 https://www.zataz.com/search/fuite/feed/rss2/ zataz categories=non dossier=cybersecurite
 https://infonewscyber.fr/rss/fuites.xml infonewscyber categories=non dossier=cybersecurite
+https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/ numerama categories=non dossier=cybersecurite
