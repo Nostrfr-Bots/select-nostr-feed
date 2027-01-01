@@ -2056,6 +2056,25 @@
    ],
    "statut": "attente",
    "depuis": 1798834737
+  },
+  {
+   "id": "7fceedff11e8e7e46ed8",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours",
+   "lien": "https://infonewscyber.fr/info/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quat-68a0cdc2450c18f3",
+   "date": 1798836300,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/68a0cdc2450c18f3.png",
+    "resume": "L’année 2027 commence sous tension pour le secteur de la facturation électronique. Sellsy, éditeur français de logiciels de..."
+   },
+   "note": "🚨 Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours\n\nhttps://infonewscyber.fr/info/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quat-68a0cdc2450c18f3\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798837121
   }
  ]
 }
