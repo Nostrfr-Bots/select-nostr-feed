@@ -1187,9 +1187,11 @@
     "Articles",
     "Energie"
    ],
-   "statut": "valide",
-   "depuis": 1798796821,
-   "texte": "En 2022, Macron annonçait 6 nouveaux réacteurs EPR2 pour retrouver notre « souveraineté énergétique ».\n\n4 ans plus tard, Paris doit encore obtenir l’aval de Bruxelles pour leur financement, et les règles européennes risquent de pénaliser le nucléaire français au profit des surplus éoliens et solaires allemands… 🤬\n\nhttps://www.bvoltaire.fr/nucleaire-macron-promet-bruxelles-impose-ses-conditions/\n#nostrfr"
+   "statut": "publie",
+   "depuis": 1798796871,
+   "texte": "En 2022, Macron annonçait 6 nouveaux réacteurs EPR2 pour retrouver notre « souveraineté énergétique ».\n\n4 ans plus tard, Paris doit encore obtenir l’aval de Bruxelles pour leur financement, et les règles européennes risquent de pénaliser le nucléaire français au profit des surplus éoliens et solaires allemands… 🤬\n\nhttps://www.bvoltaire.fr/nucleaire-macron-promet-bruxelles-impose-ses-conditions/\n#nostrfr",
+   "evenement": "2acaf23a598ded589481ca15503d049057cbf4fb454c28dbf049a8f265f66119",
+   "client": "Nostur"
   },
   {
    "id": "89144097999781d41ee2",
