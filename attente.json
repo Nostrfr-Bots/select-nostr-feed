@@ -2037,6 +2037,25 @@
    ],
    "statut": "attente",
    "depuis": 1798832560
+  },
+  {
+   "id": "03290edef9cfd7a8f54f",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées",
+   "lien": "https://infonewscyber.fr/info/cyberattaque-du-ministere-du-logement-13-3-millions-de-personnes-reven-0d50410a6298ec9b",
+   "date": 1798832700,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/0d50410a6298ec9b.png",
+    "resume": "Info Cyberattaque.org. L’année 2027 commence par une nouvelle revendication de cyberattaque d’une ampleur considérable contre l’État français. Ce..."
+   },
+   "note": "🚨 Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées\n\nhttps://infonewscyber.fr/info/cyberattaque-du-ministere-du-logement-13-3-millions-de-personnes-reven-0d50410a6298ec9b\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798834737
   }
  ]
 }
