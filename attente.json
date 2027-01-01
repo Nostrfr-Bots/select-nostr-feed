@@ -1484,6 +1484,48 @@
    ],
    "statut": "attente",
    "depuis": 1798789651
+  },
+  {
+   "id": "b5e341651cead2ea3c21",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Intelligence artificielle : les humains sont-ils des « attardés mentaux » ?",
+   "lien": "https://www.bvoltaire.fr/intelligence-artificielle-les-humains-sont-ils-des-attardes-mentaux/",
+   "date": 1798791340,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/pexels-xespri-724994-1-616x347.jpg",
+    "resume": "Les performances de l'IA sont étonnantes mais il y a tant d’activités humaines où elle ne nous sera d’aucun secours…"
+   },
+   "note": "Intelligence artificielle : les humains sont-ils des « attardés mentaux » ?\n\nhttps://www.bvoltaire.fr/intelligence-artificielle-les-humains-sont-ils-des-attardes-mentaux/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Société",
+    "Technologie"
+   ],
+   "statut": "attente",
+   "depuis": 1798792726
+  },
+  {
+   "id": "5745f60f052b7c9a5917",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin finit 2026 à 50000 $ : À quoi faut-il s’attendre en janvier 2027 ?",
+   "lien": "https://www.cointribune.com/bitcoin-finit-2026-a-50000-a-quoi-faut-il-sattendre-en-janvier-2027/",
+   "date": 1798790700,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Bitcoin-2027-Prediction.png",
+    "resume": "Après une année 2026 difficile, le bitcoin, le XRP et Solana abordent 2027 avec des perspectives contrastées. Pourtant, leur prochaine phase de croissance pourrait dépendre de facteurs moins visibles…"
+   },
+   "note": "Bitcoin finit 2026 à 50000 $ : À quoi faut-il s’attendre en janvier 2027 ?\n\nhttps://www.cointribune.com/bitcoin-finit-2026-a-50000-a-quoi-faut-il-sattendre-en-janvier-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798792726
   }
  ]
 }

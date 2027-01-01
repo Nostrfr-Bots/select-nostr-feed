@@ -51,6 +51,14 @@
  ],
  "https://lincorrect.org/feed/": [
   {
+   "t": 1798792730,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "« Concert très chic » de Michel Fau : la méta-Castafiore",
+   "lien": "https://lincorrect.org/concert-tres-chic-de-michel-fau-la-meta-castafiore/",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798715157,
    "flux": "https://lincorrect.org/feed/",
    "titre": "Le mois d’un mot : agapes",
@@ -118,6 +126,14 @@
   }
  ],
  "https://www.bvoltaire.fr/feed/": [
+  {
+   "t": 1798792727,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[LIVRE] Trois petits degrés qui fâchent",
+   "lien": "https://www.bvoltaire.fr/livre-trois-petits-degres-qui-fachent/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Livres"
+  },
   {
    "t": 1798717518,
    "flux": "https://www.bvoltaire.fr/feed/",
