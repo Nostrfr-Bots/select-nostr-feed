@@ -800,7 +800,7 @@ function parseFeedLine(line) {
   let emoji = "", max = "", cat = true, group = ""; const tags = [];
   for (const t of tok.slice(2)) {
     if (/^categories=/i.test(t)) { const v = t.split("=")[1].toLowerCase(); if (v !== "oui" && v !== "non") return "categories"; cat = v === "oui"; }
-    else if (/^dossier=/i.test(t)) { group = t.slice(8).toLowerCase(); if (!GROUP_RE.test(group)) return "dossier"; }
+    else if (/^dossier=/i.test(t)) { group = t.slice(8); if (!GROUP_RE.test(group)) return "dossier"; }
     else if (/^max=/i.test(t)) { if (!/^[1-9]\d*$/.test(t.slice(4))) return "max"; max = t.slice(4); }
     else if (t.startsWith("#")) { if (t.length > 1) tags.push(t.slice(1)); }
     else if (!/[A-Za-z0-9]/.test(t) && !emoji) emoji = t;
@@ -836,16 +836,21 @@ function serializeFeeds() {
 //   nom #hashtag #hashtag pause     un dossier de flux par thème, dans l'ordre d'affichage
 const GROUP_RE = /^[\p{L}\p{N}_-]{1,40}$/u;
 const GROUPS_HEADER = ["# select-nostr-feed : dossiers de flux par thème (géré par la page).", "#   nom #hashtags pause   -> hashtags ajoutés à tous ses flux ; pause : flux non lus"];
+// Noms gardés comme écrits ; comme pour le bot, « Finances » et « finances » sont le même dossier
+const sameName = (a, b) => a.toLowerCase() === b.toLowerCase();
 let groups = [], groupsSha = null, groupsSaved = ""; // [{name, tags, pause}]
 function parseGroups(text) {
   groups = [];
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim(); if (!line || line.startsWith("#")) continue;
-    const [name, ...rest] = line.split(/\s+/), n = name.toLowerCase();
-    if (!GROUP_RE.test(n) || groups.some((g) => g.name === n)) continue;
-    groups.push({ name: n, tags: rest.filter((t) => t.startsWith("#") && t.length > 1).map((t) => t.slice(1)).join(" "), pause: rest.some((t) => t.toLowerCase() === "pause") });
+    const [name, ...rest] = line.split(/\s+/);
+    if (!GROUP_RE.test(name) || groups.some((g) => sameName(g.name, name))) continue;
+    groups.push({ name, tags: rest.filter((t) => t.startsWith("#") && t.length > 1).map((t) => t.slice(1)).join(" "), pause: rest.some((t) => t.toLowerCase() === "pause") });
   }
-  for (const f of feeds) if (f.group && !groups.some((g) => g.name === f.group)) groups.push({ name: f.group, tags: "", pause: false }); // cité seulement dans feeds.txt
+  for (const f of feeds) if (f.group) {
+    const g = groups.find((x) => sameName(x.name, f.group));
+    if (g) f.group = g.name; else groups.push({ name: f.group, tags: "", pause: false }); // cité seulement dans feeds.txt
+  }
 }
 function groupLine(g) { return [g.name, ...g.tags.split(/\s+/).filter(Boolean).map((t) => "#" + t), ...(g.pause ? ["pause"] : [])].join(" "); }
 function serializeGroups() { return [...GROUPS_HEADER, "", ...groups.map(groupLine)].join("\n") + "\n"; }
@@ -1993,10 +1998,10 @@ function submitForm() {
   const tags = $("f-tags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean).join(" ");
   const m = editing.mode;
   if (m.startsWith("group")) {
-    const name = $("f-gname").value.trim().toLowerCase(), k = m === "group-edit" ? editing.index : -1;
+    const name = $("f-gname").value.trim(), k = m === "group-edit" ? editing.index : -1;
     const gtags = $("f-gtags").value.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean);
     if (!GROUP_RE.test(name)) return err("Nom invalide : un seul mot, avec des lettres, des chiffres, - ou _.");
-    if (groups.some((g, i) => g.name === name && i !== k)) return err("Ce dossier existe déjà.");
+    if (groups.some((g, i) => sameName(g.name, name) && i !== k)) return err("Ce dossier existe déjà.");
     if (gtags.some((t) => /#/.test(t))) return err("Hashtags invalides.");
     const item = { name, tags: gtags.join(" "), pause: $("f-gpause").checked };
     if (k < 0) groups.push(item);
