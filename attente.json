@@ -1550,8 +1550,9 @@
    "categories": [
     "Articles"
    ],
-   "statut": "attente",
-   "depuis": 1798795914
+   "statut": "ecarte",
+   "depuis": 1798798317,
+   "motif": "manuel"
   },
   {
    "id": "4d38299cf3322758bc81",
@@ -1571,8 +1572,51 @@
     "DeFiFinanceDécentralisée",
     "Bittensor"
    ],
+   "statut": "ecarte",
+   "depuis": 1798798317,
+   "motif": "manuel"
+  },
+  {
+   "id": "0dec42ff3a412b818b71",
+   "nom": "bvoltaire",
+   "dossier": "politique-economie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "En Grèce, l’école disparue du jeune Alexandre le Grand réapparaît",
+   "lien": "https://www.bvoltaire.fr/en-grece-lecole-disparu-du-jeune-alexandre-le-grand-reapparait/",
+   "date": 1798798781,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/alexander-and-aristotle-616x366.jpg",
+    "resume": "Sous le regard des nymphes, ce lieu vit le conquérant de Babylone apprendre du plus grand philosophe de son temps."
+   },
+   "note": "En Grèce, l’école disparue du jeune Alexandre le Grand réapparaît\n\nhttps://www.bvoltaire.fr/en-grece-lecole-disparu-du-jeune-alexandre-le-grand-reapparait/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Histoire",
+    "International"
+   ],
    "statut": "attente",
-   "depuis": 1798795914
+   "depuis": 1798798926
+  },
+  {
+   "id": "9e765e146b6c89953e58",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Crypto : Les États-Unis saisissent 475 millions $ liés à l’Iran",
+   "lien": "https://www.cointribune.com/crypto-les-etats-unis-saisissent-475-millions-lies-a-liran/",
+   "date": 1798797600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2026/12/Crypto-USA-Iran.jpg",
+    "resume": "En 2026, les États-Unis ont frappé un grand coup en saisissant près de 475 millions de dollars en cryptos liées à l’Iran, pour les redistribuer directement à des victimes américaines. Quand les…"
+   },
+   "note": "Crypto : Les États-Unis saisissent 475 millions $ liés à l’Iran\n\nhttps://www.cointribune.com/crypto-les-etats-unis-saisissent-475-millions-lies-a-liran/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Amérique",
+    "ArticleCourt"
+   ],
+   "statut": "attente",
+   "depuis": 1798798926
   }
  ]
 }

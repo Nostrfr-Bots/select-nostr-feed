@@ -101,6 +101,14 @@
  ],
  "https://www.causeur.fr/feed": [
   {
+   "t": 1798798929,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Do you speak free speech?",
+   "lien": "https://www.causeur.fr/do-you-speak-free-speech-340126",
+   "motif": "filtre",
+   "regle": "causeur categorie: Édition Abonné"
+  },
+  {
    "t": 1798734878,
    "flux": "https://www.causeur.fr/feed",
    "titre": "Lisztomanias de Châteauroux",
