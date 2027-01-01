@@ -1617,6 +1617,27 @@
    ],
    "statut": "attente",
    "depuis": 1798798926
+  },
+  {
+   "id": "01af2c3acb487584d2b0",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Nvidia signe sa première année de baisse depuis 2022",
+   "lien": "https://www.cointribune.com/nvidia-signe-sa-premiere-annee-de-baisse-depuis-2022/",
+   "date": 1798801200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/nvidia-ia.png",
+    "resume": "Nvidia vend deux fois plus de puces qu’il y a un an, mais Wall Street ne semble plus impressionné. Le géant américain termine 2026 avec une action proche de 134 dollars, en recul d’environ 28 %…"
+   },
+   "note": "Nvidia signe sa première année de baisse depuis 2022\n\nhttps://www.cointribune.com/nvidia-signe-sa-premiere-annee-de-baisse-depuis-2022/\n#nostrfr",
+   "categories": [
+    "ActuFinance",
+    "ArticleCourt",
+    "CmcRSS"
+   ],
+   "statut": "attente",
+   "depuis": 1798801502
   }
  ]
 }

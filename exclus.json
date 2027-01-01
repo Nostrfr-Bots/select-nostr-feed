@@ -218,5 +218,15 @@
    "motif": "filtre",
    "regle": "contrepoints categorie: Annonces de la rédaction"
   }
+ ],
+ "https://www.ojim.fr/feed/": [
+  {
+   "t": 1798801504,
+   "flux": "https://www.ojim.fr/feed/",
+   "titre": "À nos lecteurs et nos donateurs : merci !",
+   "lien": "https://www.ojim.fr/a-nos-lecteurs-et-nos-donateurs-merci/",
+   "motif": "filtre",
+   "regle": "ojim titre: nos donateurs"
+  }
  ]
 }
