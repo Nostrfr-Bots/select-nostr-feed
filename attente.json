@@ -1064,8 +1064,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798727068
+   "statut": "ecarte",
+   "depuis": 1798763232,
+   "motif": "manuel"
   },
   {
    "id": "05795b06bfee54b9517f",
@@ -1398,8 +1399,9 @@
    "categories": [
     "EntrepriseEtManagement"
    ],
-   "statut": "attente",
-   "depuis": 1798751858
+   "statut": "ecarte",
+   "depuis": 1798763232,
+   "motif": "manuel"
   },
   {
    "id": "36b8593a8448018fec6b",
@@ -1418,8 +1420,9 @@
     "NonClassé",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798751858
+   "statut": "ecarte",
+   "depuis": 1798763232,
+   "motif": "manuel"
   },
   {
    "id": "fa7a62aa9b8fdb0e0902",
@@ -1436,8 +1439,9 @@
    "categories": [
     "Vécu"
    ],
-   "statut": "attente",
-   "depuis": 1798759980
+   "statut": "ecarte",
+   "depuis": 1798762940,
+   "motif": "manuel"
   }
  ]
 }
