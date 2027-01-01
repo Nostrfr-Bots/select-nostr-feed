@@ -1953,8 +1953,9 @@
     "ArticleCourt",
     "Blockchain"
    ],
-   "statut": "attente",
-   "depuis": 1798827311
+   "statut": "ecarte",
+   "depuis": 1798828912,
+   "motif": "manuel"
   },
   {
    "id": "1a524ad5de4a3db55396",
@@ -1972,8 +1973,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798827311
+   "statut": "ecarte",
+   "depuis": 1798828912,
+   "motif": "manuel"
   },
   {
    "id": "64e2b6954af195dfec05",
@@ -1991,8 +1993,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798827311
+   "statut": "ecarte",
+   "depuis": 1798828912,
+   "motif": "manuel"
   },
   {
    "id": "b0b5f163889da1badf16",
@@ -2010,8 +2013,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798827311
+   "statut": "ecarte",
+   "depuis": 1798828912,
+   "motif": "manuel"
   }
  ]
 }
