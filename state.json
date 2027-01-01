@@ -20,7 +20,7 @@
  },
  "_dernier_creneau": [
   10,
-  2998075
+  2998078
  ],
  "_liens": [
   "https://infonewscyber.fr/info/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quat-68a0cdc2450c18f3",
@@ -715,7 +715,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -760,7 +760,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -821,7 +821,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -865,7 +865,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -910,7 +910,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -954,7 +954,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -999,7 +999,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1043,7 +1043,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1087,15 +1087,9 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798846958,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://journalducoin.com/feed/": {
@@ -1137,7 +1131,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1174,15 +1168,9 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
-    "flux_erreur": [
-     {
-      "url": "https://contribuablesassocies.org/feed/",
-      "raison": "réponse HTTP 503, erreur : <unknown>:2:592: mismatched tag"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798846958,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://nostrfr-bots.github.io/rss-generator/feeds/libertis.xml": {
@@ -1217,7 +1205,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1254,7 +1242,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1291,7 +1279,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1321,7 +1309,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1351,7 +1339,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1382,7 +1370,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1405,7 +1393,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1428,7 +1416,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1451,7 +1439,7 @@
     }
    },
    "lancement": {
-    "t": 1798845209,
+    "t": 1798846958,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
