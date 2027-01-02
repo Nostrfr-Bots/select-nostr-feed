@@ -20,9 +20,10 @@
  },
  "_dernier_creneau": [
   10,
-  2998095
+  2998099
  ],
  "_liens": [
+  "https://infonewscyber.fr/info/un-nouveau-kit-d-exploitation-d0wnp0ur-cible-les-utilisateurs-d-ios-27-6f107b622ae4a9c3",
   "https://infonewscyber.fr/info/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quat-68a0cdc2450c18f3",
   "https://infonewscyber.fr/info/cyberattaque-du-ministere-du-logement-13-3-millions-de-personnes-reven-0d50410a6298ec9b",
   "https://www.cointribune.com/vague-de-piratages-ou-garder-ses-cryptos-pour-dormir-tranquille-en-2027/",
@@ -597,6 +598,7 @@
    "https://www.zataz.com/?p=49322"
   ],
   "https://infonewscyber.fr/rss/fuites.xml": [
+   "6f107b622ae4a9c3",
    "68a0cdc2450c18f3",
    "0d50410a6298ec9b",
    "8ab422d053d621ec",
@@ -715,7 +717,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -760,7 +762,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -821,7 +823,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -865,7 +867,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -910,7 +912,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -954,7 +956,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -999,7 +1001,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1043,7 +1045,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1087,7 +1089,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1131,7 +1133,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1168,7 +1170,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1205,7 +1207,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1242,7 +1244,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1279,7 +1281,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1309,7 +1311,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1339,7 +1341,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1370,7 +1372,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1393,7 +1395,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1409,14 +1411,14 @@
     },
     "2027-01-02": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1439,7 +1441,7 @@
     }
    },
    "lancement": {
-    "t": 1798857356,
+    "t": 1798859908,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

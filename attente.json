@@ -2078,6 +2078,25 @@
    "statut": "ecarte",
    "depuis": 1798840417,
    "motif": "manuel"
+  },
+  {
+   "id": "de90d4777bf4e3b2443f",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Un nouveau kit d'exploitation « d0wnp0ur » cible les utilisateurs d'iOS 27 via des sites web piratés, sans aucune intervention de leur part",
+   "lien": "https://infonewscyber.fr/info/un-nouveau-kit-d-exploitation-d0wnp0ur-cible-les-utilisateurs-d-ios-27-6f107b622ae4a9c3",
+   "date": 1798854778,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/6f107b622ae4a9c3.png",
+    "resume": "La première chaîne d'exploits connue ciblant iOS 27 a fait son apparition et les cybercriminels l'utilisent activement pour infecter leurs cibles via le navigateur web Safari d'Apple, selon les…"
+   },
+   "note": "🚨 Un nouveau kit d'exploitation « d0wnp0ur » cible les utilisateurs d'iOS 27 via des sites web piratés, sans aucune intervention de leur part\n\nhttps://infonewscyber.fr/info/un-nouveau-kit-d-exploitation-d0wnp0ur-cible-les-utilisateurs-d-ios-27-6f107b622ae4a9c3\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798859908
   }
  ]
 }
