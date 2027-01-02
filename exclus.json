@@ -1,6 +1,14 @@
 {
  "https://tvl.fr/feed": [
   {
+   "t": 1798881197,
+   "flux": "https://tvl.fr/feed",
+   "titre": "Open Box TV avec Damien Teyssier - Manipulation des masses : la guerre invisible a commencé",
+   "lien": "https://tvl.fr/open-box-tv-avec-damien-teyssier-manipulation-des-masses-la-guerre-invisible-a-commence",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798795922,
    "flux": "https://tvl.fr/feed",
    "titre": "Bonne année 2027 ! Elle ne sera pas comme les autres",
@@ -158,6 +166,22 @@
   }
  ],
  "https://www.bvoltaire.fr/feed/": [
+  {
+   "t": 1798881193,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[LE CROC D’IXÈNE] Washington interdit le marché américain aux voitures chinoises",
+   "lien": "https://www.bvoltaire.fr/le-croc-dixene-washington-interdit-le-marche-americain-aux-voitures-chinoises/",
+   "motif": "filtre",
+   "regle": "bvoltaire url: /le-croc-dixene-"
+  },
+  {
+   "t": 1798881193,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Daniel Fasquelle, vice-président LR et trésorier de Retailleau, rallie Lisnard",
+   "lien": "https://www.bvoltaire.fr/daniel-fasquelle-vice-president-lr-et-tresorier-de-retailleau-rallie-lisnard/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
   {
    "t": 1798876271,
    "flux": "https://www.bvoltaire.fr/feed/",

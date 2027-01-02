@@ -2158,6 +2158,27 @@
    ],
    "statut": "attente",
    "depuis": 1798878547
+  },
+  {
+   "id": "7fd18320d091aaa9651d",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Le Bitcoin chute sous les 47000 $ après des frappes américaines sur l’Iran",
+   "lien": "https://www.cointribune.com/le-bitcoin-chute-sous-les-47000-apres-des-frappes-americaines-sur-liran/",
+   "date": 1798878600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Bitcoin-Iran-Baisse.png",
+    "resume": "Le retour des frappes américaines et israéliennes contre l’Iran a brutalement interrompu le rebond du bitcoin au premier jour de 2027. Au-delà de la baisse des cours, cet épisode révèle une…"
+   },
+   "note": "Le Bitcoin chute sous les 47000 $ après des frappes américaines sur l’Iran\n\nhttps://www.cointribune.com/le-bitcoin-chute-sous-les-47000-apres-des-frappes-americaines-sur-liran/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "Baisse"
+   ],
+   "statut": "attente",
+   "depuis": 1798881193
   }
  ]
 }
