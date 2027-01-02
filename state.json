@@ -1,7 +1,7 @@
 {
  "_bunker": {
   "etat": "ok",
-  "t": 1798803587,
+  "t": 1798885027,
   "client": "3908aadf5021263484c35ea17252c8a03834fe8197e965e94cd4c58a6d87231b",
   "compte": "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088"
  },
@@ -15,7 +15,7 @@
    "wss://relay.ditto.pub"
   ],
   "date": 1797619901,
-  "vu": 1798803587,
+  "vu": 1798885027,
   "etat": "ok"
  },
  "_dernier_creneau": [
@@ -1426,7 +1426,7 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 0,
+     "notes": 1,
      "retenus": 2,
      "exclus": 0,
      "doublons": 0,
@@ -1437,7 +1437,8 @@
     "t": 1798883232,
     "flux_erreur": [],
     "nouveaux_flux": []
-   }
+   },
+   "derniere": 1798885033
   },
   "https://www.numerama.com/cyberguerre/hygiene-numerique/fuites-de-donnees/feed/": {
    "jours": {
@@ -1464,9 +1465,9 @@
   }
  },
  "_envoi": {
-  "t": 1798803592,
+  "t": 1798885033,
   "total": 4,
   "echec": []
  },
- "_derniere_note": 1798803592
+ "_derniere_note": 1798885033
 }
