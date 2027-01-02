@@ -2485,8 +2485,51 @@
     "Articles",
     "Culture"
    ],
+   "statut": "ecarte",
+   "depuis": 1798901786,
+   "motif": "manuel"
+  },
+  {
+   "id": "c757752b850e5034cdbc",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[NATALITÉ] De la France nataliste à la société individualiste : le grand tournant",
+   "lien": "https://www.bvoltaire.fr/natalite-de-la-france-nataliste-a-la-societe-individualiste-le-grand-tournant/",
+   "date": 1798902045,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/natalite-ass-616x347.jpg",
+    "resume": "Contraception, IVG, recul des aides : retour sur un demi-siècle qui a bouleversé le modèle familial français."
+   },
+   "note": "[NATALITÉ] De la France nataliste à la société individualiste : le grand tournant\n\nhttps://www.bvoltaire.fr/natalite-de-la-france-nataliste-a-la-societe-individualiste-le-grand-tournant/\n#nostrfr",
+   "categories": [
+    "Présidentielle",
+    "Articles",
+    "Histoire"
+   ],
    "statut": "attente",
-   "depuis": 1798899787
+   "depuis": 1798903325
+  },
+  {
+   "id": "a4dae28b9840cb4ef988",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Satoshi, quantique, IA… Les 13 prédictions crypto de Franklin Templeton pour 2027",
+   "lien": "https://www.cointribune.com/satoshi-quantique-ia-les-13-predictions-crypto-de-franklin-templeton-pour-2027/",
+   "date": 1798902000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Crypto-Franklin-Templeton-Predictions-2027.jpg",
+    "resume": "Le rapport annuel de Franklin Templeton dresse une feuille de route choc pour 2027, avec 13 prédictions crypto qui, selon lui, devraient se réaliser. Entre Satoshi Nakamoto, IA et résistance…"
+   },
+   "note": "Satoshi, quantique, IA… Les 13 prédictions crypto de Franklin Templeton pour 2027\n\nhttps://www.cointribune.com/satoshi-quantique-ia-les-13-predictions-crypto-de-franklin-templeton-pour-2027/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798903325
   }
  ]
 }
