@@ -2530,6 +2530,45 @@
    ],
    "statut": "attente",
    "depuis": 1798903325
+  },
+  {
+   "id": "7ad9772905c034d5cb74",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[POINT DE VUE] L’archevêque de Marseille reçoit un imam salafiste pour parler de paix",
+   "lien": "https://www.bvoltaire.fr/point-de-vue-larcheveque-de-marseille-recoit-un-imam-salafiste-pour-parler-de-paix/",
+   "date": 1798904753,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/cardinal-aveline-616x345.png",
+    "resume": "Monseigneur Aveline a probablement les illusions de sa génération."
+   },
+   "note": "[POINT DE VUE] L’archevêque de Marseille reçoit un imam salafiste pour parler de paix\n\nhttps://www.bvoltaire.fr/point-de-vue-larcheveque-de-marseille-recoit-un-imam-salafiste-pour-parler-de-paix/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Religion"
+   ],
+   "statut": "attente",
+   "depuis": 1798905176
+  },
+  {
+   "id": "9a8d8df00eb3ee31a081",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Les événements marquants de 2026 en matière de cybersécurité et de cyberattaques",
+   "lien": "https://infonewscyber.fr/info/les-evenements-marquants-de-2026-en-matiere-de-cybersecurite-et-de-cyb-9fe2446d4f51ec1d",
+   "date": 1798902681,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/9fe2446d4f51ec1d.png",
+    "resume": "L'année 2026 a marqué un tournant dans le domaine de la cybersécurité, avec l'émergence de cyberattaques autonomes basées sur l'IA, la généralisation des attaques visant la chaîne d'approvisionnement…"
+   },
+   "note": "🚨 Les événements marquants de 2026 en matière de cybersécurité et de cyberattaques\n\nhttps://infonewscyber.fr/info/les-evenements-marquants-de-2026-en-matiere-de-cybersecurite-et-de-cyb-9fe2446d4f51ec1d\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798905176
   }
  ]
 }

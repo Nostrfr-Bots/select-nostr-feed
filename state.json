@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   10,
-  2998172
+  2998175
  ],
  "_liens": [
+  "https://infonewscyber.fr/info/les-evenements-marquants-de-2026-en-matiere-de-cybersecurite-et-de-cyb-9fe2446d4f51ec1d",
+  "https://www.bvoltaire.fr/point-de-vue-larcheveque-de-marseille-recoit-un-imam-salafiste-pour-parler-de-paix/",
   "https://www.cointribune.com/satoshi-quantique-ia-les-13-predictions-crypto-de-franklin-templeton-pour-2027/",
   "https://www.bvoltaire.fr/natalite-de-la-france-nataliste-a-la-societe-individualiste-le-grand-tournant/",
   "https://www.bvoltaire.fr/michel-vaillant-a-70-ans-quand-la-voiture-etait-une-fete-de-chaque-instant/",
@@ -198,6 +200,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941584",
    "https://www.bvoltaire.fr/?p=938607",
    "https://www.bvoltaire.fr/?p=940123",
    "https://www.bvoltaire.fr/?p=938984",
@@ -643,6 +646,7 @@
    "https://www.zataz.com/?p=49322"
   ],
   "https://infonewscyber.fr/rss/fuites.xml": [
+   "9fe2446d4f51ec1d",
    "aff5ac26cafc946d",
    "ac8ec9d9f4e13f45",
    "a69285c08d2d5480",
@@ -765,7 +769,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -803,14 +807,14 @@
     },
     "2027-01-02": {
      "notes": 1,
-     "retenus": 8,
+     "retenus": 9,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -871,7 +875,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -915,7 +919,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -960,7 +964,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1004,7 +1008,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1049,7 +1053,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1093,7 +1097,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1137,7 +1141,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1181,7 +1185,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1218,7 +1222,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1255,7 +1259,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1292,7 +1296,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1329,7 +1333,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1359,7 +1363,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1389,7 +1393,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1420,7 +1424,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1443,7 +1447,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1459,14 +1463,14 @@
     },
     "2027-01-02": {
      "notes": 1,
-     "retenus": 4,
+     "retenus": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1490,7 +1494,7 @@
     }
    },
    "lancement": {
-    "t": 1798903325,
+    "t": 1798905176,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
