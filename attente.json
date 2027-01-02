@@ -2312,8 +2312,9 @@
     "StrictementPersonnel",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798888672
+   "statut": "ecarte",
+   "depuis": 1798888993,
+   "motif": "manuel"
   },
   {
    "id": "3a4786bd470808ef272e",
@@ -2333,8 +2334,9 @@
     "ArticleLong",
     "BitcoinBTC"
    ],
-   "statut": "attente",
-   "depuis": 1798888672
+   "statut": "ecarte",
+   "depuis": 1798888993,
+   "motif": "manuel"
   }
  ]
 }
