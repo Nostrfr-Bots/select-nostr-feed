@@ -1,7 +1,7 @@
 {
  "_bunker": {
   "etat": "ok",
-  "t": 1798885027,
+  "t": 1798888843,
   "client": "3908aadf5021263484c35ea17252c8a03834fe8197e965e94cd4c58a6d87231b",
   "compte": "a50d5ddaea0e56c0cc8862614b83fb5a43cfca8f7e895dc82942cd52bb4d9088"
  },
@@ -15,7 +15,7 @@
    "wss://relay.ditto.pub"
   ],
   "date": 1797619901,
-  "vu": 1798885027,
+  "vu": 1798888843,
   "etat": "ok"
  },
  "_dernier_creneau": [
@@ -977,7 +977,7 @@
      "max": 0
     },
     "2027-01-02": {
-     "notes": 0,
+     "notes": 1,
      "retenus": 1,
      "exclus": 2,
      "doublons": 0,
@@ -989,7 +989,7 @@
     "flux_erreur": [],
     "nouveaux_flux": []
    },
-   "derniere": 1798654886
+   "derniere": 1798888848
   },
   "https://tvl.fr/linfo-continue/feed": {
    "jours": {
@@ -1478,9 +1478,9 @@
   }
  },
  "_envoi": {
-  "t": 1798885033,
+  "t": 1798888848,
   "total": 4,
   "echec": []
  },
- "_derniere_note": 1798885033
+ "_derniere_note": 1798888848
 }
