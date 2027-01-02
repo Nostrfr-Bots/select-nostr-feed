@@ -2357,8 +2357,9 @@
     "Articles",
     "Energie"
    ],
-   "statut": "attente",
-   "depuis": 1798892442
+   "statut": "ecarte",
+   "depuis": 1798898208,
+   "motif": "manuel"
   },
   {
    "id": "b68898cead7a5c2cf97c",
@@ -2378,8 +2379,9 @@
     "Economie",
     "UnionEuropéenne"
    ],
-   "statut": "attente",
-   "depuis": 1798895635
+   "statut": "ecarte",
+   "depuis": 1798898208,
+   "motif": "manuel"
   },
   {
    "id": "a46122c77e34785bfd21",
@@ -2462,8 +2464,29 @@
     "Articles",
     "Politique"
    ],
+   "statut": "ecarte",
+   "depuis": 1798898208,
+   "motif": "manuel"
+  },
+  {
+   "id": "ed33f10bf558f1f6fb36",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Michel Vaillant a 70 ans : quand la voiture était une fête de chaque instant !",
+   "lien": "https://www.bvoltaire.fr/michel-vaillant-a-70-ans-quand-la-voiture-etait-une-fete-de-chaque-instant/",
+   "date": 1798899311,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/michel-vaillant-616x352.png",
+    "resume": "Les enfants qui lisaient Tintin , « le journal des 7 à 77 ans », n’en avaient que pour Michel Vaillant."
+   },
+   "note": "Michel Vaillant a 70 ans : quand la voiture était une fête de chaque instant !\n\nhttps://www.bvoltaire.fr/michel-vaillant-a-70-ans-quand-la-voiture-etait-une-fete-de-chaque-instant/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Culture"
+   ],
    "statut": "attente",
-   "depuis": 1798897968
+   "depuis": 1798899787
   }
  ]
 }
