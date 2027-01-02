@@ -2095,8 +2095,8 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798859908
+   "statut": "valide",
+   "depuis": 1798884979
   },
   {
    "id": "82c1d560568a451c391e",
@@ -2116,8 +2116,9 @@
     "ArticleCourt",
     "Bank"
    ],
-   "statut": "attente",
-   "depuis": 1798876270
+   "statut": "ecarte",
+   "depuis": 1798884979,
+   "motif": "manuel"
   },
   {
    "id": "4a8fff5897cf791dd93c",
@@ -2135,8 +2136,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798876270
+   "statut": "ecarte",
+   "depuis": 1798884979,
+   "motif": "manuel"
   },
   {
    "id": "b2fab66903918732dcab",
