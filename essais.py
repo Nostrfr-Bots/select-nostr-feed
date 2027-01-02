@@ -489,6 +489,8 @@ window.WebSocket = class {
       o.push(cleanSummary('**Gras** et [mot](https://a.fr) dit. ([a.fr](https://a.fr/?u=1))\\r\\n\\r\\n\\r\\nFin ')==='Gras et mot dit.\\n\\nFin');
       const b=gptButtons(A).querySelector('a');o.push(b.href==='https://chatgpt.com/g/g-p-Ab1-x');cfg.gpt='';o.push(gptButtons(A)===null);cfg={...sv};saveCfg();return o}"""); check('résumé par ChatGPT : adresse du projet, retenu, collage au bon endroit',all(r),r)
         pg.evaluate("scrollTo(0,120)"); pg.wait_for_timeout(500); y0=pg.evaluate("(()=>{notify('');scrollTo(0,120);return [scrollY,document.querySelector('#vswitch').getBoundingClientRect().top]})()"); pg.evaluate("notify('Souci','error')"); y1=pg.evaluate("[scrollY,document.querySelector('#vswitch').getBoundingClientRect().top]"); pg.wait_for_timeout(5400); reste=pg.locator('.bubble').count(); pg.click('.bubble'); parti=pg.locator('.bubble').count(); pg.evaluate("notify('Bien','ok')"); vu=pg.locator('.bubble').count(); pg.wait_for_timeout(5400)
+        pg.evaluate("(()=>{scrollTo(0,0);notify('Souci','error')})()"); pg.wait_for_timeout(300); h=pg.evaluate("['.bubble','.topline > span'].map(q=>document.querySelector(q).getBoundingClientRect().top)"); pg.evaluate("notify('')")
+        check('bulle : au niveau du nom du bot, sous la zone floue',h[0]>=44 and abs(h[0]-h[1])<=6,h)
         check('bulle : page immobile, erreur gardée puis fermée au toucher, message vert effacé seul',y0==y1 and [reste,parti,vu,pg.locator('.bubble').count()]==[1,0,1,0])
         check('aucune erreur JavaScript',not errs,errs)
 

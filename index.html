@@ -68,7 +68,7 @@ select { -webkit-appearance: none; appearance: none; padding-right: 40px;
 .notice.error { background: var(--danger-bg); color: var(--danger); }
 .notice.ok { background: var(--ok-bg); color: var(--ok); }
 /* messages passagers : bulle au-dessus de la page */
-#notice { position: fixed; z-index: 30; top: calc(env(safe-area-inset-top, 0px) + 10px); left: 12px; right: 12px; display: flex; justify-content: center; pointer-events: none; }
+#notice { position: fixed; z-index: 30; top: calc(env(safe-area-inset-top, 0px) + 44px); left: 12px; right: 12px; display: flex; justify-content: center; pointer-events: none; }
 .bubble { pointer-events: auto; display: flex; align-items: flex-start; gap: 12px; width: 100%; max-width: 520px; min-height: 0; margin: 0 !important; padding: 13px 15px; text-align: left; font-size: 15px; font-weight: 500; line-height: 1.4;
   background: #26394a; color: var(--ok); border: 1px solid currentColor; border-radius: 14px; box-shadow: 0 8px 28px rgba(0, 0, 0, .5); animation: bubble .22s ease-out; }
 .bubble.warn { color: var(--warn); } .bubble.error { color: #ff6961; } .btxt { flex: 1; min-width: 0; overflow-wrap: anywhere; } .bx { flex: none; font-weight: 700; }
