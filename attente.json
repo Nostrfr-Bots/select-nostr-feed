@@ -2339,6 +2339,26 @@
    "statut": "ecarte",
    "depuis": 1798888993,
    "motif": "manuel"
+  },
+  {
+   "id": "aa89428d10eb56c29eea",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Bien mieux qu’une éolienne, une hydrolienne ! Une électricité gratuite pour tout un village",
+   "lien": "https://www.bvoltaire.fr/bien-mieux-quune-eolienne-une-hydrolienne-une-electricite-gratuite-pour-tout-un-village/",
+   "date": 1798891212,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/turbine-turbulent-1-616x346.png",
+    "resume": "Les micro-turbines de rivière se vendent déjà aux quatre coins du monde, et elles arrivent en France."
+   },
+   "note": "Bien mieux qu’une éolienne, une hydrolienne ! Une électricité gratuite pour tout un village\n\nhttps://www.bvoltaire.fr/bien-mieux-quune-eolienne-une-hydrolienne-une-electricite-gratuite-pour-tout-un-village/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Energie"
+   ],
+   "statut": "attente",
+   "depuis": 1798892442
   }
  ]
 }
