@@ -24,9 +24,9 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text);
   font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", "Segoe UI", system-ui, sans-serif; line-height: 1.45; font-variant-numeric: tabular-nums; }
-main { max-width: 680px; margin: 0 auto; transition: transform .25s; padding: 10px 18px 130px; }
+main { max-width: 680px; margin: 0 auto; transition: transform .25s; padding: 34px 18px 130px; } /* 34px en haut : titre sous la zone que le téléphone peut flouter */
 
-/* sous le titre : dépôt à gauche ; dernier lancement et fréquence alignés à droite */
+/* sous le nom du bot : dernier lancement et fréquence */
 .hrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 2px 8px; margin-top: 0; }
 .hrow .sub, .hright .sub { margin-top: 0; }
 #freq-label { display: inline-flex; align-items: center; gap: 5px; }
@@ -196,6 +196,7 @@ button.link.go { margin-left: auto; font-size: 13px; padding: 0; }
 .url { font-size: 14px; overflow-wrap: anywhere; }
 .url .badge { margin-left: 4px; }
 .ginfo { padding: 0 0 6px 34px; overflow-wrap: anywhere; } .ginfo > div + div { margin-top: 3px; } .gtags { color: var(--accent); } /* sous le nom d'un dossier */
+#accounts .ginfo:has(+ .item) { padding-bottom: 14px; border-bottom: 1px solid #2a3f4c; } /* ligne au-dessus du premier flux, comme entre les flux */
 .ficon { width: 20px; margin-left: 34px; color: var(--accent); height: 1.45em; font-size: 17px; line-height: 1; display: flex; align-items: center; justify-content: center; }
 .ficon svg { width: 20px; height: 20px; } /* symbole RSS à la hauteur du nom du flux, en retrait sous le nom du dossier */
 .frow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 0; border-bottom: 1px solid #2a3f4c; font-size: 15px; }
@@ -278,6 +279,7 @@ input, select, textarea { border-radius: 8px; }
 .topline > span { color: var(--muted); font-weight: 600; }
 /* Publications | Administration : deux boutons, celui de la partie affichée est plein */
 .topline { flex-wrap: wrap; gap: 6px 10px; padding-top: 6px; }
+.topline .hrow { width: 100%; margin-bottom: 10px; }
 .vswitch { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; background: none; border: none; border-radius: 0; padding: 0; margin: 0; }
 
 .vswitch button.on { background: var(--line); color: #fff; font-weight: 700; }
@@ -309,7 +311,10 @@ section.card, #articles > .card:first-child, .pane > .card:first-child, #account
 /* Bordure fine à gauche, dans la marge : toute la hauteur d'une carte ouverte de premier niveau (sauf « Avancé », fait de sections séparées) */
 #accounts .item.open + .fbody { margin-left: -8px; padding-left: 6px; border-left: 2px solid var(--line); } #accounts .item.open:not(.changed) { border-bottom-left-radius: 0; }
 .card.fcard:not(.folded):not([data-fold="avance"]) { position: relative; } .card.fcard:not(.folded):not([data-fold="avance"]) > .sh { border-bottom-left-radius: 0; }
-.card.fcard:not(.folded):not([data-fold="avance"])::before { content: ""; position: absolute; left: -8px; top: 40px; bottom: 14px; width: 2px; background: var(--line); }
+.card.fcard:not(.folded):not([data-fold="avance"])::before { content: ""; position: absolute; left: -8px; top: 40px; bottom: -1px; width: 2px; background: var(--line); }
+/* bas de la carte ouverte : même espace que sous un flux, ligne jointive avec la bordure de gauche */
+.card.fcard:not(.folded):not([data-fold="avance"]) { padding-bottom: 18px; }
+.card.fcard:not(.folded):not([data-fold="avance"])::after { content: ""; position: absolute; left: -8px; right: 0; bottom: -1px; height: 1px; background: var(--line); }
 details.common[open] > summary, #activity .item.open { background: var(--sub); border-radius: 8px; } details.common[open] > summary { margin: 0 -8px 4px -6px; padding: 8px 8px 8px 6px; } #activity .item.open { margin-left: -6px; padding-left: 6px; } /* laissent voir la bordure */
 /* « Résumer » (un lien, pour ouvrir l'application) et « Coller le résumé » */
 .abtn { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); font-weight: 600; text-decoration: none; white-space: nowrap; }
@@ -359,6 +364,9 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
   <header>
     <div class="topline">
       <span>select-nostr-feed</span>
+      <div class="hrow">
+        <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
+      </div>
       <div class="vswitch hidden" id="vswitch">
         <button type="button" id="sw-articles">Publications<span class="dot hidden" id="dot-articles"></span></button>
         <button type="button" id="sw-admin">Administration<span class="dot hidden" id="dot-admin"></span></button>
@@ -366,9 +374,6 @@ section.card, .pane > .card:first-child, #accounts > .card:first-child { padding
     </div>
     <div class="titleline">
       <h1 id="page-title">Publications</h1>
-    </div>
-    <div class="hrow">
-      <div class="hright"><span class="status" id="run-status"></span><span class="sub" id="freq-label"></span></div>
     </div>
   </header>
 

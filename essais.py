@@ -361,6 +361,7 @@ window.WebSocket = class {
         pg.goto('https://page.test/'); check('sans jeton : écran de connexion',pg.is_visible('#in-token') and not pg.is_visible('#vswitch'))
         pg.fill('#in-repo','o/select-nostr-feed'); pg.fill('#in-token','x'); pg.click('#btn-connect'); pg.wait_for_selector('.art')
         check('ouverture sur À valider (41)',pg.inner_text('[data-atab=attente]')=='À valider (41)' and pg.inner_text('#page-title')=='Publications')
+        check('espacement au-dessus du titre du bot',pg.evaluate("document.querySelector('.topline > span').getBoundingClientRect().top + scrollY")>=40)
         check('30 cartes puis suite',pg.locator('.art').count()==30); capture(pg,'p1')
         pg.click('text=Afficher la suite'); check('suite affichée',pg.locator('.art').count()==41)
         check('lien javascript: jamais cliquable',pg.locator('a[href^="javascript"]').count()==0 and 'onerror' in pg.inner_text('#articles') and pg.locator('[data-id=id45] img').count()==0 and pg.locator('[data-id=id45] .lcard').count()==0)
@@ -431,6 +432,20 @@ window.WebSocket = class {
         w=pg.evaluate('document.documentElement.scrollWidth'); check('aucun débordement en largeur',w<=390)
         # En-tête identique sur les deux pages ; « Chercher » seulement dans À valider
         haut=lambda:pg.evaluate("Math.round([...document.querySelectorAll('.tabs')].find(e=>e.offsetParent).getBoundingClientRect().top+scrollY)")
+        place=lambda:pg.evaluate("['.topline > span','.hrow','#vswitch','#page-title'].map(q=>{const r=document.querySelector(q).getBoundingClientRect();return [Math.round(r.top+scrollY),Math.round(r.bottom+scrollY)]})")
+        pg.click('#sw-admin'); pa=place(); pg.click('#sw-articles'); pp=place()
+        check('dernier lancement sous le nom du bot, identique sur les deux pages',pa==pp and 5<=pa[1][0]-pa[0][1]<=8 and pa[1][1]<pa[2][0]<pa[3][0],(pa,pp))
+        pg.click('#sw-admin')
+        bas="""s=>{const c=document.querySelector(s),b=getComputedStyle(c,'::before'),a=getComputedStyle(c,'::after');return [getComputedStyle(c).paddingBottom,b.left,b.bottom,a.left,a.bottom,a.height]}"""
+        for onglet,carte in (('flux','#communs .fcard[data-group=""]'),('flux','#communs .fcard:nth-child(2)'),('suivi','[data-fold=activity]'),('suivi','[data-fold=nostr-activity]')):
+            pg.click(f'[data-tab={onglet}]'); plie=pg.locator(carte+'.folded').count()
+            if plie: pg.click(carte+' > .sh')
+            v=pg.evaluate(bas,carte); check(f'carte ouverte {carte} : bordure jointive avec la ligne du bas',v==['18px','-8px','-1px','-8px','-1px','1px'],v)
+            if plie: pg.click(carte+' > .sh')
+        pg.click('#sw-admin'); pg.click('[data-tab=flux]')
+        v=pg.evaluate("[...document.querySelectorAll('#accounts .card')].map(c=>[!!c.querySelector('.item'),getComputedStyle(c.querySelector('.ginfo')).borderBottomWidth])")
+        w=pg.evaluate("(()=>{const g=document.querySelector('#accounts .ginfo'),b=g.nextElementSibling;b.before(document.createElement('i'));const r=getComputedStyle(g).borderBottomWidth;b.previousSibling.remove();return r})()")
+        check('ligne au-dessus du premier flux de chaque dossier, aucune sans flux',any(x for x,_ in v) and all(l==('1px' if x else '0px') for x,l in v) and w=='0px',(v,w))
         for largeur in (320,390):
             pg.set_viewport_size({'width':largeur,'height':844}); pg.click('#sw-admin'); pg.click('[data-tab=flux]'); a=haut(); s=pg.is_visible('#freq-label'); pg.click('#sw-articles'); v=[]
             for o in ('attente','valide','ecarte'): pg.click(f'[data-atab={o}]'); v.append(pg.is_visible('#btn-run-complet'))
