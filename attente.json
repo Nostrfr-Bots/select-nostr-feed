@@ -2097,6 +2097,46 @@
    ],
    "statut": "attente",
    "depuis": 1798859908
+  },
+  {
+   "id": "82c1d560568a451c391e",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Stablecoins : Le 18 janvier, les règles changent aux États-Unis",
+   "lien": "https://www.cointribune.com/stablecoins-le-18-janvier-les-regles-changent-aux-etats-unis/",
+   "date": 1798873200,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/stablecoins-genus.png",
+    "resume": "Les stablecoins s’apprêtent à franchir une étape décisive aux États-Unis. Le 18 janvier 2027 constitue une échéance majeure du GENIUS Act, qui redéfinit les obligations des émetteurs. Toutefois…"
+   },
+   "note": "Stablecoins : Le 18 janvier, les règles changent aux États-Unis\n\nhttps://www.cointribune.com/stablecoins-le-18-janvier-les-regles-changent-aux-etats-unis/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleCourt",
+    "Bank"
+   ],
+   "statut": "attente",
+   "depuis": 1798876270
+  },
+  {
+   "id": "4a8fff5897cf791dd93c",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Basecamp et HEY victimes d’une cyberattaque : une clé d’accès laissée publique pendant plus d’un an",
+   "lien": "https://infonewscyber.fr/info/basecamp-et-hey-victimes-dune-cyberattaque-une-cle-dacces-laissee-publ-a69285c08d2d5480",
+   "date": 1798875127,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/a69285c08d2d5480.png",
+    "resume": "L’éditeur américain 37signals, à l’origine de la plateforme de gestion de projets Basecamp et du service de messagerie..."
+   },
+   "note": "🚨 Basecamp et HEY victimes d’une cyberattaque : une clé d’accès laissée publique pendant plus d’un an\n\nhttps://infonewscyber.fr/info/basecamp-et-hey-victimes-dune-cyberattaque-une-cle-dacces-laissee-publ-a69285c08d2d5480\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798876270
   }
  ]
 }

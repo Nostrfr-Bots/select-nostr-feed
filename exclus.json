@@ -151,6 +151,14 @@
  ],
  "https://www.bvoltaire.fr/feed/": [
   {
+   "t": 1798876271,
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Iran : Trump lance des bombardements massifs sur l’Iran avec le soutien d’Israël",
+   "lien": "https://www.bvoltaire.fr/iran-trump-lance-des-bombardements-massifs-sur-liran-avec-le-soutien-disrael/",
+   "motif": "filtre",
+   "regle": "bvoltaire categorie: Brèves"
+  },
+  {
    "t": 1798803774,
    "flux": "https://www.bvoltaire.fr/feed/",
    "titre": "[CINÉMA] Carmen, l’oiseau rebelle, nouvelle adaptation libre de l’opéra de Bizet",
