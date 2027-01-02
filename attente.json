@@ -2244,6 +2244,46 @@
    ],
    "statut": "attente",
    "depuis": 1798885245
+  },
+  {
+   "id": "32f0add5cc5e2da9394a",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Immigration : Lisnard et le modèle canadien, fausse bonne idée ?",
+   "lien": "https://www.bvoltaire.fr/immigration-lisnard-et-le-modele-canadien-fausse-bonne-idee/",
+   "date": 1798885833,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/bock-cote-616x305.png",
+    "resume": "Dès le 14 décembre, Mathieu Bock-Côté dénonçait l'illusion du modèle canadien, de fait multiculturaliste et immigrationniste."
+   },
+   "note": "Immigration : Lisnard et le modèle canadien, fausse bonne idée ?\n\nhttps://www.bvoltaire.fr/immigration-lisnard-et-le-modele-canadien-fausse-bonne-idee/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798887229
+  },
+  {
+   "id": "b946b948016f5fcd5c4d",
+   "nom": "ojim",
+   "dossier": "politique-économie",
+   "flux": "https://www.ojim.fr/feed/",
+   "titre": "Affaire Grasset : l’Arcom épingle le pluralisme sur France 5… sans sévir",
+   "lien": "https://www.ojim.fr/affaire-grasset-larcom-epingle-le-pluralisme-sur-france-5-sans-sevir/",
+   "date": 1798885641,
+   "apercu": {
+    "image": "https://www.ojim.fr/wp-content/uploads/2027/01/remove-the-purple-studio-1.jpg",
+    "resume": "Dans une décision rendue publique le 29 décembre 2026, l’Arcom évoque le manque de contradiction d’un numéro de C ce soir consacré à l’affaire Grasset. Le régulateur rappelle à la chaîne publique…"
+   },
+   "note": "Affaire Grasset : l’Arcom épingle le pluralisme sur France 5… sans sévir\n\nhttps://www.ojim.fr/affaire-grasset-larcom-epingle-le-pluralisme-sur-france-5-sans-sevir/\n#nostrfr",
+   "categories": [
+    "Décryptages",
+    "ARCOMExCSA"
+   ],
+   "statut": "attente",
+   "depuis": 1798887229
   }
  ]
 }

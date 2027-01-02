@@ -20,9 +20,11 @@
  },
  "_dernier_creneau": [
   10,
-  2998142
+  2998145
  ],
  "_liens": [
+  "https://www.ojim.fr/affaire-grasset-larcom-epingle-le-pluralisme-sur-france-5-sans-sevir/",
+  "https://www.bvoltaire.fr/immigration-lisnard-et-le-modele-canadien-fausse-bonne-idee/",
   "https://infonewscyber.fr/info/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobe-ac8ec9d9f4e13f45",
   "https://www.cointribune.com/crypto-binance-alerte-sur-une-faille-ios-les-reflexes-urgents-sur-iphone-et-ipad/",
   "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-france-devisse-3-3/",
@@ -182,6 +184,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=941316",
    "https://www.bvoltaire.fr/?p=941077",
    "https://www.bvoltaire.fr/?p=941482",
    "https://www.bvoltaire.fr/?p=941546",
@@ -246,6 +249,7 @@
    "https://www.bvoltaire.fr/?p=940565"
   ],
   "https://www.ojim.fr/feed/": [
+   "https://www.ojim.fr/?p=98628",
    "https://www.ojim.fr/?p=98620",
    "https://www.ojim.fr/?p=98611",
    "https://www.ojim.fr/?p=98603",
@@ -738,7 +742,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -776,14 +780,14 @@
     },
     "2027-01-02": {
      "notes": 0,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -837,14 +841,14 @@
     },
     "2027-01-02": {
      "notes": 0,
-     "retenus": 0,
+     "retenus": 1,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -888,7 +892,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -933,7 +937,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -977,7 +981,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1022,7 +1026,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1066,7 +1070,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1110,7 +1114,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1154,7 +1158,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1191,7 +1195,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1228,7 +1232,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1265,7 +1269,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1302,7 +1306,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1332,7 +1336,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1362,7 +1366,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1393,7 +1397,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1416,7 +1420,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1439,7 +1443,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1463,7 +1467,7 @@
     }
    },
    "lancement": {
-    "t": 1798885245,
+    "t": 1798887229,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
