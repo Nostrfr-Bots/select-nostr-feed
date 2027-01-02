@@ -59,6 +59,14 @@
  ],
  "https://lincorrect.org/feed/": [
   {
+   "t": 1798878550,
+   "flux": "https://lincorrect.org/feed/",
+   "titre": "Le point final est-il de droite ?",
+   "lien": "https://lincorrect.org/le-point-final-est-il-de-droite/",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798792730,
    "flux": "https://lincorrect.org/feed/",
    "titre": "« Concert très chic » de Michel Fau : la méta-Castafiore",

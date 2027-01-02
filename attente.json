@@ -2137,6 +2137,27 @@
    ],
    "statut": "attente",
    "depuis": 1798876270
+  },
+  {
+   "id": "b2fab66903918732dcab",
+   "nom": "causeur",
+   "dossier": "politique-économie",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Les papys font de la résistance",
+   "lien": "https://www.causeur.fr/les-papys-font-de-la-resistance-340185",
+   "date": 1798876740,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2027/01/guaino-villepin-cope.jpeg",
+    "resume": "Face à David Lisnard, quinquagénaire, mais surtout rénovateur idéologique de la droite, les sexa- et septuagénaires qui ont incarné le système et la droite pendant trente ans font de la résistance…"
+   },
+   "note": "Les papys font de la résistance\n\nhttps://www.causeur.fr/les-papys-font-de-la-resistance-340185\n#nostrfr",
+   "categories": [
+    "Politique",
+    "DavidLisnard",
+    "DominiqueDeVillepin"
+   ],
+   "statut": "attente",
+   "depuis": 1798878547
   }
  ]
 }
