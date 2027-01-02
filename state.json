@@ -20,9 +20,13 @@
  },
  "_dernier_creneau": [
   10,
-  2998154
+  2998159
  ],
  "_liens": [
+  "https://infonewscyber.fr/info/des-pirates-informatiques-ont-pirate-le-systeme-de-suivi-des-bogues-d-aff5ac26cafc946d",
+  "https://www.cointribune.com/les-etf-bitcoin-finissent-une-annee-dans-le-rouge-pour-la-premiere-fois/",
+  "https://www.causeur.fr/gucci-ou-lart-de-perdreune-cliente-satisfaite-340192",
+  "https://www.bvoltaire.fr/tabac-quand-leurope-redecouvre-les-vertus-des-frontieres/",
   "https://www.bvoltaire.fr/bien-mieux-quune-eolienne-une-hydrolienne-une-electricite-gratuite-pour-tout-un-village/",
   "https://www.cointribune.com/bitcoin-la-difficulte-de-minage-a-recule-de-146-en-2026/",
   "https://www.bvoltaire.fr/strictement-personnel-voeux-presidentiels-oraison-et-sentiment/",
@@ -139,6 +143,7 @@
  ],
  "_vus": {
   "https://www.cointribune.com/feed/": [
+   "https://www.cointribune.com/?p=1039814",
    "https://www.cointribune.com/?p=1039879",
    "https://www.cointribune.com/?p=1039851",
    "https://www.cointribune.com/?p=1039867",
@@ -188,6 +193,7 @@
    "https://www.cointribune.com/?p=1039067"
   ],
   "https://www.bvoltaire.fr/feed/": [
+   "https://www.bvoltaire.fr/?p=939552",
    "https://www.bvoltaire.fr/?p=941161",
    "https://www.bvoltaire.fr/?p=941469",
    "https://www.bvoltaire.fr/?p=941316",
@@ -316,6 +322,7 @@
    "https://lincorrect.org/?p=282885"
   ],
   "https://www.causeur.fr/feed": [
+   "https://www.causeur.fr/?p=340192",
    "https://www.causeur.fr/?p=340158",
    "https://www.causeur.fr/?p=340185",
    "https://www.causeur.fr/?p=340161",
@@ -546,6 +553,7 @@
    "https://siecledigital.fr/?p=441384"
   ],
   "https://next.ink/feed/free/": [
+   "https://next.ink/?p=274069",
    "https://next.ink/?p=276099",
    "https://next.ink/?p=276487",
    "https://next.ink/?p=276471",
@@ -627,6 +635,7 @@
    "https://www.zataz.com/?p=49322"
   ],
   "https://infonewscyber.fr/rss/fuites.xml": [
+   "aff5ac26cafc946d",
    "ac8ec9d9f4e13f45",
    "a69285c08d2d5480",
    "6f107b622ae4a9c3",
@@ -741,14 +750,14 @@
     },
     "2027-01-02": {
      "notes": 0,
-     "retenus": 4,
+     "retenus": 5,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -786,14 +795,14 @@
     },
     "2027-01-02": {
      "notes": 1,
-     "retenus": 4,
+     "retenus": 5,
      "exclus": 3,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -854,7 +863,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -898,7 +907,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -943,7 +952,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -980,14 +989,14 @@
     },
     "2027-01-02": {
      "notes": 1,
-     "retenus": 1,
+     "retenus": 2,
      "exclus": 2,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1032,7 +1041,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1076,7 +1085,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1120,15 +1129,9 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
-    "flux_erreur": [
-     {
-      "url": "https://institutdeslibertes.org/feed/",
-      "raison": "réponse HTTP 415"
-     }
-    ],
-    "nouveaux_flux": [],
-    "echecs": 1
+    "t": 1798895635,
+    "flux_erreur": [],
+    "nouveaux_flux": []
    }
   },
   "https://journalducoin.com/feed/": {
@@ -1170,7 +1173,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1207,7 +1210,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1244,7 +1247,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1281,7 +1284,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1318,7 +1321,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1348,7 +1351,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1372,13 +1375,13 @@
     "2027-01-02": {
      "notes": 0,
      "retenus": 0,
-     "exclus": 0,
+     "exclus": 1,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1409,7 +1412,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1432,7 +1435,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }
@@ -1448,14 +1451,14 @@
     },
     "2027-01-02": {
      "notes": 1,
-     "retenus": 3,
+     "retenus": 4,
      "exclus": 0,
      "doublons": 0,
      "max": 0
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    },
@@ -1479,7 +1482,7 @@
     }
    },
    "lancement": {
-    "t": 1798892442,
+    "t": 1798895635,
     "flux_erreur": [],
     "nouveaux_flux": []
    }

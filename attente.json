@@ -2359,6 +2359,88 @@
    ],
    "statut": "attente",
    "depuis": 1798892442
+  },
+  {
+   "id": "b68898cead7a5c2cf97c",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "Tabac : quand l’Europe redécouvre les vertus des frontières",
+   "lien": "https://www.bvoltaire.fr/tabac-quand-leurope-redecouvre-les-vertus-des-frontieres/",
+   "date": 1798893900,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2027/01/pexels-karyna-panchenko-17505840-616x440.jpg",
+    "resume": "Bruxelles entend diviser par quatre le seuil de cigarettes rapportées de l’étranger et alourdir la fiscalité du tabac."
+   },
+   "note": "Tabac : quand l’Europe redécouvre les vertus des frontières\n\nhttps://www.bvoltaire.fr/tabac-quand-leurope-redecouvre-les-vertus-des-frontieres/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Economie",
+    "UnionEuropéenne"
+   ],
+   "statut": "attente",
+   "depuis": 1798895635
+  },
+  {
+   "id": "a46122c77e34785bfd21",
+   "nom": "causeur",
+   "dossier": "politique-économie",
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Gucci ou l’art de perdre une cliente satisfaite",
+   "lien": "https://www.causeur.fr/gucci-ou-lart-de-perdreune-cliente-satisfaite-340192",
+   "date": 1798894740,
+   "apercu": {
+    "image": "https://www.causeur.fr/wp-content/uploads/2027/01/gaffe-gucci.jpg",
+    "resume": "Fidèle à Gucci depuis près de quarante ans, Aqila Agha n’a rien à reprocher aux vendeurs. C’est leur grand patron qui lui a passé l’envie de revenir. Tant que Luca de Meo dirigera Kering, le groupe…"
+   },
+   "note": "Gucci ou l’art de perdre une cliente satisfaite\n\nhttps://www.causeur.fr/gucci-ou-lart-de-perdreune-cliente-satisfaite-340192\n#nostrfr",
+   "categories": [
+    "Économie",
+    "Gucci",
+    "LucaDeMeo"
+   ],
+   "statut": "attente",
+   "depuis": 1798895635
+  },
+  {
+   "id": "fc3546a24a5156254941",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Les ETF Bitcoin finissent une année dans le rouge pour la première fois",
+   "lien": "https://www.cointribune.com/les-etf-bitcoin-finissent-une-annee-dans-le-rouge-pour-la-premiere-fois/",
+   "date": 1798894800,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/ETF-Bitcoin-Sorties-Peur.png",
+    "resume": "L’année 2026 marque un tournant pour les ETF Bitcoin au comptant américains. Après deux exercices marqués par des entrées nettes de capitaux depuis leur lancement en janvier 2024, ces produits ont…"
+   },
+   "note": "Les ETF Bitcoin finissent une année dans le rouge pour la première fois\n\nhttps://www.cointribune.com/les-etf-bitcoin-finissent-une-annee-dans-le-rouge-pour-la-premiere-fois/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "Baisse"
+   ],
+   "statut": "attente",
+   "depuis": 1798895635
+  },
+  {
+   "id": "5b580472d7100cde4cb1",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Des pirates informatiques ont piraté le système de suivi des bogues d'AlmaLinux via une faille « zero-day » présumée dans le logiciel MantisBT",
+   "lien": "https://infonewscyber.fr/info/des-pirates-informatiques-ont-pirate-le-systeme-de-suivi-des-bogues-d-aff5ac26cafc946d",
+   "date": 1798891238,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/aff5ac26cafc946d.png",
+    "resume": "AlmaLinux a réinitialisé les mots de passe de tous les comptes ayant déjà effectué une connexion à son outil public de suivi des bogues, après que des pirates ont compromis le site en exploitant une…"
+   },
+   "note": "🚨 Des pirates informatiques ont piraté le système de suivi des bogues d'AlmaLinux via une faille « zero-day » présumée dans le logiciel MantisBT\n\nhttps://infonewscyber.fr/info/des-pirates-informatiques-ont-pirate-le-systeme-de-suivi-des-bogues-d-aff5ac26cafc946d\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798895635
   }
  ]
 }
