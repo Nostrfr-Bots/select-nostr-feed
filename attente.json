@@ -2160,8 +2160,9 @@
     "DavidLisnard",
     "DominiqueDeVillepin"
    ],
-   "statut": "attente",
-   "depuis": 1798878547
+   "statut": "valide",
+   "depuis": 1798888819,
+   "texte": "Je ne suis pas particulièrement pro-Lisnard. Mais il y a de quoi se marrer quand les vieux « droitards » qui ont contribué à couler la France se permettent de lui donner des leçons sur la manière de gouverner. 😂\n\nhttps://www.causeur.fr/les-papys-font-de-la-resistance-340185\n#nostrfr"
   },
   {
    "id": "7fd18320d091aaa9651d",
@@ -2203,8 +2204,9 @@
     "Economie",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798883232
+   "statut": "valide",
+   "depuis": 1798888819,
+   "texte": "10 ans de génie économique… 🤡\n\n👉 [TRIBUNE] Les Dix Piteuses de la Macronie : la France dévisse (3/3)\nhttps://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-france-devisse-3-3/\n#nostrfr"
   },
   {
    "id": "a8189e12727047182231",
@@ -2265,8 +2267,9 @@
     "Articles",
     "Politique"
    ],
-   "statut": "attente",
-   "depuis": 1798887229
+   "statut": "ecarte",
+   "depuis": 1798888819,
+   "motif": "manuel"
   },
   {
    "id": "b946b948016f5fcd5c4d",
@@ -2285,8 +2288,9 @@
     "Décryptages",
     "ARCOMExCSA"
    ],
-   "statut": "attente",
-   "depuis": 1798887229
+   "statut": "ecarte",
+   "depuis": 1798888819,
+   "motif": "manuel"
   },
   {
    "id": "a36097a31296566e2977",
