@@ -117,6 +117,14 @@
  ],
  "https://www.causeur.fr/feed": [
   {
+   "t": 1798885250,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "Belgique: l’entre-soi pluraliste",
+   "lien": "https://www.causeur.fr/belgique-l-entre-soi-pluraliste-medias-nationalisme-340158",
+   "motif": "filtre",
+   "regle": "causeur categorie: Édition Abonné"
+  },
+  {
    "t": 1798867714,
    "flux": "https://www.causeur.fr/feed",
    "titre": "La voie du poète",

@@ -2204,6 +2204,46 @@
    ],
    "statut": "attente",
    "depuis": 1798883232
+  },
+  {
+   "id": "a8189e12727047182231",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Crypto : Binance alerte sur une faille iOS, les réflexes urgents sur iPhone et iPad",
+   "lien": "https://www.cointribune.com/crypto-binance-alerte-sur-une-faille-ios-les-reflexes-urgents-sur-iphone-et-ipad/",
+   "date": 1798884000,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/Crypto-Binance-Apple-iOS-IPhone-IPad-hack.jpg",
+    "resume": "Binance tire la sonnette d’alarme à destination de l’ensemble de l’écosystème crypto après la révélation d’une vulnérabilité touchant les appareils sous iOS (Apple). Un simple coup d’œil avec un…"
+   },
+   "note": "Crypto : Binance alerte sur une faille iOS, les réflexes urgents sur iPhone et iPad\n\nhttps://www.cointribune.com/crypto-binance-alerte-sur-une-faille-ios-les-reflexes-urgents-sur-iphone-et-ipad/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "Apple",
+    "ArticleCourt"
+   ],
+   "statut": "attente",
+   "depuis": 1798885245
+  },
+  {
+   "id": "9c0c6e909eb22565d1df",
+   "nom": "infonewscyber",
+   "dossier": "cybersécurité",
+   "flux": "https://infonewscyber.fr/rss/fuites.xml",
+   "titre": "Meilisearch : des clés donnant un accès total aux projets clients dérobées",
+   "lien": "https://infonewscyber.fr/info/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobe-ac8ec9d9f4e13f45",
+   "date": 1798883737,
+   "apercu": {
+    "image": "https://infonewscyber.fr/og/ac8ec9d9f4e13f45.png",
+    "resume": "Meilisearch, entreprise française spécialisée dans les technologies de recherche pour les sites internet et les applications, confirme avoir..."
+   },
+   "note": "🚨 Meilisearch : des clés donnant un accès total aux projets clients dérobées\n\nhttps://infonewscyber.fr/info/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobe-ac8ec9d9f4e13f45\n#nostrfr",
+   "categories": [
+    "Fuite"
+   ],
+   "statut": "attente",
+   "depuis": 1798885245
   }
  ]
 }
