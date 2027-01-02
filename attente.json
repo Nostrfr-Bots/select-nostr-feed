@@ -2181,8 +2181,9 @@
     "ArticleLong",
     "Baisse"
    ],
-   "statut": "attente",
-   "depuis": 1798881193
+   "statut": "ecarte",
+   "depuis": 1798887890,
+   "motif": "manuel"
   },
   {
    "id": "a55dbb136e1c388c13d7",
@@ -2223,8 +2224,9 @@
     "Apple",
     "ArticleCourt"
    ],
-   "statut": "attente",
-   "depuis": 1798885245
+   "statut": "ecarte",
+   "depuis": 1798887890,
+   "motif": "manuel"
   },
   {
    "id": "9c0c6e909eb22565d1df",
@@ -2242,8 +2244,9 @@
    "categories": [
     "Fuite"
    ],
-   "statut": "attente",
-   "depuis": 1798885245
+   "statut": "ecarte",
+   "depuis": 1798887890,
+   "motif": "manuel"
   },
   {
    "id": "32f0add5cc5e2da9394a",
@@ -2284,6 +2287,48 @@
    ],
    "statut": "attente",
    "depuis": 1798887229
+  },
+  {
+   "id": "a36097a31296566e2977",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[STRICTEMENT PERSONNEL] Vœux présidentiels : oraison et sentiment",
+   "lien": "https://www.bvoltaire.fr/strictement-personnel-voeux-presidentiels-oraison-et-sentiment/",
+   "date": 1798888524,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2024/02/jamet-dominique-845x475-1-616x346.jpg",
+    "resume": "Douze minutes de temps perdu."
+   },
+   "note": "[STRICTEMENT PERSONNEL] Vœux présidentiels : oraison et sentiment\n\nhttps://www.bvoltaire.fr/strictement-personnel-voeux-presidentiels-oraison-et-sentiment/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "StrictementPersonnel",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798888672
+  },
+  {
+   "id": "3a4786bd470808ef272e",
+   "nom": "cointribune",
+   "dossier": "cryptos",
+   "flux": "https://www.cointribune.com/feed/",
+   "titre": "Bitcoin : La difficulté de minage a reculé de 14,6 % en 2026",
+   "lien": "https://www.cointribune.com/bitcoin-la-difficulte-de-minage-a-recule-de-146-en-2026/",
+   "date": 1798887600,
+   "apercu": {
+    "image": "https://www.cointribune.com/app/uploads/2027/01/image-bitcoin-mineurs-ia-cointribune.png",
+    "resume": "La difficulté de minage du bitcoin recule de 14,6 % en 2026, une première. Les mineurs signent 150 milliards de contrats IA et quittent le réseau. L’article Bitcoin : La difficulté de minage a reculé…"
+   },
+   "note": "Bitcoin : La difficulté de minage a reculé de 14,6 % en 2026\n\nhttps://www.cointribune.com/bitcoin-la-difficulte-de-minage-a-recule-de-146-en-2026/\n#nostrfr",
+   "categories": [
+    "ActuCrypto",
+    "ArticleLong",
+    "BitcoinBTC"
+   ],
+   "statut": "attente",
+   "depuis": 1798888672
   }
  ]
 }
