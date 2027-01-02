@@ -101,6 +101,14 @@
  ],
  "https://www.causeur.fr/feed": [
   {
+   "t": 1798867714,
+   "flux": "https://www.causeur.fr/feed",
+   "titre": "La voie du poète",
+   "lien": "https://www.causeur.fr/jacques-henric-la-voie-du-poete-roger-gilbert-lecomte-joie-et-effrois-de-lamour-340161",
+   "motif": "selection",
+   "regle": "hors sélection"
+  },
+  {
    "t": 1798798929,
    "flux": "https://www.causeur.fr/feed",
    "titre": "Do you speak free speech?",
