@@ -2399,8 +2399,9 @@
     "Gucci",
     "LucaDeMeo"
    ],
-   "statut": "attente",
-   "depuis": 1798895635
+   "statut": "ecarte",
+   "depuis": 1798897763,
+   "motif": "manuel"
   },
   {
    "id": "fc3546a24a5156254941",
@@ -2420,8 +2421,9 @@
     "ArticleLong",
     "Baisse"
    ],
-   "statut": "attente",
-   "depuis": 1798895635
+   "statut": "ecarte",
+   "depuis": 1798897763,
+   "motif": "manuel"
   },
   {
    "id": "5b580472d7100cde4cb1",
@@ -2439,8 +2441,29 @@
    "categories": [
     "Fuite"
    ],
+   "statut": "ecarte",
+   "depuis": 1798897763,
+   "motif": "manuel"
+  },
+  {
+   "id": "c38050db7a7e6036bcef",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[LES DINGUERIES DE LFI] Un urbanisme féministe contre les agressions sexuelles (4/5)",
+   "lien": "https://www.bvoltaire.fr/les-dingueries-de-lfi-un-urbanisme-feministe-contre-les-agressions-sexuelles-4-5/",
+   "date": 1798896618,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2026/12/lfi3-616x347.jpg",
+    "resume": "Le grand retour des femmes agressées par des trottoirs trop étroits."
+   },
+   "note": "[LES DINGUERIES DE LFI] Un urbanisme féministe contre les agressions sexuelles (4/5)\n\nhttps://www.bvoltaire.fr/les-dingueries-de-lfi-un-urbanisme-feministe-contre-les-agressions-sexuelles-4-5/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Politique"
+   ],
    "statut": "attente",
-   "depuis": 1798895635
+   "depuis": 1798897968
   }
  ]
 }
