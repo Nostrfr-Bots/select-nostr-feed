@@ -2179,6 +2179,27 @@
    ],
    "statut": "attente",
    "depuis": 1798881193
+  },
+  {
+   "id": "a55dbb136e1c388c13d7",
+   "nom": "bvoltaire",
+   "dossier": "politique-économie",
+   "flux": "https://www.bvoltaire.fr/feed/",
+   "titre": "[TRIBUNE] Les Dix Piteuses de la Macronie : la France dévisse (3/3)",
+   "lien": "https://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-france-devisse-3-3/",
+   "date": 1798883138,
+   "apercu": {
+    "image": "https://media.bvoltaire.fr/file/Bvoltaire/2024/11/macron-notre-dame-616x394.png",
+    "resume": "Sous les mandats Macron, le sentiment de décrépitude et de déclassement correspond désormais à une réalité chiffrée."
+   },
+   "note": "[TRIBUNE] Les Dix Piteuses de la Macronie : la France dévisse (3/3)\n\nhttps://www.bvoltaire.fr/tribune-les-dix-piteuses-de-la-macronie-la-france-devisse-3-3/\n#nostrfr",
+   "categories": [
+    "Articles",
+    "Economie",
+    "Politique"
+   ],
+   "statut": "attente",
+   "depuis": 1798883232
   }
  ]
 }
